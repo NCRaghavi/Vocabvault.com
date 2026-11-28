@@ -8,176 +8,176 @@
     "You have 45 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-11-15",
+  "week": "2026-11-29",
   "questions": [
     {
       "id": 1,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The research team hoped that implementing green infrastructure in urban spaces would help ____ the severe impact of seasonal flooding in vulnerable coastal regions.",
+      "prompt": "Despite facing severe financial bottlenecks and bureaucratic delays, the research team remained ____ in their pursuit of a low-cost solar solution for rural communities.",
       "options": [
-        "alleviate",
-        "alleviation",
-        "alleviated",
-        "alleviates"
+        "tenacious",
+        "tenaciously",
+        "tenacity",
+        "tenaciousness"
       ],
       "correctIndex": 0,
-      "explanation": "The infinitive marker 'to' (implied after 'would help') requires a base verb form. 'Alleviate' correctly completes the phrase to mean reducing the severity of flooding. The noun 'alleviation' is grammatically incorrect in this verb slot.",
+      "explanation": "The context calls for an adjective following the linking verb 'remained' to describe the research team's persistent attitude. 'Tenacious' correctly fits the adjectival position, whereas 'tenaciously' is an adverb and the other options are nouns. The trap 'tenaciously' fails because a descriptive adjective, not an adverb, is required after 'remained' in this sentence structure.",
       "words": [
-        "alleviate"
+        "tenacious"
       ]
     },
     {
       "id": 2,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Astronomers detected an unexpected electromagnetic ____ in the satellite data, which challenged existing models of deep-space radiation patterns.",
+      "prompt": "The demographics of major metropolitan hubs in India have become increasingly ____, comprising diverse linguistic and cultural groups from across the country.",
       "options": [
-        "anomalous",
-        "anomaly",
-        "anomalies",
-        "anomalously"
+        "homogeneous",
+        "heterogeneous",
+        "heterogeneity",
+        "heterogeneously"
       ],
       "correctIndex": 1,
-      "explanation": "The indefinite article 'an' paired with the adjective 'electromagnetic' requires a singular noun. 'Anomaly' fits both the grammatical context and the meaning of an irregular observation. The plural 'anomalies' violates the singular article constraint.",
+      "explanation": "The sentence describes a population made up of varied and diverse groups, which matches the definition of the adjective 'heterogeneous'. The option 'homogeneous' is an antonym meaning uniform, while 'heterogeneity' is a noun and 'heterogeneously' is an adverb. The trap 'homogeneous' fails because the phrase 'diverse linguistic and cultural groups' directly contradicts uniformity.",
       "words": [
-        "anomaly"
+        "heterogeneous"
       ]
     },
     {
       "id": 3,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "During the conference, the keynote speaker was able to clear and persuasively ____ complex quantum computing theories to an audience of non-specialist investors.",
+      "prompt": "Regulatory bodies are expected to ____ the financial statements of the newly merged entities to prevent any fraudulent accounting practices.",
       "options": [
-        "articulation",
-        "articulated",
-        "articulate",
-        "articulates"
+        "scrutiny",
+        "scrutinize",
+        "scrutinized",
+        "scrutinizing"
       ],
-      "correctIndex": 2,
-      "explanation": "The modal auxiliary verb 'was able to' must be followed by a base verb. 'Articulate' correctly means to express ideas clearly and fluently. The past tense form 'articulated' is grammatically incorrect following the infinitive 'to'.",
+      "correctIndex": 1,
+      "explanation": "The infinitive marker 'to' requires the base form of the verb 'scrutinize' to complete the predicate structure. 'Scrutiny' is a noun, while 'scrutinized' and 'scrutinizing' are inflected verb forms. The noun trap 'scrutiny' fails because an action verb is grammatically necessary after 'expected to'.",
       "words": [
-        "articulate"
+        "scrutinate"
       ]
     },
     {
       "id": 4,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The author's highly ____ writing style, marked by unconventional punctuation and erratic narrative shifts, alienated traditional literary critics.",
+      "prompt": "The decision-making process within the committee was criticized for being completely ____, leaving external stakeholders unaware of how funds were allocated.",
       "options": [
-        "idiosyncrasy",
-        "idiosyncratically",
-        "idiosyncratic",
-        "idiosyncrasies"
+        "transparent",
+        "opaque",
+        "opacify",
+        "opaquely"
       ],
-      "correctIndex": 2,
-      "explanation": "The modifier 'highly' modifies an adjective describing the noun phrase 'writing style'. 'Idiosyncratic' is the correct adjective form meaning peculiar or individualistic. The noun 'idiosyncrasy' cannot modify 'writing style' directly in this structure.",
+      "correctIndex": 1,
+      "explanation": "The context describes a process that leaves stakeholders 'unaware', indicating a lack of clarity or transparency, which defines 'opaque'. 'Transparent' is an antonym, 'opacify' is a verb, and 'opaquely' is an adverb. The trap 'transparent' fails because it contradicts the context of stakeholders being left in the dark.",
       "words": [
-        "idiosyncratic"
+        "opaque"
       ]
     },
     {
       "id": 5,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "While theoretical physicists focus on extraordinary cosmic phenomena, experimentalists often spend months completing routine and ____ laboratory tasks.",
+      "prompt": "Extreme humidity during the monsoon months often leaves citizens feeling physically ____ and disinclined to engage in vigorous exercise.",
       "options": [
-        "mundane",
-        "mundanely",
-        "mundanity",
-        "mundaneness"
+        "lethargic",
+        "lethargy",
+        "lethargically",
+        "energetic"
       ],
       "correctIndex": 0,
-      "explanation": "The conjunction 'and' connects parallel descriptors for 'laboratory tasks', requiring an adjective alongside 'routine'. 'Mundane' fits the context of ordinary, dull work. The noun 'mundanity' breaks the parallel adjective structure.",
+      "explanation": "The predicate adjective position after 'feeling physically' requires 'lethargic' to describe a state of sluggishness caused by weather. 'Lethargy' is a noun, 'lethargically' is an adverb, and 'energetic' expresses the opposite meaning. The antonym trap 'energetic' fails because high humidity paired with disinclination to exercise implies fatigue, not vitality.",
       "words": [
-        "mundane"
+        "lethargic"
       ]
     },
     {
       "id": 6,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "In an effort to ____ disgruntled shareholders after severe quarter-three losses, the board of directors announced an emergency restructuring plan.",
+      "prompt": "Academic reviewers advised the author to edit the manuscript thoroughly, noting that the draft was overly ____ and contained redundant terminology.",
       "options": [
-        "placate",
-        "placating",
-        "placation",
-        "placated"
+        "concise",
+        "verbose",
+        "verbosity",
+        "verbosely"
       ],
-      "correctIndex": 0,
-      "explanation": "The purpose clause structure 'In an effort to' requires a base verb to complete the infinitive. 'Placate' means to make someone less angry or hostile. The gerund 'placating' is grammatically incorrect after the infinitive 'to' in this context.",
+      "correctIndex": 1,
+      "explanation": "The clue 'contained redundant terminology' indicates that the text uses too many words, making 'verbose' the correct adjective. 'Concise' is the direct antonym, while 'verbosity' is a noun and 'verbosely' is an adverb. The trap 'concise' fails because redundancy is a flaw associated with wordiness, not brevity.",
       "words": [
-        "placate"
+        "verbose"
       ]
     },
     {
       "id": 7,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The discovery of penicillin had a ____ impact on modern medicine, fundamentally altering the treatment of infectious diseases globally.",
+      "prompt": "Given the volatility of the stock market, financial advisors urge novice investors to be exceptionally ____ when committing large sums of capital.",
       "options": [
-        "profoundly",
-        "profoundness",
-        "profound",
-        "profundity"
+        "circumspect",
+        "circumspection",
+        "circumspectly",
+        "reckless"
       ],
-      "correctIndex": 2,
-      "explanation": "The noun 'impact' requires an adjective modifier following the article 'a'. 'Profound' is the correct adjective indicating great depth or intensity. The adverb 'profoundly' cannot directly modify the noun 'impact'.",
+      "correctIndex": 0,
+      "explanation": "The adjective 'circumspect' fits after 'to be exceptionally', meaning cautious and taking all circumstances into account. 'Circumspection' is a noun, 'circumspectly' is an adverb, and 'reckless' is an antonym. The trap 'reckless' fails because volatile market conditions warrant prudence rather than carelessness.",
       "words": [
-        "profound"
+        "circumspect"
       ]
     },
     {
       "id": 8,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "It would be extremely ____ to assume that geopolitical stability can be maintained without continuous diplomatic dialogue.",
+      "prompt": "Despite prolonged diplomatic negotiations, the faction remained ____, refusing to compromise on their core policy demands.",
       "options": [
-        "naively",
-        "naive",
-        "naivety",
-        "naivete"
+        "flexible",
+        "intransigent",
+        "intransigence",
+        "intransigently"
       ],
       "correctIndex": 1,
-      "explanation": "The predicate structure 'It would be [adverb] [adjective]' requires the adjective 'naive' to describe the dummy pronoun clause. 'Naive' means showing a lack of experience or judgment. The noun forms 'naivety' or 'naivete' fail grammatically in this complement position.",
+      "explanation": "The phrase 'refusing to compromise' defines the adjective 'intransigent'. 'Flexible' is an antonym, while 'intransigence' (noun) and 'intransigently' (adverb) do not fit the predicate adjective structure following 'remained'. The antonym trap 'flexible' fails because the sentence explicitly highlights an unwillingness to yield.",
       "words": [
-        "naive"
+        "intransigent"
       ]
     },
     {
       "id": 9,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Urban planners introduced stringent zoning regulations to ____ the risks associated with unchecked real estate development in flood-prone areas.",
+      "prompt": "In a surprisingly ____ gesture, the victorious candidate thanked her opponent for a well-fought and honorable campaign.",
       "options": [
-        "mitigation",
-        "mitigating",
-        "mitigate",
-        "mitigated"
+        "magnanimous",
+        "magnanimity",
+        "magnanimously",
+        "vindictive"
       ],
-      "correctIndex": 2,
-      "explanation": "The infinitive structure 'to [verb]' requires the base verb 'mitigate', which collocates naturally with 'risks'. 'Mitigate' means to make something less severe or harsh. The noun 'mitigation' cannot function as the verb in an infinitive clause.",
+      "correctIndex": 0,
+      "explanation": "The noun 'gesture' requires a modifying adjective; 'magnanimous' means generous or forgiving toward a rival. 'Magnanimity' is a noun, 'magnanimously' is an adverb, and 'vindictive' is an antonym meaning vengeful. The trap 'vindictive' fails because thanking an opponent is a noble and generous act, not a spiteful one.",
       "words": [
-        "mitigate"
+        "magnanimous"
       ]
     },
     {
       "id": 10,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The central bank decided to raise interest rates in order to ____ consumer confidence and stabilize the fluctuating national currency.",
+      "prompt": "Working continuous double shifts without adequate sleep will inevitably ____ even the most resilient healthcare workers.",
       "options": [
-        "bolster",
-        "bolstered",
-        "bolstering",
-        "bolsterer"
+        "enervate",
+        "enervated",
+        "enervation",
+        "invigorate"
       ],
       "correctIndex": 0,
-      "explanation": "The phrase 'in order to' takes a base verb to express purpose. 'Bolster' collocates strongly with abstract nouns like 'confidence' and means to support or strengthen. The past tense 'bolstered' is ungrammatical following 'in order to'.",
+      "explanation": "The modal auxiliary 'will' followed by the adverb 'inevitably' requires a base verb; 'enervate' means to drain of energy or weaken. 'Enervated' is a past participle, 'enervation' is a noun, and 'invigorate' is an antonym meaning to energize. The trap 'invigorate' fails because overworking without rest reduces physical stamina rather than strengthening it.",
       "words": [
-        "bolster"
+        "enervate"
       ]
     }
   ]

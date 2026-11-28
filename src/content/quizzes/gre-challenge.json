@@ -8,196 +8,196 @@
     "You have 60 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-11-22",
+  "week": "2026-11-29",
   "questions": [
     {
       "id": 1,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Despite the department's longstanding policy against unsanctioned fieldwork, the senior researcher chose to ____ in the junior faculty's unconventional expedition, tacitly approving the endeavor without formally signing off on it.",
+      "prompt": "Faced with an unprecedented market crash, the chief financial officer remained remarkably ______, methodically scrutinizing every balance sheet before committing any emergency reserves.",
       "options": [
-        "acquiesce",
-        "meddle",
-        "proselytize",
-        "equivocate",
-        "demur"
+        "circumspect",
+        "pedantic",
+        "obsequious",
+        "intransigent",
+        "impetuous"
       ],
       "correctIndex": 0,
-      "explanation": "The context clue 'tacitly approving the endeavor without formally signing off' signals an unspoken agreement or reluctant submission, making 'acquiesce' the exact fit. 'Demur' is an antonym trap meaning to raise objections. 'Equivocate' implies speaking evasively rather than allowing the action to proceed.",
+      "explanation": "The context clues 'methodically scrutinizing' and 'before committing' point to a quality of prudent caution, making 'circumspect' (wary, cautious) the exact fit. 'Pedantic' is a trap because both involve attention to detail, but pedantry implies a tiresome fixation on trivial rules rather than wise caution. 'Intransigent' implies stubbornness, which is unsupported by the clue of careful review.",
       "words": [
-        "acquiesce"
+        "circumspect"
       ]
     },
     {
       "id": 2,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "The econometrician's monograph on liquidity cascades was so thoroughly ____ that even seasoned central bankers struggled to parse its denser mathematical proofs.",
+      "prompt": "Despite weeks of mediation between union leaders and factory management, negotiations collapsed largely due to the director’s ______ stance on wage increases, refusing to yield even a fraction of a percent.",
       "options": [
-        "abstruse",
-        "pellucid",
-        "derivative",
-        "salubrious",
-        "tendentious"
+        "expedient",
+        "intransigent",
+        "magnanimous",
+        "circumspect",
+        "frugal"
       ],
-      "correctIndex": 0,
-      "explanation": "The clue that seasoned experts 'struggled to parse its denser mathematical proofs' calls for a word denoting obscurity or extreme difficulty to comprehend, which perfectly defines 'abstruse'. 'Pellucid' is a direct antonym trap meaning crystal clear. 'Derivative' fails because the issue is incomprehensibility, not lack of originality.",
+      "correctIndex": 1,
+      "explanation": "The phrase 'refusing to yield even a fraction' describes an uncompromising, obstinate posture, which directly defines 'intransigent'. 'Frugal' might tempt candidates due to the fiscal context, but frugality relates to careful spending rather than rigid stubbornness in negotiations. 'Expedient' is an incorrect contrast because an expedient person would compromise to reach a quick solution.",
       "words": [
-        "abstruse"
+        "intransigent"
       ]
     },
     {
       "id": 3,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "When presented with an unexpected grant to establish a high-performance computing lab, the institute's faculty responded with ____, drafting the operational blue-prints in a matter of days.",
+      "prompt": "In a surprisingly ______ gesture, the victorious candidate not only praised her defeated opponent’s integrity but also invited him to co-chair the state development council.",
       "options": [
-        "torpor",
-        "alacrity",
-        "diffidence",
-        "circumspection",
-        "petulance"
+        "heterogeneous",
+        "expedient",
+        "magnanimous",
+        "tenacious",
+        "pedantic"
       ],
-      "correctIndex": 1,
-      "explanation": "The fact that the faculty drafted complex blueprints 'in a matter of days' indicates brisk and cheerful readiness, matching 'alacrity'. 'Torpor' and 'diffidence' are antonymous traps suggesting lethargy or timidity. 'Circumspection' incorrectly implies caution rather than swift, eager action.",
+      "correctIndex": 2,
+      "explanation": "Praising a defeated rival and offering him a prestigious post exemplifies noble generosity toward an adversary, which matches 'magnanimous'. 'Expedient' is a common distractor because political acts can be self-serving or practical, but the tone of 'surprisingly' and the act itself emphasize generosity over mere convenience. 'Tenacious' refers to persistence and fails to capture the forgiving spirit.",
       "words": [
-        "alacrity"
+        "magnanimous"
       ]
     },
     {
       "id": 4,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Known for his strict adherence to an almost ____ routine, the distinguished mathematics professor resided in a sparsely furnished room and ate the simplest fare, entirely indifferent to worldly luxury.",
+      "prompt": "The relentless summer heat wave in New Delhi, coupled with frequent power outages, served to completely ______ the field researchers, leaving them with neither the stamina nor the motivation to collect data.",
       "options": [
-        "sybaritic",
-        "ascetic",
-        "mercurial",
-        "epicurean",
-        "profligate"
+        "mollify",
+        "enervate",
+        "exonerate",
+        "galvanize",
+        "confound"
       ],
       "correctIndex": 1,
-      "explanation": "Living in a 'sparsely furnished room' and showing indifference to luxury points directly to self-denial and austere living, defining 'ascetic'. 'Sybaritic' and 'epicurean' are precise opposite traps meaning devoted to pleasure and luxury. 'Mercurial' refers to volatile temperament, which is unsupported by the context.",
+      "explanation": "The clue 'leaving them with neither the stamina nor the motivation' points to a word meaning to drain of energy, which is 'enervate'. 'Galvanize' is an antonym trap meaning to spur into action. 'Mollify' means to placate or soothe, which does not fit the physical exhaustion caused by intense heat.",
       "words": [
-        "ascetic"
+        "enervate"
       ]
     },
     {
       "id": 5,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Faced with definitive forensic proof that contradicted his initial claims, the diplomat had no choice but to publicly ____ his previous statements regarding the treaty violation.",
+      "prompt": "Rather than evaluating the conceptual brilliance of the student's thesis, the external examiner offered a purely ______ critique, obsessing over minor formatting anomalies and archaic punctuation rules.",
       "options": [
-        "promulgate",
-        "repudiate",
-        "corroborate",
-        "dissemble",
-        "substantiate"
+        "magnanimous",
+        "pedantic",
+        "judicious",
+        "circumspect",
+        "reprehensible"
       ],
       "correctIndex": 1,
-      "explanation": "Because 'definitive forensic proof contradicted' the earlier claims, the diplomat is forced to reject or renounce them, making 'repudiate' the right choice. 'Corroborate' and 'substantiate' are trap opposites meaning to confirm or support. 'Dissemble' means to conceal one's true motives, which does not fit the forced public retraction.",
+      "explanation": "The contrast with 'conceptual brilliance' and the focus on 'minor formatting anomalies and archaic punctuation' indicates narrow, ostentatious concern with trivial rules, the precise definition of 'pedantic'. 'Reprehensible' is too severe as nitpicking is annoying but rarely morally blameworthy. 'Judicious' is an antonym denoting good judgment.",
       "words": [
-        "repudiate"
+        "pedantic"
       ]
     },
     {
       "id": 6,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Although urban planners envisioned a comprehensive municipal transit network, the published roadmap remained frustratingly ____, lacking specific funding sources, stations, or construction timelines.",
+      "prompt": "The government adopted an economically ______ policy of subsidizing local manufacturing; while unprincipled in the eyes of strict free-marketeers, it provided rapid short-term industrial growth.",
       "options": [
-        "lucid",
-        "nebulous",
-        "exacting",
-        "definitive",
-        "stringent"
+        "irascible",
+        "expedient",
+        "austere",
+        "heterogeneous",
+        "pedantic"
       ],
       "correctIndex": 1,
-      "explanation": "The clue 'lacking specific funding sources, stations, or construction timelines' demonstrates that the plan is vague, hazy, and ill-defined, matching 'nebulous'. 'Lucid' and 'definitive' represent antonym traps describing clarity and finality. 'Stringent' suggests strictness, which is irrelevant to vagueness.",
+      "explanation": "The contrast between being 'unprincipled' and delivering 'rapid short-term' utility denotes an action chosen for convenience or immediate advantage, perfectly matched by 'expedient'. 'Austere' might tempt students thinking of strict economics, but it contradicts the idea of offering subsidies. 'Pedantic' does not fit policy decisions motivated by pragmatic convenience.",
       "words": [
-        "nebulous"
+        "expedient"
       ]
     },
     {
       "id": 7,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "The internal audit revealed a(n) ____ oversight in the financial statements: an entire foreign subsidiary's multimillion-dollar operating losses had been omitted from the consolidated balance sheet.",
+      "prompt": "Disgusted by the junior executive’s ______ behavior—laughing obnoxiously at the CEO's driest jokes and running trivial errands—the senior board members questioned his professional self-respect.",
       "options": [
-        "inconsequential",
-        "egregious",
-        "trifling",
-        "fortuitous",
-        "fastidious"
+        "obsequious",
+        "irascible",
+        "tenacious",
+        "circumspect",
+        "magnanimous"
       ],
-      "correctIndex": 1,
-      "explanation": "Omitting an entire subsidiary's multimillion-dollar losses is an extraordinarily flagrant and shocking blunder, perfectly captured by 'egregious'. 'Inconsequential' and 'trifling' serve as direct antonym traps that downplay the severity. 'Fastidious' implies meticulous care, the exact opposite of such a catastrophic omission.",
+      "correctIndex": 0,
+      "explanation": "Excessively fawning behavior, such as laughing at bad jokes and running menial errands to curry favor, is described as 'obsequious'. 'Circumspect' fails because careful caution does not entail sycophancy. 'Irascible' is an antonym in tone, meaning easily angered rather than servile.",
       "words": [
-        "egregious"
+        "obsequious"
       ]
     },
     {
       "id": 8,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Because the regulatory committee conducted merely a ____ inspection of the civil infrastructure, they failed to spot the structural fractures that led to the bridge's sudden failure months later.",
+      "prompt": "Known throughout the department for his ______ temper, the professor would unleash scathing diatribes at the slightest sound of a pen clicking or a student arriving seconds late.",
       "options": [
-        "punctilious",
-        "cursory",
-        "scrupulous",
-        "trenchant",
-        "pedantic"
+        "placid",
+        "irascible",
+        "frugal",
+        "impassive",
+        "circumspect"
       ],
       "correctIndex": 1,
-      "explanation": "Failing to spot visible structural flaws implies the inspection was hasty, perfunctory, and superficial, which is the definition of 'cursory'. 'Punctilious' and 'scrupulous' form a tempting trap pair denoting thoroughness and attention to detail. 'Trenchant' means incisive or sharp, which does not apply to a physical safety inspection.",
+      "explanation": "The prompt describes someone who reacts furiously to trivial irritations like a clicking pen, identifying him as 'irascible' (hot-tempered, easily provoked). 'Placid' and 'impassive' are direct antonyms implying calm or lack of emotion. 'Frugal' is irrelevant to temperament.",
       "words": [
-        "cursory"
+        "irascible"
       ]
     },
     {
       "id": 9,
       "type": "Sentence Equivalence",
       "label": "Sentence Equivalence",
-      "prompt": "The startup's board members were stunned by the founder's ____ decision to risk the firm’s entire treasury on an unproven algorithmic trading strategy.",
+      "prompt": "Having grown up during a period of severe economic scarcity, the retired engineer maintained a ______ lifestyle, mending his own clothes and reusing envelopes long after he had acquired considerable wealth.",
       "options": [
-        "audacious",
-        "circumspect",
-        "prudent",
-        "daring",
-        "placid",
-        "soporific"
-      ],
-      "correctIndex": 0,
-      "correctIndices": [
-        0,
-        3
-      ],
-      "explanation": "Risking the entire corporate treasury on an unproven strategy indicates extreme boldness and recklessness, for which 'audacious' and 'daring' provide identical meaning. 'Circumspect' and 'prudent' form a synonym pair that means cautious, representing the exact opposite of the founder's behavior. 'Placid' and 'soporific' relate to calmness or sleepiness, which do not fit.",
-      "words": [
-        "audacious"
-      ]
-    },
-    {
-      "id": 10,
-      "type": "Sentence Equivalence",
-      "label": "Sentence Equivalence",
-      "prompt": "Following intense domestic backlash and legal challenges in the apex court, the administration was compelled to ____ the contentious export levy before it took effect.",
-      "options": [
-        "promulgate",
-        "rescind",
-        "repeal",
-        "enact",
-        "disseminate",
-        "bolster"
+        "miserly",
+        "frugal",
+        "thrifty",
+        "parsimonious",
+        "indolent",
+        "prodigal"
       ],
       "correctIndex": 1,
       "correctIndices": [
         1,
         2
       ],
-      "explanation": "Because of severe backlash and judicial intervention, the government was forced to cancel or officially revoke the measure, making 'rescind' and 'repeal' the correct equivalent pair. 'Promulgate' and 'enact' form a tempting pair meaning to issue or put into law, but they contradict the concession implied by 'compelled'. 'Bolster' incorrectly suggests strengthening the tax.",
+      "explanation": "The sentence emphasizes prudence and economy without inherently casting moral blame, best captured by 'frugal' and 'thrifty'. The pair 'miserly' and 'parsimonious' forms a tempting synonym pair that conveys excessive, mean-spirited stinginess, but the context neutrally explains it as a humble habit rooted in past scarcity rather than malice. 'Prodigal' is an antonym.",
       "words": [
-        "rescind"
+        "frugal"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "Sentence Equivalence",
+      "label": "Sentence Equivalence",
+      "prompt": "Despite encountering formidable bureaucratic resistance and repeated rejections from funding agencies, the young researcher was ______ in her pursuit of the novel vaccine trial.",
+      "options": [
+        "obstinate",
+        "tenacious",
+        "dogged",
+        "erratic",
+        "indifferent",
+        "recalcitrant"
+      ],
+      "correctIndex": 1,
+      "correctIndices": [
+        1,
+        2
+      ],
+      "explanation": "The context calls for an admirable persistence in the face of obstacles, matched by 'tenacious' and 'dogged'. The pair 'obstinate' and 'recalcitrant' is a tempting synonym trap meaning stubborn and uncooperative, but both carry pejorative connotations that clash with the sentence's admiring tone toward scientific determination.",
+      "words": [
+        "tenacious"
       ]
     }
   ]

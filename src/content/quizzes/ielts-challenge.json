@@ -8,178 +8,176 @@
     "You have 40 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-11-15",
+  "week": "2026-11-29",
   "questions": [
     {
       "id": 1,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Many candidates who secure high scores in IELTS Writing Task 2 manage to ____ a profound understanding of complex global issues in their essays.",
+      "prompt": "In IELTS Writing Task 2, candidates who adopt a ____ tone when addressing counterarguments tend to demonstrate higher lexical sophistication and emotional maturity.",
       "options": [
-        "articulate",
-        "pronounce",
-        "whisper",
-        "verbalize"
+        "conciliatory",
+        "lethargic",
+        "opaque",
+        "heterogeneous"
       ],
       "correctIndex": 0,
-      "explanation": "The context requires a verb that forms a natural academic collocation with 'a profound understanding' or complex ideas. 'Articulate' precisely means to express an idea clearly and coherently in formal academic writing. While 'verbalize' is a synonym, 'articulate an understanding/idea' is the standard high-level collocation recognized in IELTS Lexical Resource.",
+      "explanation": "The context requires an adjective describing a diplomatic or peacemaking tone suitable for addressing opposing views in an academic essay. 'Conciliatory' naturally collocates with 'tone' to mean attempting to reconcile or pacify. The trap option 'opaque' refers to something difficult to understand, which does not fit the context of addressing counterarguments diplomatically.",
       "words": [
-        "articulate",
-        "profound"
+        "conciliatory"
       ]
     },
     {
       "id": 2,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The government introduced new educational subsidies to ____ the financial burden on rural families striving for higher education.",
+      "prompt": "Test takers are strongly advised to ____ from using informal slang or shortcuts in Task 1 reports to avoid losing marks under Lexical Resource.",
       "options": [
-        "alleviate",
-        "comfort",
-        "lighten up",
-        "mellow"
+        "scrutinize",
+        "precipitate",
+        "abstain",
+        "frugal"
       ],
-      "correctIndex": 0,
-      "explanation": "The noun 'burden' strongly collocates with the academic verb 'alleviate' (to alleviate the burden). 'Comfort' applies to people rather than abstract financial difficulties, and 'lighten up' is an informal phrasal verb unsuitable for academic writing.",
+      "correctIndex": 2,
+      "explanation": "The verb 'abstain' naturally collocates with the preposition 'from' to mean refraining from an action, such as using informal language. 'Scrutinize' takes a direct object without 'from' and means to examine closely, making it grammatically incorrect here.",
       "words": [
-        "alleviate"
+        "abstain"
       ]
     },
     {
       "id": 3,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Researchers identified a statistical ____ in the demographic data, which challenged long-held assumptions about urbanization in India.",
+      "prompt": "The sudden introduction of strict environmental policies can ____ a major shift in public behavior across urban centers in India.",
       "options": [
-        "anomaly",
-        "strangeness",
-        "deviationist",
-        "unconformity"
+        "precipitate",
+        "tenacious",
+        "plethora",
+        "ingenuous"
       ],
       "correctIndex": 0,
-      "explanation": "In academic research contexts, an unexpected or irregular data point is formally referred to as a 'statistical anomaly'. Terms like 'strangeness' are far too informal and imprecise for academic IELTS reading and writing passages.",
+      "explanation": "Precipitate' functions as a verb meaning to cause an event or change to happen suddenly or unexpectedly. The trap option 'plethora' is a noun meaning an abundance, which cannot fill the verb position required after the modal verb 'can'.",
       "words": [
-        "anomaly"
+        "precipitate"
       ]
     },
     {
       "id": 4,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Adopting sustainable agricultural methods can help ____ the environmental impact of rapid industrial development.",
+      "prompt": "Examiners will ____ every paragraph of your writing response to evaluate coherence, cohesive devices, and grammatical accuracy.",
       "options": [
-        "mitigate",
-        "appease",
-        "assuage",
-        "soften"
+        "abstain",
+        "scrutinize",
+        "impetuous",
+        "gregarious"
       ],
-      "correctIndex": 0,
-      "explanation": "Mitigate' forms a classic academic collocation with 'impact' (to mitigate the impact/risk/effects of something). While 'appease' and 'assuage' mean to pacify or lessen, they typically collocate with emotions, fears, or people rather than environmental impacts.",
+      "correctIndex": 1,
+      "explanation": "Scrutinize' means to examine or inspect closely and critically, perfectly matching the action of an examiner evaluating a text. The trap option 'impetuous' is an adjective meaning acting quickly without thought, which does not fit the verb position.",
       "words": [
-        "mitigate"
+        "scrutinize"
       ]
     },
     {
       "id": 5,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Including relevant statistical evidence in IELTS Writing Task 1 helps to ____ the arguments presented in the description.",
+      "prompt": "India's population is highly ____, comprising diverse linguistic, cultural, and socioeconomic backgrounds across its various states.",
       "options": [
-        "bolster",
-        "inflate",
-        "escalate",
-        "maximize"
+        "opaque",
+        "heterogeneous",
+        "frugal",
+        "tenacious"
       ],
-      "correctIndex": 0,
-      "explanation": "To strengthen, support, or uphold an argument or position, the precise academic verb is 'bolster' (bolster an argument/claim). 'Inflate' carrying a negative connotation of artificially expanding something, making it incorrect here.",
+      "correctIndex": 1,
+      "explanation": "Heterogeneous' means diverse in character or content, which naturally collocates with descriptions of varied populations or samples. The trap option 'opaque' means non-transparent or difficult to understand, which misrepresents demographic diversity.",
       "words": [
-        "bolster"
+        "heterogeneous"
       ]
     },
     {
       "id": 6,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The candidate's ____ attempt to memorize entire sample essays ultimately led to lower scores in the Lexical Resource criterion.",
+      "prompt": "A candidate's ____ approach to proofreading their final essay often prevents simple grammatical and spelling errors.",
       "options": [
-        "naive",
-        "uneducated",
-        "innocent",
-        "ignorant"
+        "meticulous",
+        "lethargic",
+        "ingenuous",
+        "impetuous"
       ],
       "correctIndex": 0,
-      "explanation": "The adjective 'naive' describes a lack of experience, judgment, or wisdom in an academic or strategic context (e.g., a naive attempt/belief). 'Innocent' relates to guilt or moral purity, which does not fit the context of exam preparation strategies.",
+      "explanation": "Meticulous' means showing great attention to detail and naturally collocates with words like 'approach', 'care', or 'planning'. The trap option 'impetuous' means acting rashly without thinking, which is the exact opposite of careful proofreading.",
       "words": [
-        "naive"
+        "meticulous"
       ]
     },
     {
       "id": 7,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The policy change had a ____ impact on the economy, altering trade dynamics across several manufacturing sectors.",
+      "prompt": "Students facing intense exam stress may become mentally ____, making it difficult to maintain focus during the 60-minute Reading test.",
       "options": [
-        "profound",
-        "bottomless",
-        "steep",
-        "thoroughgoing"
+        "tenacious",
+        "lethargic",
+        "conciliatory",
+        "gregarious"
       ],
-      "correctIndex": 0,
-      "explanation": "Profound' collocates strongly with abstract nouns like 'impact', 'effect', 'change', and 'understanding' to signal great depth or seriousness. 'Bottomless' is figurative and inappropriate for formal academic discourse.",
+      "correctIndex": 1,
+      "explanation": "Lethargic' describes a state of sluggishness, tiredness, or lack of energy, which fits the mental state described during intense stress. The trap option 'tenacious' means persistent or determined, which would be a positive quality rather than a hindrance to focus.",
       "words": [
-        "profound"
+        "lethargic"
       ]
     },
     {
       "id": 8,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Local officials attempted to ____ angry residents by promising immediate infrastructure repairs following the monsoon damage.",
+      "prompt": "The bar chart provides a ____ of data regarding regional energy consumption over a twenty-year period.",
       "options": [
-        "placate",
-        "mitigate",
-        "dilute",
-        "reconciliate"
+        "plethora",
+        "frugal",
+        "opaque",
+        "heterogeneous"
       ],
       "correctIndex": 0,
-      "explanation": "The target word 'placate' means to make someone less angry or hostile, taking a person or group as its direct object (placate residents/voters). 'Mitigate' applies to abstract situations or damage, not direct human emotions or people.",
+      "explanation": "Plethora' is a noun meaning a large or excessive amount of something, commonly used as 'a plethora of [noun]'. The trap option 'frugal' is an adjective meaning economical or simple, which cannot follow the indefinite article 'a' to govern 'of data'.",
       "words": [
-        "placate",
-        "mitigate"
+        "plethora"
       ]
     },
     {
       "id": 9,
       "type": "Word Form",
       "label": "Word Form",
-      "prompt": "The speaker demonstrated exceptional ____ during the IELTS Speaking test, explaining intricate cultural concepts with ease.",
+      "prompt": "Achieving a Band 8 in IELTS requires ____ effort and persistent practice over several months.",
       "options": [
-        "articulation",
-        "articulate",
-        "articulated",
-        "articulately"
+        "tenacity",
+        "tenacious",
+        "tenaciously",
+        "tenaciousness"
       ],
-      "correctIndex": 0,
-      "explanation": "The sentence structure requires a noun following the adjective 'exceptional'. 'Articulation' is the noun form of the family. 'Articulately' is an adverb, and 'articulate' is either an adjective or verb.",
+      "correctIndex": 1,
+      "explanation": ": The blank modifies the noun 'effort', requiring the adjective form 'tenacious'. The trap option 'tenacity' is the noun form, which cannot directly modify 'effort' in this context.",
       "words": [
-        "articulate"
+        "tenacious"
       ]
     },
     {
       "id": 10,
       "type": "Word Form",
       "label": "Word Form",
-      "prompt": "The implementation of renewable energy sources provided significant ____ of pollution levels in major urban centers.",
+      "prompt": "Living ____ while studying abroad enables students to manage their limited finances effectively.",
       "options": [
-        "alleviation",
-        "alleviate",
-        "alleviated",
-        "alleviating"
+        "frugal",
+        "frugality",
+        "frugally",
+        "frugalness"
       ],
-      "correctIndex": 0,
-      "explanation": "The blank comes after the adjective 'significant' and before the preposition 'of', requiring the noun form 'alleviation'. 'Alleviate' is the verb root and cannot function as the head of a noun phrase.",
+      "correctIndex": 2,
+      "explanation": "The blank modifies the verb phrase 'living', requiring the adverb form 'frugally'. The trap option 'frugal' is the adjective form, which cannot modify a verb.",
       "words": [
-        "alleviate"
+        "frugal"
       ]
     }
   ]
