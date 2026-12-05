@@ -8,177 +8,176 @@
     "You have 40 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-11-15",
+  "week": "2026-12-06",
   "questions": [
     {
       "id": 1,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "During the monsoon season, the urban planning committee attempted to mitigate the severe flooding caused by rapid urbanization. Their proposed infrastructure upgrades were designed to all____ the burden on the city's aging drainage systems.\nWhich option correctly completes the word all____ in the paragraph?",
+      "prompt": "During the archaeological survey in the Western Ghats, researchers uncovered an untouched cave sanctuary that had remained sealed for millennia. The interior was preserved in its pris____ condition, entirely free from modern atmospheric pollutants and vandalism.",
       "options": [
-        "alleviate",
-        "allocate",
-        "allude",
-        "allergen"
+        "pristine",
+        "prism",
+        "prismatic",
+        "prison"
       ],
       "correctIndex": 0,
-      "explanation": "The context discusses reducing or lessening the burden on drainage systems during heavy rain. 'Alleviate' means to make a problem or suffering less severe. The trap 'allocate' starts with 'all' but means to distribute resources, which does not fit the context.",
+      "explanation": "The contextual clues 'untouched' and 'entirely free from modern atmospheric pollutants' indicate an immaculate, undamaged state. 'Pristine' correctly fits both the root letters and this definition. 'Prismatic' is a morphological distractor relating to light refraction rather than preservation.",
       "words": [
-        "alleviate"
+        "pristine"
       ]
     },
     {
       "id": 2,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Seismologists monitoring the Deccan Traps observed a sudden spike in seismic activity that did not align with historical patterns. This geothermal anom____ puzzled researchers, who initially suspected an instrument calibration error.\nWhich option correctly completes the word anom____ in the paragraph?",
+      "prompt": "The principal convened a meeting to adm____ the senior researchers for repeatedly ignoring laboratory safety protocols. While she recognized their groundbreaking discoveries, she stressed that procedural violations could endanger the entire faculty.",
       "options": [
-        "anomaly",
-        "anonymity",
-        "anomie",
-        "anomalous"
+        "admonish",
+        "admit",
+        "admire",
+        "admix"
       ],
       "correctIndex": 0,
-      "explanation": "The passage describes an unexpected spike in activity that deviates from historical norms, requiring a noun. 'Anomaly' means something that deviates from what is standard, normal, or expected. 'Anomalous' is an adjective form and thus grammatically incorrect here.",
+      "explanation": "The context of addressing 'repeatedly ignoring laboratory safety protocols' and 'procedural violations' points to a formal reprimand. 'Admonish' means to warn or reprimand someone firmly. 'Admire' is an antonym trap based on the later clause recognizing their achievements.",
       "words": [
-        "anomaly"
+        "admonish"
       ]
     },
     {
       "id": 3,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "During the international trade summit, the ambassador was commended for her ability to artic____ complex economic policy proposals clearly to foreign delegates. Her persuasive speech helped bridge the diplomatic divide between the participating nations.\nWhich option correctly completes the word artic____ in the paragraph?",
+      "prompt": "Despite facing relentless opposition and personal attacks throughout the border dispute negotiations, the diplomat harbored no ran____ toward his counterparts. Instead, he maintained an objective stance that ultimately produced an enduring bilateral treaty.",
       "options": [
-        "articulate",
-        "artifice",
-        "article",
-        "artifact"
+        "rancor",
+        "random",
+        "rancid",
+        "ranking"
       ],
       "correctIndex": 0,
-      "explanation": "The prompt describes expressively conveying complex policy proposals clearly in speech. 'Articulate' means to express an idea or feeling fluently and coherently. The trap 'artifice' relates to deception and does not fit the context.",
+      "explanation": "The contrast with 'facing relentless opposition and personal attacks' and maintaining an 'objective stance' indicates absence of deep-seated bitterness or ill will. 'Rancor' precisely denotes bitterness or resentment. 'Rancid' relates to stale or spoiled organic matter rather than emotional malice.",
       "words": [
-        "articulate"
+        "rancor"
       ]
     },
     {
       "id": 4,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Architects studying historical structures in South Asia often notice unique design choices specific to individual master builders. These idio____ stylistic elements reflect personal artistic preferences rather than the dominant regional trends of the era.\nWhich option correctly completes the word idio____ in the paragraph?",
+      "prompt": "Sociological studies of urbanization in Bengaluru indicate that modern migrants often develop tran____ relationships rather than lifelong community ties. Because career opportunities require frequent relocation, these brief associations dissolve almost as rapidly as they form.",
       "options": [
-        "idiosyncratic",
-        "idiomatic",
-        "idiopathic",
-        "idiosyncrasy"
+        "transient",
+        "transactional",
+        "transverse",
+        "transit"
       ],
       "correctIndex": 0,
-      "explanation": "The word modifies 'stylistic elements' and refers to unique, personal traits of individual builders. 'Idiosyncratic' is an adjective meaning peculiar or individual. 'Idiosyncrasy' is a noun and cannot modify 'stylistic elements' directly.",
+      "explanation": "The phrase 'brief associations dissolve almost as rapidly as they form' in contrast to 'lifelong community ties' defines impermanence. 'Transient' means lasting only for a short time. 'Transactional' might seem plausible in urban sociology, but it does not capture the passage's explicit focus on brief temporal duration.",
       "words": [
-        "idiosyncratic"
+        "transient"
       ]
     },
     {
       "id": 5,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "While historians often focus on grand battles, everyday historical artifacts offer equal insight into ancient civilizations. Scholars analyzing household pottery gain valuable knowledge about the mun____ tasks of daily domestic life.\nWhich option correctly completes the word mun____ in the paragraph?",
+      "prompt": "The research committee faced a serious pau____ of reliable empirical data regarding microclimate changes in rural Maharashtra. Without adequate baseline measurements, the climatologists were unable to formulate definitive long-term projections.",
       "options": [
-        "mundane",
-        "municipal",
-        "munificent",
-        "munition"
+        "paucity",
+        "pause",
+        "paunch",
+        "pauper"
       ],
       "correctIndex": 0,
-      "explanation": "The clue contrasts grand battles with 'everyday' and 'daily domestic life'. 'Mundane' means lacking interest or excitement; dull or ordinary. 'Municipal' relates to civic affairs and is incorrect.",
+      "explanation": "The clue 'Without adequate baseline measurements' directly signals a scarcity or lack of data. 'Paucity' means the presence of something only in small or insufficient quantities. 'Pause' is grammatically incorrect in this noun phrase requiring a quantitative measure.",
       "words": [
-        "mundane"
+        "paucity"
       ]
     },
     {
       "id": 6,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "The management tried to plac____ the striking workers by offering modest concessions regarding break schedules. However, the employees demanded comprehensive wage reforms before returning to duty.\nWhich option correctly completes the word plac____ in the paragraph?",
+      "prompt": "Although several corporate conglomerates attempted to fl____ environmental regulations by discharging untreated runoff into the river, regulatory inspectors imposed severe statutory penalties. These punitive measures signaled that deliberate noncompliance would no longer be tolerated.",
       "options": [
-        "placate",
-        "placebo",
-        "placid",
-        "placard"
+        "flout",
+        "flourish",
+        "flounder",
+        "float"
       ],
       "correctIndex": 0,
-      "explanation": "The paragraph describes management trying to calm or satisfy dissatisfied workers with concessions. 'Placate' means to make someone less angry or hostile. 'Placid' is an adjective meaning calm, which does not fit the verb slot.",
+      "explanation": "The phrases 'discharging untreated runoff' and 'deliberate noncompliance' clearly signal openly defying or ignoring rules. 'Flout' means to openly disregard a rule or law. 'Flounder' is a common phonetic trap meaning to struggle clumsily rather than to intentionally disobey.",
       "words": [
-        "placate"
+        "flout"
       ]
     },
     {
       "id": 7,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "The invention of the zero in ancient Indian mathematics had a prof____ impact on global computation and scientific development. Its introduction revolutionized numerical systems and enabled advanced astronomical calculations.\nWhich option correctly completes the word prof____ in the paragraph?",
+      "prompt": "Public health officials in New Delhi introduced targeted subsidies to all____ the burden of seasonal healthcare costs on lower-income households. By lowering direct out-of-pocket medical expenses, the initiative provided immediate financial relief to thousands of families.",
       "options": [
-        "profound",
-        "profuse",
-        "proficient",
-        "profligate"
+        "alleviate",
+        "allocate",
+        "allude",
+        "ally"
       ],
       "correctIndex": 0,
-      "explanation": "The context describes a revolutionary, far-reaching impact on global mathematics. 'Profound' means very great or intense. 'Profuse' means plentiful or abundant, which is less appropriate for describing historical impact.",
+      "explanation": "The clue 'provided immediate financial relief' demonstrates that the goal was to make burdens less severe. 'Alleviate' means to make suffering or a deficiency less severe. 'Allocate' is an administrative distractor meaning to apportion funds, which does not govern 'the burden' idiomatically.",
       "words": [
-        "profound"
+        "alleviate"
       ]
     },
     {
       "id": 8,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Early researchers were criticized for taking a naiv____ approach to ecological conservation by ignoring local community needs. They wrongly assumed that simply establishing protected boundaries would solve deforestation.\nWhich option correctly completes the word naiv____ in the paragraph?",
+      "prompt": "The astronomer noted a puzzling ano____ in the orbital trajectory of the newly discovered celestial body. Because its path diverged significantly from the mathematical model predicted by Newtonian physics, the team initiated further spectroscopic observations.",
       "options": [
-        "naive",
-        "naivety",
-        "navigate",
-        "nainsook"
+        "anomaly",
+        "anonymity",
+        "anode",
+        "anointing"
       ],
       "correctIndex": 0,
-      "explanation": "The text explains that researchers wrongly assumed simple boundaries would work, showing a lack of experience or wisdom. 'Naive' is an adjective meaning showing a lack of experience, wisdom, or judgment. 'Naivety' is a noun.",
+      "explanation": "The clause 'its path diverged significantly from the mathematical model' points to an unexpected deviation or irregularity. 'Anomaly' denotes something that deviates from what is standard, normal, or expected. 'Anonymity' is a distractor describing namelessness rather than physical deviation.",
       "words": [
-        "naive"
+        "anomaly"
       ]
     },
     {
       "id": 9,
       "type": "Vocabulary in Context",
       "label": "Vocabulary in Context",
-      "prompt": "To combat coastal erosion along the eastern peninsula, environmental engineers constructed artificial reefs offshore. These structures helped mitigate the destructive impact of heavy storm surges during the annual cyclone season.\n\nThe word mitigate in the passage is closest in meaning to",
+      "prompt": "Unlike the concise presenters who preceded him at the economics symposium, the final speaker proved extraordinarily garrulous. His digressive anecdotes extended the session by nearly an hour, diluting the impact of his theoretical conclusions.\n\nThe word garrulous in the passage is closest in meaning to",
       "options": [
-        "alleviate",
-        "intensify",
-        "investigate",
-        "generate"
+        "excessively talkative",
+        "intellectually rigorous",
+        "openly hostile",
+        "visibly nervous"
       ],
       "correctIndex": 0,
-      "explanation": "In this context, 'mitigate' means to make less severe or diminish the damage of storm surges. 'Alleviate' is a direct synonym meaning to make a problem less intense. 'Intensify' is an antonym.",
+      "explanation": "The passage contrasts the speaker with 'concise presenters' and notes that his 'digressive anecdotes extended the session by nearly an hour.' This shows 'garrulous' means overly talkative or rambling. 'Intellectually rigorous' misconstrues an academic context as an endorsement of his presentation style.",
       "words": [
-        "mitigate",
-        "alleviate"
+        "garrulous"
       ]
     },
     {
       "id": 10,
       "type": "Vocabulary in Context",
       "label": "Vocabulary in Context",
-      "prompt": "The research team gathered extensive empirical data from multiple agricultural trials across Punjab. They hoped these quantitative findings would bolster their theoretical model regarding crop yields under altered climate conditions.\n\nThe word bolster in the passage is closest in meaning to",
+      "prompt": "The literary critic was well known for his acerbic reviews of contemporary fiction, frequently dismissing bestsellers with biting sarcasm and sharp insults. Authors feared his columns because even minor narrative flaws were dissected without mercy.\n\nThe word acerbic in the passage is closest in meaning to",
       "options": [
-        "reinforce",
-        "undermine",
-        "criticize",
-        "discard"
+        "caustic",
+        "ambiguous",
+        "flattering",
+        "impartial"
       ],
       "correctIndex": 0,
-      "explanation": "The researchers are using empirical data to support or strengthen their theoretical model. 'Bolster' means to support or strengthen, making 'reinforce' the correct choice. 'Undermine' is an antonym.",
+      "explanation": "The passage characterizes the reviews using 'biting sarcasm,' 'sharp insults,' and dissection 'without mercy.' 'Caustic' precisely mirrors 'acerbic' in conveying sharp, biting, or sarcastic criticism. 'Impartial' is incorrect because the critic's intense sarcasm and harshness reflect subjective severity rather than neutral balance.",
       "words": [
-        "bolster"
+        "acerbic"
       ]
     }
   ]

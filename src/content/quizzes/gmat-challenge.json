@@ -8,186 +8,186 @@
     "You have 120 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-11-22",
+  "week": "2026-12-06",
   "questions": [
     {
       "id": 1,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "The board of a major Indian retail conglomerate recently proposed a plan to aggressively expand physical storefronts in Tier-3 cities. However, market analysts argue that the strategy is misguided because rural consumer demand remains unpredictable and fragmented. The analysts suggest that management should instead acquiesce to investor demands for digital-first infrastructure. \n\nWhich of the following, if true, most seriously weakens the market analysts' argument?",
+      "prompt": "An executive at a Bengaluru software firm argued that switching to an open-plan office layout would enhance cross-team collaboration. However, post-implementation data revealed no noticeable increase in collaborative output, leading management to blame employees' social reluctance. This conclusion overlooks the acute paucity of soundproof meeting pods, which forced staff to take client calls outside the main floor and avoid spontaneous discussions altogether.\n\nThe author's argument functions primarily to:",
       "options": [
-        "Tier-3 city consumers have consistently shown a preference for in-person product verification before making high-value purchases.",
-        "Management has already allocated a significant portion of next year's budget to software development.",
-        "Investors are generally unwilling to support long-term capital expenditure plans without immediate returns.",
-        "Competitors in Tier-1 cities are experiencing declining profit margins due to high operational costs.",
-        "Digital infrastructure in rural areas has improved slightly over the past two fiscal quarters."
+        "demonstrate that open-plan layouts invariably damage employee morale in technology firms",
+        "cast doubt on management's explanation by pointing out an unaddressed structural constraint",
+        "show that collaboration can only be nurtured through formal, scheduled client meetings",
+        "suggest that soundproof meeting rooms are sufficient to rectify productivity slumps",
+        "criticize the executive for adopting international workplace design trends prematurely"
       ],
-      "correctIndex": 0,
-      "explanation": "The target word 'acquiesce' means to accept or agree passively. The analysts argue management should yield (acquiesce) to investor demand for digital expansion because rural physical demand is unpredictable; option A directly undermines this by showing strong local consumer demand for physical stores, justifying the physical expansion over yielding to digital-first demands. Option C is a trap because while it discusses investor mindset, it does not address the core issue of consumer purchasing behavior in Tier-3 cities.",
+      "correctIndex": 1,
+      "explanation": "The clue is the phrase 'acute paucity of soundproof meeting pods,' which means a severe scarcity or lack of pods, presenting an alternate physical explanation for the lack of collaboration. Option B correctly identifies that the author uses this fact to challenge management's attribution of the failure solely to social reluctance. Option A is a classic trap because it uses the extreme word 'invariably,' which the author never claims.",
       "words": [
-        "acquiesce"
+        "paucity"
       ]
     },
     {
       "id": 2,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "During the recent regulatory audit, financial consultants discovered several aberrant trading transactions executed by the firm's algorithmic desk during off-peak hours. The head of trading claimed these outliers were merely benign technical glitches caused by a temporary server migration. Consequently, the executive committee decided not to launch a full forensic investigation.\n\nWhich of the following highlights a flaw in the executive committee's reasoning?",
+      "prompt": "Following a quarterly revenue miss, the CEO of an Indian retail aggregator delivered an acerbic assessment of the logistics division during an all-hands call, claiming their delays directly caused customer churn. In response, the logistics director presented audit logs showing that nationwide freight corridors had experienced unprecedented port blockages and customs delays during the exact same period.\n\nThe logistics director's response serves to weaken the CEO's claim by:",
       "options": [
-        "It assumes that server migrations never cause minor execution delays in automated trading systems.",
-        "It takes for granted that abnormal transaction patterns can be dismissed without verifying whether they masked unauthorized activity.",
-        "It fails to consider that the financial consultants were hired specifically to identify software bugs.",
-        "It ignores the possibility that competitors were also experiencing similar algorithmic anomalies.",
-        "It relies on evidence gathered only after the trading desk had already corrected the technical glitch."
+        "showing that the CEO's harsh tone was uncharacteristic of historical leadership practices",
+        "establishing that customer churn is driven primarily by product pricing rather than fulfillment speed",
+        "providing an alternative, external explanation for the performance shortfalls that the CEO attributed to internal failure",
+        "arguing that logistical efficiency cannot be accurately gauged using standard quarterly metrics",
+        "proving that the retail aggregator had deliberately withheld necessary operational funds from port managers"
       ],
-      "correctIndex": 1,
-      "explanation": "The argument describes 'aberrant' (deviating from the norm/abnormal) trades and flaws the decision to accept a simple explanation without investigation. Option B correctly identifies the logical flaw: uncritically accepting that abnormal patterns were harmless without verification. Option A is a trap that reverses the assumption of the trading head rather than pointing out the committee's logical leap.",
+      "correctIndex": 2,
+      "explanation": "The CEO's 'acerbic' (sharply biting, harsh) assessment blamed the internal logistics team, but the director counters with evidence of external port blockages. Option C correctly identifies that the response introduces an external confounding cause, directly undermining the CEO's blame. Option A is a trap because the tone itself ('acerbic') does not affect the logical validity of the causal claim.",
       "words": [
-        "aberrant"
+        "acerbic"
       ]
     },
     {
       "id": 3,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "A prominent tech start-up in Bengaluru published an abstruse white paper detailing its new proprietary encryption protocol. The executive team asserted that because no rival firm has publicly critiqued or replicated the underlying mathematical proof, the protocol is mathematically unhackable.\n\nWhich of the following is an assumption required by the executive team's argument?",
+      "prompt": "Fintech start-up Solvo burned through ₹400 crore in venture funding across six months by offering massive cashbacks and subsidizing consumer payments, a strategy critics denounced as prodigal. Management defended the spending, claiming that acquiring a dominant volume of initial users would establish high switching costs and guarantee long-term operational profitability.\n\nWhich of the following, if true, most seriously undermines management's defense?",
       "options": [
-        "Rival firms possess both the expertise to comprehend the complex proof and an interest in publicly challenging it.",
-        "The proprietary protocol will become the industry standard for cybersecurity within the next decade.",
-        "Engineers who authored the white paper used standard academic notation to present their findings.",
-        "No external cybersecurity firm was compensated to conduct an independent audit of the protocol.",
-        "Rival firms have attempted to build competing protocols using alternative encryption methods."
+        "Digital payment users in Solvo's target market switch platforms instantly whenever incentives or rebates diminish",
+        "Other competing fintech firms also raised institutional rounds of comparable size in the same fiscal year",
+        "Solvo's engineering department managed to keep cloud server expenses lower than industry projections",
+        "Traditional retail vendors initially resisted adopting Solvo's QR code payment infrastructure",
+        "Customer acquisition expenses in metropolitan cities are marginally higher than those in tier-2 towns"
       ],
       "correctIndex": 0,
-      "explanation": "The paper is described as 'abstruse' (obscure and difficult to understand). The author assumes that silence from rivals implies the proof is solid; option A explicitly states the necessary assumption that rivals actually understood the obscure paper and cared to challenge it. Option C is a trap because standard notation does not guarantee rivals reviewed or tried to replicate it.",
+      "explanation": "Management justified its 'prodigal' (recklessly wasteful or lavish) expenditure on the premise that it builds switching costs. Option A decisively breaks this assumption by showing users depart as soon as subsidies vanish, meaning high switching costs were never created. Option B is a trap because competitor fundraising does not substantiate whether Solvo's specific user-retention hypothesis works.",
       "words": [
-        "abstruse"
+        "prodigal"
       ]
     },
     {
       "id": 4,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "When the government announced a new green-energy subsidy, the logistics company responded with remarkable alacrity, applying for grants and ordering electric delivery fleets within forty-eight hours. Industry observers concluded that the company's rapid pivot proves it prioritized environmental sustainability above short-term profitability.\n\nWhich of the following, if true, most seriously undermines the observers' conclusion?",
+      "prompt": "A prominent urban planning advocate published a lengthy diatribe against the municipal corporation's proposed flyover network, arguing that adding lane capacity inevitably invites induced demand and worsens metropolitan traffic congestion. The municipal commissioner responded by pointing out that the advocate lacks civil engineering credentials, claiming that the polemic should therefore be discounted.\n\nThe commissioner's rebuttal is most vulnerable to criticism on the grounds that it:",
       "options": [
-        "The subsidy fully covered the purchase price of the electric vehicles while significantly reducing operational fuel overhead.",
-        "The company had previously fallen behind its primary competitors in adopting digital tracking tools.",
-        "Several smaller delivery firms applied for the same government subsidies a week after the initial announcement.",
-        "The government required all subsidy recipients to submit quarterly emissions reports for five years.",
-        "The company's board of directors had been considering fleet upgrades for over two years."
+        "fails to provide historical data regarding flyover completion timelines across the state",
+        "dismisses the advocate's conclusion by attacking personal qualifications rather than refuting the substantive argument on induced demand",
+        "presumes that civil engineers always possess an unbiased perspective on urban transportation policies",
+        "relies on an unrepresentative sample of commuters to gauge municipal transport satisfaction",
+        "confuses the concept of induced vehicular demand with seasonal shifts in public transit usage"
       ],
-      "correctIndex": 0,
-      "explanation": "Alacrity' means eager and prompt readiness. Observers attribute this fast reaction to a selfless eco-friendly mission, but option A provides an alternative, profit-driven explanation (full coverage of cost plus lower overhead) that undermines the claim that sustainability was prioritized *over* profit. Option E explains prior planning, but does not weaken the claim regarding financial motive as strongly as A.",
+      "correctIndex": 1,
+      "explanation": "The advocate launched a 'diatribe' (a bitter, verbal attack or polemic) containing a theoretical claim regarding induced demand. The commissioner committed an ad hominem flaw by attacking the author's lack of engineering credentials rather than the argument's logic. Option C is a tempting trap, but the core logical flaw in the commissioner's reasoning is the rejection of an argument based on the speaker's background.",
       "words": [
-        "alacrity"
+        "diatribe"
       ]
     },
     {
       "id": 5,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "A fintech startup found that traditional small-business owners in semi-urban India are rarely amenable to adopting automated digital accounting applications. To increase adoption, the company plans to introduce human assistance agents who will personally guide business owners through the software onboarding process.\n\nWhich of the following, if true, provides the strongest support for the startup's plan?",
+      "prompt": "In an attempt to retain mid-level software engineers facing burnout, human resources launched a wellness seminar repeating trite slogans like 'work hard, play hard' and 'bring your whole self to work.' Employee survey scores conducted two months later revealed that feelings of alienation and exhaustion had actually worsened across all technical verticals.\n\nWhich of the following, if true, best explains the worsening survey scores despite the HR initiative?",
       "options": [
-        "Small-business owners who receive personalized, in-person demonstrations are far more receptive to shifting from paper ledgers to software.",
-        "Traditional small businesses currently pay higher tax penalties due to errors in manual bookkeeping.",
-        "Automated digital accounting tools are significantly cheaper than hiring full-time accountants.",
-        "Competitors offering similar applications rely entirely on automated chat support for customer onboarding.",
-        "The cost of hiring human assistance agents will decrease as the startup expands its geographic reach."
+        "The software engineers were required to attend the mandatory platitudinous workshops outside their working hours without any reduction in project deliverables",
+        "The human resources department had successfully utilized similar messaging seminars during the previous decade",
+        "Senior engineering directors rarely attended public town halls organized by the human resources team",
+        "Salaries within the enterprise remained in line with median compensation across competing IT enterprises",
+        "Burnout metrics were measured using standardized 10-point Likert scales instead of open-ended qualitative reviews"
       ],
       "correctIndex": 0,
-      "explanation": "The prompt notes that business owners are not 'amenable' (open, receptive, or agreeable) to digital accounting software. Option A directly strengthens the plan by showing that human assistance overcomes this lack of open receptivity. Option B shows a problem with bookkeeping, but doesn't prove human agents will make owners receptive to software.",
+      "explanation": "Understanding 'trite' (hackneyed, unoriginal, lacking fresh substance) sets the context: the seminars offered hollow platitudes rather than real support. Option A explains the paradox by demonstrating that the initiative actively exacerbated the problem by adding extra hours to an already burdensome workload. Option B is an irrelevant historical comparison that fails to explain the current decline.",
       "words": [
-        "amenable"
+        "trite"
       ]
     },
     {
       "id": 6,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "The CEO of an emerging pharmaceutical firm proposed an audacious strategy: double the annual R&D expenditure to develop novel gene therapies, despite the company having only six months of cash reserves remaining. The CEO claims this move will secure market dominance before legacy competitors can react.\n\nWhich of the following, if true, highlights the greatest risk in the CEO's proposed strategy?",
+      "prompt": "When asked by an environmental committee whether the company's proposed chemical refinery would discharge treated effluents into the adjoining river basin, the operations head gave an equivocal response, noting that the plant would 'strictly adhere to all legally enforceable standards.' Because the local government has not yet formulated discharge thresholds for the river basin, environmentalists concluded that the refinery will discharge unmonitored pollutants.\n\nWhich of the following assumptions does the environmentalists' conclusion rely upon?",
       "options": [
-        "Legacy competitors have already established long-standing distribution contracts with domestic hospital networks.",
-        "Developing novel gene therapies typically requires several years of clinical trials before regulatory approval and revenue generation.",
-        "The firm's existing product line currently generates steady, albeit modest, positive cash flows.",
-        "R&D spending in the pharmaceutical industry has grown at an average rate of eight percent annually across the region.",
-        "Scientific researchers in the biotechnology sector command higher salaries than software engineers."
+        "The refinery will intentionally operate in violation of federal occupational safety norms",
+        "In the absence of explicit local discharge thresholds, the refinery will not voluntarily maintain zero effluent discharge into the basin",
+        "The chemical refinery will employ older, obsolete manufacturing apparatus to maximize short-term operating margins",
+        "Local environmental committees lack the jurisdictional authority to issue binding shutdown notices to chemical plants",
+        "The operations head intended to mislead public investors rather than local regulatory authorities"
       ],
       "correctIndex": 1,
-      "explanation": "An 'audacious' plan is exceptionally bold or daring, often carrying high risk. The CEO's bold plan risks immediate insolvency because cash reserves last only 6 months; option B points out that clinical trials take years, ensuring the company will run out of cash long before seeing revenue. Option A is a market hurdle, but B exposes the fatal flaw in the financial timeline.",
+      "explanation": "An 'equivocal' response is ambiguous and open to multiple interpretations. Because there are no existing regulations, promising to adhere to 'legally enforceable standards' could mean discharging pollutants without legal penalty; for the environmentalists to conclude that pollutants *will* be discharged, they must assume the plant won't act responsibly on its own (Option B). Option D is a trap focusing on jurisdictional penalties rather than the plant's actual discharge behavior.",
       "words": [
-        "audacious"
+        "equivocal"
       ]
     },
     {
       "id": 7,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "Following intense pushback from small merchants regarding high transaction surcharges, the municipal transport authority decided to rescind its policy mandating exclusive cashless payments for public transit passes. The authority announced that cash would once again be accepted at all ticketing kiosks starting next month.\n\nIf the statement above is true, which of the following must also be true?",
+      "prompt": "In an industry where every established publication relied entirely on ad banners, an iconoclast editor eliminated all programmatic ads and introduced a high-priced paywall model, asserting that discerning readers would pay for investigative depth. Three years later, the publication achieved record operating margins while several legacy rivals shut down due to crashing digital ad rates.\n\nWhich of the following inferences is most strongly supported by the statements above?",
       "options": [
-        "Public transit ridership will return to peak levels recorded prior to the cashless mandate.",
-        "The authority's original mandate for exclusive cashless payments will no longer remain in effect starting next month.",
-        "Small merchants will see an immediate increase in daily retail revenue due to transit passengers.",
-        "Cashless payment technologies are inefficient for high-volume municipal transit systems.",
-        "The transport authority will reduce ticket prices to compensate merchants for past losses."
+        "Any digital publication that transitions to a paywall model is guaranteed to become commercially viable",
+        "The total readership count of the publication grew larger than that of any of its legacy advertising-based rivals",
+        "Relying exclusively on digital advertising was not the only viable commercial strategy for news publications during the period",
+        "The editor anticipated the exact timeline in which programmatic advertisement rates would experience a downtown",
+        "Readers value investigative journalism only when digital display banners are entirely absent from the screen"
       ],
-      "correctIndex": 1,
-      "explanation": "To 'rescind' means to revoke, cancel, or repeal a law or policy. If the authority rescinds the mandate and accepts cash next month, then by definition the exclusive cashless mandate will no longer be in effect (Option B). Option A makes an unwarranted projection about ridership numbers.",
+      "correctIndex": 2,
+      "explanation": "An 'iconoclast' attacks settled beliefs or institutions. The editor broke established industry dogma and succeeded while ad-based rivals failed, which directly supports the modest inference in Option C that ad-reliance was not the sole viable model. Option A is an overly broad generalization ('guaranteed'), and Option B confuses total readership with operating margins.",
       "words": [
-        "rescind"
+        "iconoclast"
       ]
     },
     {
       "id": 8,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "The lead researcher publicly repudiated the findings of the university's landmark agronomy study, declaring that the data collected from trial farms had been systematically altered by an external commercial sponsor. The university administration responded by forming an independent ethics panel to evaluate the study's integrity.\n\nWhich of the following statements is best supported by the information above?",
+      "prompt": "During a contentious cross-examination before a parliamentary finance panel, the bank governor gave laconic answers, often responding with mere one-syllable confirmations or brief denials. Several opposition lawmakers concluded that this extreme brevity was a deliberate tactic to conceal systemic non-performing assets across public sector lenders.\n\nWhich of the following, if true, most seriously calls into question the opposition lawmakers' conclusion?",
       "options": [
-        "The university administration had prior knowledge of the commercial sponsor's data manipulation.",
-        "The trial farm results cannot be considered reliable evidence without further independent verification.",
-        "The lead researcher resigned from the university prior to publicizing the statement.",
-        "Commercial sponsors are prohibited from funding academic agronomy research at the university.",
-        "The independent ethics panel will recommend the complete withdrawal of all published papers."
+        "The governor has consistently spoken in an exceptionally terse and succinct manner throughout a thirty-year career in public service",
+        "The parliamentary panel had submitted its financial inquiries to the central bank two weeks prior to the hearing",
+        "Public sector lenders reported a slight improvement in their gross non-performing asset ratios during the previous quarter",
+        "Transcripts of parliamentary hearings are published online for public review within twenty-four hours of recording",
+        "Several junior deputies accompanying the governor carried extensive briefing folders containing detailed balance sheets"
       ],
-      "correctIndex": 1,
-      "explanation": "To 'repudiate' means to disown, reject, or deny the validity of something. Since the lead researcher publicly rejected the study's findings due to altered data, it logically follows that the trial farm results cannot be relied upon without verification (Option B). Option E assumes the panel's conclusion, which is not stated.",
+      "correctIndex": 0,
+      "explanation": "The governor was 'laconic' (using very few words, concise to the point of seeming blunt). Lawmakers inferred that this brevity indicated deception; Option A weakens this inference by demonstrating that the governor's terseness is an ingrained personal trait rather than a situational attempt to hide information. Option C is a trap because a slight historical improvement in bad loans does not refute systemic concealment.",
       "words": [
-        "repudiate"
+        "laconic"
       ]
     },
     {
       "id": 9,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "An internal audit of a state-owned infrastructure enterprise revealed an egregious accounting oversight: over 400 crore rupees in supplier liabilities had been omitted from balance sheets for three consecutive fiscal years. Senior managers argued that the omission was a harmless clerical mistake caused by transitioning to a new enterprise resource planning software.\n\nWhich of the following, if true, most strongly refutes the senior managers' defense?",
+      "prompt": "Auditors observed that whenever inventory managers were asked about recurring discrepancies between physical warehouse counts and automated ledger balances, they tended to prevaricate rather than provide concrete reconciliation receipts. The lead auditor concluded that the managers must be colluding with unauthorized wholesalers to systematically divert inventory.\n\nThe lead auditor's reasoning is flawed because it fails to consider that:",
       "options": [
-        "The omitted liabilities conveniently allowed the enterprise to meet executive bonus targets linked to artificial profitability metrics.",
-        "The software transition was completed six months later than originally scheduled by the IT department.",
-        "Several lower-level accountants had received training on the new enterprise software prior to its rollout.",
-        "Other state-owned enterprises in the sector reported minor accounting discrepancies during software upgrades.",
-        "The enterprise hired an external consulting firm to assist with financial reporting in the subsequent year."
+        "discrepancies between digital records and physical inventory can never be eliminated entirely in high-volume supply chains",
+        "the managers' evasiveness could stem from fear of being blamed for automated system glitches rather than from actual complicity in theft",
+        "unauthorized wholesalers typically forge paperwork to make inventory diversion appear legitimate",
+        "the automated inventory software had been purchased from an accredited international enterprise resource provider",
+        "inventory diversion results in smaller financial losses than uncalibrated warehouse temperature spoilage"
       ],
-      "correctIndex": 0,
-      "explanation": "Egregious' means extraordinarily bad or flagrant. The management claims an extraordinary error was just a harmless software mistake; option A refutes this by showing a clear financial incentive (executive bonuses tied to artificial profit), pointing to intentional fraud rather than a harmless glitch. Option C shows training occurred, but doesn't prove motive as directly as A.",
+      "correctIndex": 1,
+      "explanation": "To 'prevaricate' is to speak evasively or avoid telling the whole truth. The auditor leaps from seeing evasiveness to concluding active criminal collusion, overlooking alternative explanations. Option B correctly identifies this flaw by providing an alternate motive for evasion (fear of systemic software errors). Option A is a trap because the issue is the cause of the managers' evasiveness, not the theoretical perfection of supply chains.",
       "words": [
-        "egregious"
+        "prevaricate"
       ]
     },
     {
       "id": 10,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "A venture capital fund partner conducted a cursory review of an AI startup's pitch deck during a taxi ride and immediately decided to invest two million dollars. The partner reasoned that because the founders graduated from a top engineering institute, the underlying tech architecture must be sound.\n\nWhich of the following describes a flaw in the partner's decision-making process?",
+      "prompt": "Despite repeated warnings from soil scientists that over-extracting groundwater in Punjab would trigger irreversible salinity and drop the water table, agricultural syndicates remained obdurate, refusing to curtail free electricity usage or diversify into millet crops. Government negotiators therefore concluded that voluntary conservation pacts cannot succeed and that mandatory extraction quotas must be imposed immediately.\n\nWhich of the following, if true, would most weaken the government negotiators' conclusion?",
       "options": [
-        "It bases a major financial investment on a brief, superficial evaluation rather than rigorous due diligence.",
-        "It assumes that top engineering institutes only offer degrees in artificial intelligence and computer science.",
-        "It relies on historical investment returns from unrelated industries to project future tech valuations.",
-        "It underestimates the time required for early-stage startups to achieve sustainable profitability.",
-        "It fails to consider whether competing venture capital funds were also evaluating the startup."
+        "Several progressive farmer associations in neighboring Haryana have independently tested solar micro-irrigation systems",
+        "The syndicates' resistance was driven primarily by state minimum support prices that guarantee profits exclusively for water-heavy paddy crops",
+        "Groundwater salinity levels in northwestern districts have risen by three percent over the preceding five years",
+        "Imposing mandatory metering systems requires an initial public capital expenditure of over ₹1,200 crore",
+        "Millet crops typically produce a lower caloric yield per hectare than traditional basmati rice cultivars"
       ],
-      "correctIndex": 0,
-      "explanation": "Cursory' means hasty and detailed-lacking (superficial). Option A correctly identifies the flaw: relying on a brief, superficial (cursory) glance and founder credentials instead of conducting proper diligence. Option B overstates what the partner assumed about degree offerings.",
+      "correctIndex": 1,
+      "explanation": "The syndicates were 'obdurate' (stubbornly unyielding). Negotiators inferred that voluntary change is fundamentally impossible, justifying coercive mandates; however, Option B shows that their stubbornness is a rational economic response to skewed pricing incentives (MSP). Aligning economic incentives could yield voluntary cooperation without coercion. Option D is a trap addressing the logistical costs of quotas rather than the viability of voluntary reform.",
       "words": [
-        "cursory"
+        "obdurate"
       ]
     }
   ]

@@ -8,176 +8,176 @@
     "You have 45 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-11-29",
+  "week": "2026-12-06",
   "questions": [
     {
       "id": 1,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Despite facing severe financial bottlenecks and bureaucratic delays, the research team remained ____ in their pursuit of a low-cost solar solution for rural communities.",
+      "prompt": "Many indigenous communities continue to deeply ____ ancestral traditions, viewing ancient ecological practices as sacred guides for modern conservation.",
       "options": [
-        "tenacious",
-        "tenaciously",
-        "tenacity",
-        "tenaciousness"
+        "venerate",
+        "alienate",
+        "deprecate",
+        "fabricate"
       ],
       "correctIndex": 0,
-      "explanation": "The context calls for an adjective following the linking verb 'remained' to describe the research team's persistent attitude. 'Tenacious' correctly fits the adjectival position, whereas 'tenaciously' is an adverb and the other options are nouns. The trap 'tenaciously' fails because a descriptive adjective, not an adverb, is required after 'remained' in this sentence structure.",
+      "explanation": "The context describes treating traditions with deep honor and viewing them as 'sacred guides'. 'Venerate' specifically means to regard with great respect or reverence. The distractor 'deprecate' means to express disapproval of, which directly contradicts the positive sentiment.",
       "words": [
-        "tenacious"
+        "venerate"
       ]
     },
     {
       "id": 2,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The demographics of major metropolitan hubs in India have become increasingly ____, comprising diverse linguistic and cultural groups from across the country.",
+      "prompt": "The qualitative survey was meticulously structured to ____ candid feedback from participants regarding workplace hierarchy and communication bottlenecks.",
       "options": [
-        "homogeneous",
-        "heterogeneous",
-        "heterogeneity",
-        "heterogeneously"
+        "illuminate",
+        "elicit",
+        "prescribe",
+        "confound"
       ],
       "correctIndex": 1,
-      "explanation": "The sentence describes a population made up of varied and diverse groups, which matches the definition of the adjective 'heterogeneous'. The option 'homogeneous' is an antonym meaning uniform, while 'heterogeneity' is a noun and 'heterogeneously' is an adverb. The trap 'homogeneous' fails because the phrase 'diverse linguistic and cultural groups' directly contradicts uniformity.",
+      "explanation": "The academic collocation 'to elicit feedback' means to evoke, draw out, or obtain responses systematically. 'Elicit' fits the transitive requirement perfectly here. 'Illuminate' is tempting because feedback clarifies issues, but one does not typically 'illuminate feedback' from participants.",
       "words": [
-        "heterogeneous"
+        "elicit"
       ]
     },
     {
       "id": 3,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Regulatory bodies are expected to ____ the financial statements of the newly merged entities to prevent any fraudulent accounting practices.",
+      "prompt": "Financial analysts remain deeply ____ of speculative venture capital valuations, advising institutional investors to hedge against sudden market downturns.",
       "options": [
-        "scrutiny",
-        "scrutinize",
-        "scrutinized",
-        "scrutinizing"
+        "wary",
+        "enamored",
+        "remiss",
+        "destitute"
       ],
-      "correctIndex": 1,
-      "explanation": "The infinitive marker 'to' requires the base form of the verb 'scrutinize' to complete the predicate structure. 'Scrutiny' is a noun, while 'scrutinized' and 'scrutinizing' are inflected verb forms. The noun trap 'scrutiny' fails because an action verb is grammatically necessary after 'expected to'.",
+      "correctIndex": 0,
+      "explanation": "The preposition 'of' paired with cautionary advice ('advising investors to hedge') points directly to 'wary' (cautious/distrustful). 'Remiss' takes the preposition 'in' (e.g., remiss in one's duties) and means negligent. 'Enamored' would take 'of' but implies infatuation, the opposite of hedging risks.",
       "words": [
-        "scrutinate"
+        "wary"
       ]
     },
     {
       "id": 4,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The decision-making process within the committee was criticized for being completely ____, leaving external stakeholders unaware of how funds were allocated.",
+      "prompt": "The committee dismissed the auditor's review as merely ____, arguing that it lacked thorough inspection and consisted of a superficial checklist exercise.",
       "options": [
-        "transparent",
-        "opaque",
-        "opacify",
-        "opaquely"
+        "painstaking",
+        "perfunctory",
+        "comprehensive",
+        "precocious"
       ],
       "correctIndex": 1,
-      "explanation": "The context describes a process that leaves stakeholders 'unaware', indicating a lack of clarity or transparency, which defines 'opaque'. 'Transparent' is an antonym, 'opacify' is a verb, and 'opaquely' is an adverb. The trap 'transparent' fails because it contradicts the context of stakeholders being left in the dark.",
+      "explanation": "The context clues 'lacked thorough inspection' and 'superficial checklist exercise' indicate minimum effort without true care. 'Perfunctory' accurately characterizes routine, careless, or mechanical duties. 'Painstaking' is an antonym trap indicating extreme care.",
       "words": [
-        "opaque"
+        "perfunctory"
       ]
     },
     {
       "id": 5,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Extreme humidity during the monsoon months often leaves citizens feeling physically ____ and disinclined to engage in vigorous exercise.",
+      "prompt": "The university recognized the young scholar's doctoral dissertation as an ____ piece of research that set new benchmarks for qualitative analysis in development studies.",
       "options": [
-        "lethargic",
-        "lethargy",
-        "lethargically",
-        "energetic"
+        "exemplary",
+        "ambiguous",
+        "archaic",
+        "arbitrary"
       ],
       "correctIndex": 0,
-      "explanation": "The predicate adjective position after 'feeling physically' requires 'lethargic' to describe a state of sluggishness caused by weather. 'Lethargy' is a noun, 'lethargically' is an adverb, and 'energetic' expresses the opposite meaning. The antonym trap 'energetic' fails because high humidity paired with disinclination to exercise implies fatigue, not vitality.",
+      "explanation": "The phrase 'set new benchmarks' indicates high praise, making 'exemplary' (serving as a desirable model) the correct adjective. 'Ambiguous' suggests vagueness, which contrasts with establishing clear academic benchmarks.",
       "words": [
-        "lethargic"
+        "exemplary"
       ]
     },
     {
       "id": 6,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Academic reviewers advised the author to edit the manuscript thoroughly, noting that the draft was overly ____ and contained redundant terminology.",
+      "prompt": "Because of a severe ____ of reliable historical documentation from the early medieval era, historians must reconstruct local administrative systems from fragmented epigraphical records.",
       "options": [
-        "concise",
-        "verbose",
-        "verbosity",
-        "verbosely"
+        "surfeit",
+        "plethora",
+        "paucity",
+        "confluence"
       ],
-      "correctIndex": 1,
-      "explanation": "The clue 'contained redundant terminology' indicates that the text uses too many words, making 'verbose' the correct adjective. 'Concise' is the direct antonym, while 'verbosity' is a noun and 'verbosely' is an adverb. The trap 'concise' fails because redundancy is a flaw associated with wordiness, not brevity.",
+      "correctIndex": 2,
+      "explanation": "The need to rely on 'fragmented records' implies an acute scarcity of primary documents. 'Paucity' means the presence of something in only small or insufficient quantities. Distractors 'surfeit' and 'plethora' denote an excess, creating an opposite meaning.",
       "words": [
-        "verbose"
+        "paucity"
       ]
     },
     {
       "id": 7,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Given the volatility of the stock market, financial advisors urge novice investors to be exceptionally ____ when committing large sums of capital.",
+      "prompt": "Despite years of bitter dispute, the rival corporate factions finalized the merger without lingering ____, pledging to pursue shared corporate objectives collaboratively.",
       "options": [
-        "circumspect",
-        "circumspection",
-        "circumspectly",
-        "reckless"
+        "euphoria",
+        "rancor",
+        "probity",
+        "brevity"
       ],
-      "correctIndex": 0,
-      "explanation": "The adjective 'circumspect' fits after 'to be exceptionally', meaning cautious and taking all circumstances into account. 'Circumspection' is a noun, 'circumspectly' is an adverb, and 'reckless' is an antonym. The trap 'reckless' fails because volatile market conditions warrant prudence rather than carelessness.",
+      "correctIndex": 1,
+      "explanation": "The clause 'Despite years of bitter dispute' sets up a contrast with amicable resolution; thus, the merger succeeded without persistent bitterness. 'Rancor' denotes bitterness or resentfulness, especially long-standing. 'Probity' means integrity, which does not fit the context of resolving past hostility.",
       "words": [
-        "circumspect"
+        "rancor"
       ]
     },
     {
       "id": 8,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Despite prolonged diplomatic negotiations, the faction remained ____, refusing to compromise on their core policy demands.",
+      "prompt": "International environmental organizations widely ____ the state's aggressive transition toward renewable energy as a pioneer model for emerging economies.",
       "options": [
-        "flexible",
-        "intransigent",
-        "intransigence",
-        "intransigently"
+        "laud",
+        "decry",
+        "censure",
+        "absolve"
       ],
-      "correctIndex": 1,
-      "explanation": "The phrase 'refusing to compromise' defines the adjective 'intransigent'. 'Flexible' is an antonym, while 'intransigence' (noun) and 'intransigently' (adverb) do not fit the predicate adjective structure following 'remained'. The antonym trap 'flexible' fails because the sentence explicitly highlights an unwillingness to yield.",
+      "correctIndex": 0,
+      "explanation": "Describing the transition as a 'pioneer model' demands a verb meaning praise or commend. 'Laud' means to praise highly in a public context. Both 'decry' and 'censure' are negative verbs indicating disapproval and condemnation.",
       "words": [
-        "intransigent"
+        "laud"
       ]
     },
     {
       "id": 9,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "In a surprisingly ____ gesture, the victorious candidate thanked her opponent for a well-fought and honorable campaign.",
+      "prompt": "The columnist's ____ critique of urban municipal mismanagement alienated local bureaucrats, who objected to the harsh and biting tone of her commentary.",
       "options": [
-        "magnanimous",
-        "magnanimity",
-        "magnanimously",
-        "vindictive"
+        "benign",
+        "acerbic",
+        "sycophantic",
+        "tepid"
       ],
-      "correctIndex": 0,
-      "explanation": "The noun 'gesture' requires a modifying adjective; 'magnanimous' means generous or forgiving toward a rival. 'Magnanimity' is a noun, 'magnanimously' is an adverb, and 'vindictive' is an antonym meaning vengeful. The trap 'vindictive' fails because thanking an opponent is a noble and generous act, not a spiteful one.",
+      "correctIndex": 1,
+      "explanation": "The clue 'harsh and biting tone' maps directly to 'acerbic' (sharp and forthright in commentary). 'Tepid' signifies halfhearted or lukewarm, while 'sycophantic' implies obsequious flattery, both failing to align with the sharp critique.",
       "words": [
-        "magnanimous"
+        "acerbic"
       ]
     },
     {
       "id": 10,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Working continuous double shifts without adequate sleep will inevitably ____ even the most resilient healthcare workers.",
+      "prompt": "Critics warned that the regional administration's ____ fiscal spending on unsustainable mega-infrastructure projects would plunge the state into insurmountable public debt.",
       "options": [
-        "enervate",
-        "enervated",
-        "enervation",
-        "invigorate"
+        "frugal",
+        "prudent",
+        "prodigal",
+        "parsimonious"
       ],
-      "correctIndex": 0,
-      "explanation": "The modal auxiliary 'will' followed by the adverb 'inevitably' requires a base verb; 'enervate' means to drain of energy or weaken. 'Enervated' is a past participle, 'enervation' is a noun, and 'invigorate' is an antonym meaning to energize. The trap 'invigorate' fails because overworking without rest reduces physical stamina rather than strengthening it.",
+      "correctIndex": 2,
+      "explanation": "The consequence—'insurmountable public debt' due to unsustainable projects—demands an adjective denoting wastefulness and extravagance. 'Prodigal' means recklessly spending money or resources. 'Frugal' and 'parsimonious' describe tight-fisted thriftiness, the exact opposite.",
       "words": [
-        "enervate"
+        "prodigal"
       ]
     }
   ]
