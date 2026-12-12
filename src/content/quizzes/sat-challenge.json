@@ -8,176 +8,176 @@
     "You have 70 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-06",
+  "week": "2026-12-13",
   "questions": [
     {
       "id": 1,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Archaeologists excavating the Harappan site of Rakhigarhi initially struggled to identify domestic cooking spaces due to a notable ____ of intact hearths in the residential sectors, forcing researchers to infer culinary practices from microscopic residues on potsherds instead.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Architect Raj Rewal's designs for New Delhi's modern civic institutions often display a distinct ____ for combining sandstone cladding with geometric lattices. This inclination reflects both a deep reverence for traditional Mughal architecture and a commitment to contemporary functionalism.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "paucity",
-        "surfeit",
-        "proliferation",
-        "diversity"
+        "disdain",
+        "penchant",
+        "reproach",
+        "surfeit"
       ],
-      "correctIndex": 0,
-      "explanation": "The context mentions that researchers 'struggled' and were 'forced to infer' information from microscopic residues because intact hearths were scarce. 'Paucity' means a scarcity or smallness of quantity, fitting the lack of preserved hearths. 'Surfeit' is an opposite trap meaning excess, which would have made identification easier rather than harder.",
+      "correctIndex": 1,
+      "explanation": "The context clue 'inclination' indicates that Rewal had a strong habitual preference or tendency toward this design style. 'Penchant' precisely means a strong liking or tendency for something. 'Surfeit' is an attractive trap meaning an excessive amount, but the sentence describes a deliberate stylistic preference rather than an overabundance.",
       "words": [
-        "paucity"
+        "penchant"
       ]
     },
     {
       "id": 2,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Despite the fierce diplomatic disagreements over border management, the envoys conducted negotiations without personal ____, maintaining a level of mutual courtesy that surprised observers accustomed to hostile public rhetoric.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "During parliamentary debates on fiscal policy, the finance minister was famously ____ about future interest rate adjustments, refusing to offer any forward guidance despite relentless questioning from journalists and opposition leaders alike.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "candor",
-        "decorum",
-        "rancor",
-        "levity"
+        "reticent",
+        "ebullient",
+        "loquacious",
+        "strident"
       ],
-      "correctIndex": 2,
-      "explanation": "The sentence sets up a contrast between 'fierce diplomatic disagreements' and the envoys' demeanor, noting they maintained 'mutual courtesy' rather than hostility. 'Rancor' means bitterness or resentment, which they managed to avoid. 'Candor' (frankness) is incorrect because the passage emphasizes the absence of bitterness and hostility, not honesty.",
+      "correctIndex": 0,
+      "explanation": "The text notes that the minister was 'refusing to offer any forward guidance' despite intense questioning, showing a marked reluctance to speak freely. 'Reticent' means reserved or disinclined to talk, fitting the context perfectly. 'Loquacious' is an antonym trap meaning overly talkative.",
       "words": [
-        "rancor"
+        "reticent"
       ]
     },
     {
       "id": 3,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Literary critics across the subcontinent were quick to ____ Arundhati Roy's debut novel, celebrating its stylistic ingenuity and presenting it with prestigious international accolades.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Financial regulators in Mumbai warned that unsophisticated retail investors can be remarkably ____, frequently accepting fraudulent promises of guaranteed double-digit weekly returns without verifying the legitimacy of the underlying trading algorithms.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "disparage",
-        "laud",
-        "scrutinize",
-        "censure"
+        "circumspect",
+        "credulous",
+        "judicious",
+        "fastidious"
       ],
       "correctIndex": 1,
-      "explanation": "The clue 'celebrating its stylistic ingenuity and presenting it with prestigious international accolades' indicates high praise. 'Laud' means to praise highly or extol. 'Disparage' and 'censure' are negative traps that mean to criticize or condemn.",
+      "explanation": "The passage explains that these investors are 'frequently accepting fraudulent promises... without verifying,' demonstrating excessive gullibility. 'Credulous' means showing too great a readiness to believe things. 'Circumspect' is the opposite, describing someone cautious and unwilling to take risks.",
       "words": [
-        "laud"
+        "credulous"
       ]
     },
     {
       "id": 4,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Known for her ____ theatrical reviews, the Mumbai critic rarely softened her prose; her scathing assessments of high-budget Bollywood adaptations frequently left veteran directors dreading the morning paper.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "The corporate scandal involving the infrastructure conglomerate revealed an intricate web of accounting ____; shell entities and fabricated invoices were systematically deployed over a decade to mislead auditors and inflate asset valuations.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "saccharine",
-        "acerbic",
-        "diffident",
-        "sycophantic"
+        "probity",
+        "candor",
+        "chicanery",
+        "benevolence"
       ],
-      "correctIndex": 1,
-      "explanation": "The text describes her reviews as rarely softened and features 'scathing assessments' that directors dreaded. 'Acerbic' means sharp, biting, or bitter in tone, which aligns with 'scathing.' 'Diffident' (lacking confidence) fails because her harsh reviews demonstrate bold, uncompromising critique.",
+      "correctIndex": 2,
+      "explanation": "The mention of 'shell entities and fabricated invoices' used 'to mislead auditors' points directly to intentional deception and trickery. 'Chicanery' denotes clever, dishonest behavior or trickery used to deceive others. 'Probity' is an antonym trap signifying uprightness and integrity.",
       "words": [
-        "acerbic"
+        "chicanery"
       ]
     },
     {
       "id": 5,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Historians note that the provincial nawab's ____ spending on opulent banquets and imported marble depleted the regional treasury within two decades, precipitating a fiscal crisis.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Urban planners initially assumed that street vendors would prove ____ when asked to relocate to designated hawking zones; however, the vendors mounted unified, intractable protests that completely halted the municipality's redevelopment plans.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "frugal",
-        "prodigal",
-        "circumspect",
-        "judicious"
+        "tractable",
+        "pugnacious",
+        "erratic",
+        "belligerent"
       ],
-      "correctIndex": 1,
-      "explanation": "The context explains that his spending on 'opulent banquets' and luxury goods 'depleted the regional treasury.' 'Prodigal' means recklessly extravagant or wasteful, precisely describing this financial behavior. 'Frugal' is an antonym trap suggesting careful, sparing use of resources.",
+      "correctIndex": 0,
+      "explanation": "The contrast signaled by 'however' and 'intractable protests' indicates that authorities originally expected the vendors to be easy to manage and compliant. 'Tractable' means easily controlled, influenced, or managed. 'Pugnacious' is a trap because while it matches the vendors' later resistance, it fails to establish the contrast set up by 'initially assumed.'",
       "words": [
-        "prodigal"
+        "tractable"
       ]
     },
     {
       "id": 6,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "What began as a measured parliamentary question regarding fertilizer subsidies devolved into an extended ____ against the opposing party's rural development record, marked by fierce accusations and personal recriminations.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Despite the deafening ____ heaped upon him by millions of cricket fans after winning the World Cup final, the captain remained visibly humble, deflecting personal praise and attributing the triumph entirely to squad-wide resilience.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "eulogy",
-        "panegyric",
-        "diatribe",
-        "platitude"
+        "censure",
+        "apathy",
+        "adulation",
+        "derision"
       ],
       "correctIndex": 2,
-      "explanation": "The blank describes a speech characterized by 'fierce accusations and personal recriminations' contrasting with a 'measured' question. A 'diatribe' is a forceful, bitter verbal attack. 'Panegyric' is an antonym trap meaning formal praise.",
+      "explanation": "The clues 'heaped upon him by millions of cricket fans' and 'deflecting personal praise' indicate immense public worship and praise. 'Adulation' means excessive admiration or praise. 'Censure' is a trap meaning strong disapproval, which directly contradicts the passage's celebration of victory.",
       "words": [
-        "diatribe"
+        "adulation"
       ]
     },
     {
       "id": 7,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "While the aspiring director promised an innovative screenplay, audiences found the dialogue thoroughly ____, full of hackneyed romantic tropes and formulaic exchanges heard in dozens of earlier melodramas.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "While empirical science values tentative hypotheses and ongoing peer review, the institute's director became increasingly ____ in his late career, asserting that his pet theories were unassailable truths and refusing to consider contrary experimental evidence.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "sublime",
-        "trenchant",
-        "trite",
-        "provocative"
+        "dogmatic",
+        "equivocal",
+        "pragmatic",
+        "tentative"
       ],
-      "correctIndex": 2,
-      "explanation": "The dialogue is described as relying on 'hackneyed romantic tropes and formulaic exchanges,' indicating it lacks originality. 'Trite' means overused, hackneyed, and lacking originality. 'Trenchant' is a trap meaning incisive or keen, which contradicts the uninspired nature of the lines.",
+      "correctIndex": 0,
+      "explanation": "The contrast with 'tentative hypotheses' and the clue 'asserting that his pet theories were unassailable truths' point to an inflexible, authoritarian attitude. 'Dogmatic' describes the rigid assertion of opinions as incontrovertible truth. 'Equivocal' is an incorrect trap meaning ambiguous or open to multiple interpretations.",
       "words": [
-        "trite"
+        "dogmatic"
       ]
     },
     {
       "id": 8,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "When asked directly whether interest rates would climb before the upcoming fiscal quarter, the central bank governor offered an intentionally ____ response, phrasing his remarks so ambiguously that both market optimists and pessimists found support for their views.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Historians of the Indus Valley Civilization have used recent isotope analyses of pottery shards to decisively ____ the long-held hypothesis that an abrupt, catastrophic invasion caused the abandonment of major urban settlements.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "definitive",
-        "equivocal",
-        "prescient",
-        "trenchant"
+        "corroborate",
+        "refute",
+        "vindicate",
+        "disseminate"
       ],
       "correctIndex": 1,
-      "explanation": "The governor answered 'so ambiguously that both market optimists and pessimists found support,' meaning his statement was open to multiple interpretations. 'Equivocal' means ambiguous and intentionally misleading or vague. 'Definitive' is an antonym trap denoting a clear, final answer.",
+      "explanation": "The passage discusses historical reevaluation, challenging a 'long-held hypothesis' about an abrupt invasion using newer isotopic data. 'Refute' means to prove a statement or theory to be wrong or false. 'Corroborate' and 'vindicate' are incorrect because they imply validating or supporting the traditional claim rather than overturning it.",
       "words": [
-        "equivocal"
+        "refute"
       ]
     },
     {
       "id": 9,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Regarded as an intellectual ____ in mathematical physics, the young researcher frequently challenged long-standing axiomatic assumptions, upending doctrines that older faculty members had treated as inviolable.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Unlike the ornate, lyrical verse typical of 19th-century court poetry, modern realism in Indian literature favors a more ____ style, drawing vocabulary from everyday domestic chores, neighborhood squabbles, and mundane office commutes.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "traditionalist",
-        "iconoclast",
-        "disciple",
-        "conformist"
+        "sublime",
+        "prosaic",
+        "florid",
+        "ethereal"
       ],
       "correctIndex": 1,
-      "explanation": "The researcher 'challenged long-standing axiomatic assumptions' and upended cherished doctrines. An 'iconoclast' is someone who attacks settled beliefs or institutions. 'Traditionalist' is the direct opposite, denoting someone who adheres to established customs.",
+      "explanation": "The contrast with 'ornate, lyrical verse' coupled with descriptors like 'everyday domestic chores' and 'mundane office commutes' points to an ordinary, matter-of-fact style. 'Prosaic' means commonplace, unromantic, or dull. 'Florid' is a trap that aligns with the ornate court poetry rather than the everyday realism described.",
       "words": [
-        "iconoclast"
+        "prosaic"
       ]
     },
     {
       "id": 10,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Unlike his predecessor, who addressed press conferences with elaborate and flowery orations, the newly appointed minister was notoriously ____, delivering statements that rarely exceeded two or three austere sentences.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "The restored havelis of Shekhawati feature extraordinarily ____ interiors, lined with Belgian chandeliers, imported Italian marble, and ceilings embossed with gold leaf that illustrate the immense mercantile wealth of their former patrons.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "laconic",
-        "grandiloquent",
-        "effusive",
-        "loquacious"
+        "austere",
+        "spartan",
+        "opulent",
+        "drab"
       ],
-      "correctIndex": 0,
-      "explanation": "The text contrasts him with a predecessor who gave 'elaborate and flowery orations' by noting his statements 'rarely exceeded two or three austere sentences.' 'Laconic' means using very few words. 'Grandiloquent' and 'loquacious' are traps referring to wordy or pompous speech.",
+      "correctIndex": 2,
+      "explanation": "The details 'Belgian chandeliers, imported Italian marble, and ceilings embossed with gold leaf' along with 'immense mercantile wealth' indicate luxurious extravagance. 'Opulent' means ostentatiously rich and luxurious or lavish. 'Austere' and 'spartan' are trap words representing severe simplicity without comfort.",
       "words": [
-        "laconic"
+        "opulent"
       ]
     }
   ]

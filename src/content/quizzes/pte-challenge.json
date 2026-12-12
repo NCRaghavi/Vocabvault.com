@@ -8,176 +8,176 @@
     "You have 45 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-06",
+  "week": "2026-12-13",
   "questions": [
     {
       "id": 1,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Many indigenous communities continue to deeply ____ ancestral traditions, viewing ancient ecological practices as sacred guides for modern conservation.",
+      "prompt": "After months of seismic activity, the volcanic ridge remained entirely ____, leading geologists to mistakenly conclude that the danger of eruption had passed.",
       "options": [
-        "venerate",
-        "alienate",
-        "deprecate",
-        "fabricate"
+        "quiescent",
+        "ostentatious",
+        "tractable",
+        "precarious"
       ],
       "correctIndex": 0,
-      "explanation": "The context describes treating traditions with deep honor and viewing them as 'sacred guides'. 'Venerate' specifically means to regard with great respect or reverence. The distractor 'deprecate' means to express disapproval of, which directly contradicts the positive sentiment.",
+      "explanation": "The context clues 'after months of activity' and assuming danger had passed point to a state of dormancy or temporary inactivity. 'Quiescent' precisely means dormant or at rest in an academic context. 'Precarious' is a common distractor indicating danger, but it contradicts the notion of calmness that fooled the geologists.",
       "words": [
-        "venerate"
+        "quiescent"
       ]
     },
     {
       "id": 2,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The qualitative survey was meticulously structured to ____ candid feedback from participants regarding workplace hierarchy and communication bottlenecks.",
+      "prompt": "Critics argued that the billionaire's donation was merely an ____ display of philanthropy rather than a genuine commitment to social reform.",
       "options": [
-        "illuminate",
-        "elicit",
-        "prescribe",
-        "confound"
+        "aesthetic",
+        "ostentatious",
+        "reticent",
+        "credulous"
       ],
       "correctIndex": 1,
-      "explanation": "The academic collocation 'to elicit feedback' means to evoke, draw out, or obtain responses systematically. 'Elicit' fits the transitive requirement perfectly here. 'Illuminate' is tempting because feedback clarifies issues, but one does not typically 'illuminate feedback' from participants.",
+      "explanation": "The contrast between 'merely' and 'genuine commitment' highlights a vulgar or showy attempt to attract attention. 'Ostentatious' collocated with 'display' fits the context of pretentious flaunting. 'Aesthetic' is an attractive distractor relating to art or beauty, but it fails to capture the insincerity described.",
       "words": [
-        "elicit"
+        "ostentatious"
       ]
     },
     {
       "id": 3,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Financial analysts remain deeply ____ of speculative venture capital valuations, advising institutional investors to hedge against sudden market downturns.",
+      "prompt": "The research team faced significant setbacks due to a severe ____ of empirical data on rural migration patterns in the region.",
       "options": [
-        "wary",
-        "enamored",
-        "remiss",
-        "destitute"
+        "dearth",
+        "penchant",
+        "chicanery",
+        "anomaly"
       ],
       "correctIndex": 0,
-      "explanation": "The preposition 'of' paired with cautionary advice ('advising investors to hedge') points directly to 'wary' (cautious/distrustful). 'Remiss' takes the preposition 'in' (e.g., remiss in one's duties) and means negligent. 'Enamored' would take 'of' but implies infatuation, the opposite of hedging risks.",
+      "explanation": "The phrase 'setbacks due to' requires a noun that indicates a lack or scarcity, making 'dearth' (scarcity/shortage) the correct choice. The collocation 'dearth of data' is standard in academic English. 'Penchant' is incorrect because having a liking or preference for data would not cause setbacks.",
       "words": [
-        "wary"
+        "dearth"
       ]
     },
     {
       "id": 4,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The committee dismissed the auditor's review as merely ____, arguing that it lacked thorough inspection and consisted of a superficial checklist exercise.",
+      "prompt": "While the bridge's design fulfilled all structural requirements, its striking ____ appeal made it an architectural landmark.",
       "options": [
-        "painstaking",
-        "perfunctory",
-        "comprehensive",
-        "precocious"
+        "quiescent",
+        "aesthetic",
+        "precarious",
+        "credulous"
       ],
       "correctIndex": 1,
-      "explanation": "The context clues 'lacked thorough inspection' and 'superficial checklist exercise' indicate minimum effort without true care. 'Perfunctory' accurately characterizes routine, careless, or mechanical duties. 'Painstaking' is an antonym trap indicating extreme care.",
+      "explanation": "The context balances utilitarian 'structural requirements' with visual beauty, which is described by 'aesthetic appeal'. 'Aesthetic' functions here as an adjective modifying 'appeal' in the domain of architecture. 'Quiescent' makes no sense when modifying a landmark's visual quality.",
       "words": [
-        "perfunctory"
+        "aesthetic"
       ]
     },
     {
       "id": 5,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The university recognized the young scholar's doctoral dissertation as an ____ piece of research that set new benchmarks for qualitative analysis in development studies.",
+      "prompt": "Emerging economies frequently attempt to ____ the industrial frameworks of developed nations to accelerate modernization.",
       "options": [
-        "exemplary",
-        "ambiguous",
-        "archaic",
-        "arbitrary"
+        "emulate",
+        "alleviate",
+        "articulate",
+        "undermine"
       ],
       "correctIndex": 0,
-      "explanation": "The phrase 'set new benchmarks' indicates high praise, making 'exemplary' (serving as a desirable model) the correct adjective. 'Ambiguous' suggests vagueness, which contrasts with establishing clear academic benchmarks.",
+      "explanation": "The sentence discusses copying or striving to equal successful models to advance quickly. 'Emulate' means to match or surpass a role model by imitation. 'Articulate' is a plausible academic verb, but it means to express clearly, not to model an industrial framework.",
       "words": [
-        "exemplary"
+        "emulate"
       ]
     },
     {
       "id": 6,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Because of a severe ____ of reliable historical documentation from the early medieval era, historians must reconstruct local administrative systems from fragmented epigraphical records.",
+      "prompt": "Without permanent funding, the institute remains in a ____ financial position, vulnerable to minor market fluctuations.",
       "options": [
-        "surfeit",
-        "plethora",
-        "paucity",
-        "confluence"
+        "tractable",
+        "precarious",
+        "quiescent",
+        "credulous"
       ],
-      "correctIndex": 2,
-      "explanation": "The need to rely on 'fragmented records' implies an acute scarcity of primary documents. 'Paucity' means the presence of something in only small or insufficient quantities. Distractors 'surfeit' and 'plethora' denote an excess, creating an opposite meaning.",
+      "correctIndex": 1,
+      "explanation": "The clue 'vulnerable to minor market fluctuations' points to instability and danger, directly matching the academic collocation 'precarious financial position'. 'Tractable' is an incorrect distractor that denotes manageability or obedience rather than hazard. 'Quiescent' incorrectly suggests a steady, inactive state rather than a risky one.",
       "words": [
-        "paucity"
+        "precarious"
       ]
     },
     {
       "id": 7,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Despite years of bitter dispute, the rival corporate factions finalized the merger without lingering ____, pledging to pursue shared corporate objectives collaboratively.",
+      "prompt": "Spreading unverified rumors during the crisis will only serve to ____ public panic and hinder relief efforts.",
       "options": [
-        "euphoria",
-        "rancor",
-        "probity",
-        "brevity"
+        "exacerbate",
+        "alleviate",
+        "articulate",
+        "negate"
       ],
-      "correctIndex": 1,
-      "explanation": "The clause 'Despite years of bitter dispute' sets up a contrast with amicable resolution; thus, the merger succeeded without persistent bitterness. 'Rancor' denotes bitterness or resentfulness, especially long-standing. 'Probity' means integrity, which does not fit the context of resolving past hostility.",
+      "correctIndex": 0,
+      "explanation": "The clue 'hinder relief efforts' shows that the rumors worsen an already bad situation, pointing to 'exacerbate' (to make worse). 'Alleviate' is an antonym trap meaning to relieve or lessen distress. 'Negate' does not fit because rumors amplify panic rather than cancel it out.",
       "words": [
-        "rancor"
+        "exacerbate"
       ]
     },
     {
       "id": 8,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "International environmental organizations widely ____ the state's aggressive transition toward renewable energy as a pioneer model for emerging economies.",
+      "prompt": "The scholar demonstrated a notable ____ for multidisciplinary research, frequently combining linguistics with cognitive science.",
       "options": [
-        "laud",
-        "decry",
-        "censure",
-        "absolve"
+        "penchant",
+        "dearth",
+        "chicanery",
+        "anomaly"
       ],
       "correctIndex": 0,
-      "explanation": "Describing the transition as a 'pioneer model' demands a verb meaning praise or commend. 'Laud' means to praise highly in a public context. Both 'decry' and 'censure' are negative verbs indicating disapproval and condemnation.",
+      "explanation": "The context explains that the scholar frequently engages in this specific research style, indicating a strong inclination or preference. 'Penchant' correctly forms the collocation 'penchant for'. 'Dearth' fits grammatically with 'for' or 'of' but signifies a lack, which contradicts the scholar's active engagement.",
       "words": [
-        "laud"
+        "penchant"
       ]
     },
     {
       "id": 9,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The columnist's ____ critique of urban municipal mismanagement alienated local bureaucrats, who objected to the harsh and biting tone of her commentary.",
+      "prompt": "Despite intense pressure from investigative journalists, the spokesperson remained uncharacteristically ____ regarding the cabinet reshuffle.",
       "options": [
-        "benign",
-        "acerbic",
-        "sycophantic",
-        "tepid"
+        "reticent",
+        "credulous",
+        "ostentatious",
+        "obstinate"
       ],
-      "correctIndex": 1,
-      "explanation": "The clue 'harsh and biting tone' maps directly to 'acerbic' (sharp and forthright in commentary). 'Tepid' signifies halfhearted or lukewarm, while 'sycophantic' implies obsequious flattery, both failing to align with the sharp critique.",
+      "correctIndex": 0,
+      "explanation": "The scenario describes a spokesperson refusing to speak freely despite probing questions, which denotes silence and reserve. 'Reticent' means disinclined to speak or reveal information. 'Obstinate' is a tempting distractor implying stubbornness, but 'reticent' specifically captures verbal restraint regarding information.",
       "words": [
-        "acerbic"
+        "reticent"
       ]
     },
     {
       "id": 10,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Critics warned that the regional administration's ____ fiscal spending on unsustainable mega-infrastructure projects would plunge the state into insurmountable public debt.",
+      "prompt": "Corporate audits revealed that the executive had engaged in elaborate financial ____ to conceal offshore debts from shareholders.",
       "options": [
-        "frugal",
-        "prudent",
-        "prodigal",
-        "parsimonious"
+        "chicanery",
+        "penchant",
+        "anomaly",
+        "apathy"
       ],
-      "correctIndex": 2,
-      "explanation": "The consequence—'insurmountable public debt' due to unsustainable projects—demands an adjective denoting wastefulness and extravagance. 'Prodigal' means recklessly spending money or resources. 'Frugal' and 'parsimonious' describe tight-fisted thriftiness, the exact opposite.",
+      "correctIndex": 0,
+      "explanation": "The phrase 'to conceal offshore debts' necessitates a noun denoting trickery, deception, or fraudulent maneuvers. 'Chicanery' precisely means the use of clever deception or deceit in business/legal matters. 'Anomaly' describes an irregular data point or deviation, not deliberate deceptive practice.",
       "words": [
-        "prodigal"
+        "chicanery"
       ]
     }
   ]

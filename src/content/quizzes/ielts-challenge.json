@@ -8,176 +8,176 @@
     "You have 40 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-06",
+  "week": "2026-12-13",
   "questions": [
     {
       "id": 1,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The primary objective of the qualitative survey was to ____ detailed responses regarding consumer attitudes toward renewable energy adoption in developing economies.",
+      "prompt": "The primary objective of the monetary policy adjustment is to ______ the acute shortage of liquidity in developing markets.\n\nChoose the verb that naturally collocate with 'shortage'.",
       "options": [
-        "evoke",
-        "elicit",
-        "provoke",
-        "extort"
+        "alleviate",
+        "appease",
+        "quench",
+        "comfort"
       ],
-      "correctIndex": 1,
-      "explanation": "The context requires a formal academic verb that pairs naturally with 'detailed responses' in empirical research. 'Elicit responses' is an established academic collocation meaning to draw forth facts or opinions. While 'evoke' can mean to call to mind, it typically collocates with feelings, memories, or imagery rather than factual participant data.",
+      "correctIndex": 0,
+      "explanation": "The clue is the object 'shortage', which naturally pairs with 'alleviate' to mean lessening or reducing a deficit. 'Alleviate the shortage' is a standard academic and economic collocation. While 'appease' and 'quench' convey satisfaction of desire or anger, they do not collocate with economic deficits.",
       "words": [
-        "elicit"
+        "alleviate"
       ]
     },
     {
       "id": 2,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The educational ministry introduced a targeted scholarship scheme to ____ the financial burden placed on lower-income rural households.",
+      "prompt": "Empirical data from the census revealed a statistical ______ that contradicted established demographic projections.\n\nChoose the noun that naturally collocates with 'statistical'.",
       "options": [
-        "alleviate",
-        "moderate",
-        "pacify",
-        "subside"
+        "deviationism",
+        "anomaly",
+        "eccentricity",
+        "aberrance"
       ],
-      "correctIndex": 0,
-      "explanation": "The phrase 'alleviate the financial burden' is a high-level academic collocation commonly deployed in IELTS Task 2 essays on social policy. 'Moderate' implies reducing extremes rather than lightening an onerous load. 'Subside' is an intransitive verb and cannot take 'burden' as a direct object.",
+      "correctIndex": 1,
+      "explanation": "The context discusses data that violates standard models, where 'statistical anomaly' forms an established academic collocation. 'Anomaly' denotes an irregularity or unexpected result in data sets. 'Eccentricity' and 'aberrance' do not standardly pair with 'statistical' in formal academic research.",
       "words": [
-        "alleviate"
+        "anomaly"
       ]
     },
     {
       "id": 3,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Candidates aiming for Band 8 or above in the IELTS Speaking module must ____ a clear, well-supported argument without hesitation.",
+      "prompt": "The research team sought to ______ the findings of the 2018 clinical trial by introducing a rigorous double-blind methodology.\n\nChoose the verb that fits the academic context of disproving an empirical claim.",
       "options": [
-        "pronounce",
-        "articulate",
-        "vocalize",
-        "verbalize"
+        "negate",
+        "refute",
+        "renounce",
+        "repeal"
       ],
       "correctIndex": 1,
-      "explanation": "In scoring descriptors for IELTS Speaking and Writing, 'articulate an argument' means to formulate and express complex ideas coherently and fluently. 'Pronounce' refers solely to phonetic clarity of individual words. 'Vocalize' typically means producing sounds or uttering distress rather than constructing reasoned discourse.",
+      "explanation": "The academic clue is challenging experimental 'findings' with contrary methodology, making 'refute' (disprove with evidence) the precise fit. 'Refute the findings' is a recognized formal research collocation. 'Repeal' applies to legislation, and 'renounce' typically applies to beliefs or claims rather than empirical findings.",
       "words": [
-        "articulate"
+        "refute"
       ]
     },
     {
       "id": 4,
-      "type": "Word Form",
-      "label": "Word Form",
-      "prompt": "The university's ethics committee conducted an internal inquiry that ultimately ____ the lead researcher of all allegations of data manipulation.",
+      "type": "Academic Collocation",
+      "label": "Academic Collocation",
+      "prompt": "Rural health centers continue to face a ______ of qualified pediatricians, compromising child welfare initiatives.\n\nChoose the noun that best denotes an acute scarcity.",
       "options": [
-        "exonerative",
-        "exonerating",
-        "exonerated",
-        "exoneration"
+        "dearth",
+        "famine",
+        "parsimony",
+        "voidance"
       ],
-      "correctIndex": 2,
-      "explanation": "The dependent relative clause 'that ultimately ____ the lead researcher' lacks a finite past-tense verb to match 'conducted'. 'Exonerated' supplies the correct past-tense indicative form. 'Exoneration' is a noun and 'exonerating' is a participle/gerund, both of which would render the clause grammatically incomplete.",
+      "correctIndex": 0,
+      "explanation": "The phrase 'a dearth of [qualified staff/resources]' is a high-frequency academic collocation signifying an acute scarcity. 'Famine' strictly applies to food shortages or figurative extremes, whereas 'dearth' precisely describes institutional understaffing. 'Voidance' refers to invalidation, not shortage.",
       "words": [
-        "exonerate"
+        "dearth"
       ]
     },
     {
       "id": 5,
-      "type": "Word Form",
-      "label": "Word Form",
-      "prompt": "Investors remain notably ____ of speculative real estate ventures until national regulatory frameworks achieve greater transparency.",
+      "type": "Academic Collocation",
+      "label": "Academic Collocation",
+      "prompt": "The regional administrator maintained that complex socio-economic disputes are rarely ______ to simple regulatory solutions.\n\nSelect the adjective that correctly complements the preposition 'to'.",
       "options": [
-        "warily",
-        "wary",
-        "wariness",
-        "beware"
+        "amenable",
+        "conducive",
+        "compliant",
+        "tractable"
       ],
-      "correctIndex": 1,
-      "explanation": "The linking verb 'remain' followed by the adverb 'notably' requires a predicate adjective to describe 'investors'. 'Wary' is the correct adjective meaning cautious or suspicious of danger. 'Warily' is an adverb and 'wariness' is an abstract noun, neither of which can complete the predicate adjective structure 'remain [adjective] of'.",
+      "correctIndex": 0,
+      "explanation": "The clue is the dependent preposition 'to' denoting susceptibility to treatment, where 'amenable to [solutions/treatment]' is the exact academic collocation. While 'tractable' has a similar meaning, it does not typically govern 'to' in this structure ('tractable disputes' rather than 'disputes are tractable to'). 'Conducive' means encouraging a result, not responsive to a fix.",
       "words": [
-        "wary"
+        "amenable"
       ]
     },
     {
       "id": 6,
-      "type": "Word Form",
-      "label": "Word Form",
-      "prompt": "The author’s latest monograph was ____ as a masterpiece of historiography by independent peer reviewers across the globe.",
+      "type": "Academic Collocation",
+      "label": "Academic Collocation",
+      "prompt": "Sociologists argue that ______ consumerism often serves to display social status rather than meet genuine needs.\n\nIdentify the modifier that completes the standard academic collocation.",
       "options": [
-        "laudably",
-        "lauded",
-        "laudatory",
-        "lauding"
+        "ostentatious",
+        "erudite",
+        "onerous",
+        "opulent"
       ],
-      "correctIndex": 1,
-      "explanation": "The passive construction 'was ____ as a masterpiece' requires the past participle form of the transitive verb 'laud'. 'Lauded' means praised highly in public or scholarly contexts. 'Laudatory' is an adjective expressing praise (e.g., 'laudatory remarks'), which cannot function as the passive participle verb here.",
+      "correctIndex": 0,
+      "explanation": "The academic collocation 'ostentatious consumerism' (or consumption) denotes conspicuous display intended to impress others. 'Opulent' describes luxurious environments or lifestyles rather than the behavioral pattern of consumption. 'Erudite' describes scholarly knowledge, which is irrelevant here.",
       "words": [
-        "laud"
+        "ostentatious"
       ]
     },
     {
       "id": 7,
-      "type": "Word Form",
-      "label": "Word Form",
-      "prompt": "Sociologists argue that urban discontent often manifests as deep mutual ____ between long-term residents and newly arrived migrants.",
+      "type": "Academic Collocation",
+      "label": "Academic Collocation",
+      "prompt": "Following decades of tectonic stability, the volcano entered a ______ phase that perplexed geologists.\n\nSelect the term that describes a temporary state of inactivity.",
       "options": [
-        "antipathetic",
-        "antipathetically",
-        "antipathies",
-        "antipathy"
+        "quiescent",
+        "complacent",
+        "sedentary",
+        "static"
       ],
-      "correctIndex": 3,
-      "explanation": "The blank follows the modifier 'deep mutual' and serves as the head noun of the prepositional phrase describing hostility. 'Antipathy' is the uncountable noun signifying settled aversion or hostility. 'Antipathetic' is the adjectival form and cannot serve as the direct noun following 'mutual'.",
+      "correctIndex": 0,
+      "explanation": "In scientific contexts, 'quiescent phase' or 'quiescent period' is the precise academic collocation used to describe dormant natural systems. 'Sedentary' refers to sitting-based human lifestyles, not geological inactivity. 'Static' implies an unchanging state rather than temporary latency.",
       "words": [
-        "antipathy"
+        "quiescent"
       ]
     },
     {
       "id": 8,
-      "type": "Word Form",
-      "label": "Word Form",
-      "prompt": "Macroeconomists stress that the sudden surge in domestic manufacturing output was merely ____, driven by temporary post-lockdown demand.",
+      "type": "Academic Collocation",
+      "label": "Academic Collocation",
+      "prompt": "The university's ethics committee expressed a ______ hope that the reformed guidelines would prevent academic malpractice.\n\nChoose the adjective that forms a common collocation with 'hope'.",
       "options": [
-        "transience",
-        "transient",
-        "transiently",
-        "transitoriness"
+        "fervent",
+        "passionate",
+        "heated",
+        "zealous"
       ],
-      "correctIndex": 1,
-      "explanation": "Following the linking verb 'was' and the modifying adverb 'merely', an adjective is necessary to describe the subject 'surge'. 'Transient' is the adjective meaning lasting only for a short time. 'Transience' and 'transitoriness' are nouns and cannot fit after the adverb 'merely' in this predicate position.",
+      "correctIndex": 0,
+      "explanation": "The combination 'fervent hope' is an established academic and formal collocation meaning a deeply felt, sincere wish. While 'passionate' expresses strong emotion, it does not collocate as idiomatically with institutional or serious 'hope'. 'Zealous' carries connotations of fanatical devotion, which is inappropriate in this register.",
       "words": [
-        "transient"
+        "fervent"
       ]
     },
     {
       "id": 9,
       "type": "Word Form",
       "label": "Word Form",
-      "prompt": "Although the chemical compound was initially considered ____, long-term exposure studies revealed subtle bioaccumulative toxicity.",
+      "prompt": "The candidate was chosen for the diplomatic mission because she was exceptionally ______ and able to clarify nuanced treaty terms under pressure.\n\nChoose the correct form of the word family.",
       "options": [
-        "innocuously",
-        "innocence",
-        "innocuous",
-        "innocuousness"
+        "articulate",
+        "articulately",
+        "articulateness",
+        "articulation"
       ],
-      "correctIndex": 2,
-      "explanation": "The passive complement construction 'considered [adjective]' requires the adjectival form to describe the chemical compound. 'Innocuous' means harmless or non-toxic. 'Innocuously' is an adverb, while 'innocuousness' and 'innocence' are nouns, which cannot act as the adjective complement here.",
+      "correctIndex": 0,
+      "explanation": "The linking verb 'was' combined with the adverb 'exceptionally' requires an adjective ('articulate') to modify 'the candidate'. 'Articulation' and 'articulateness' are nouns, which cannot fulfill this predicate adjective role. 'Articulately' is an adverb and cannot describe the noun subject directly.",
       "words": [
-        "innocuous"
+        "articulate"
       ]
     },
     {
       "id": 10,
       "type": "Word Form",
       "label": "Word Form",
-      "prompt": "The institutional board issued a stern ____ to the department head for failing to adhere to mandatory procurement protocols.",
+      "prompt": "The ______ of the proposed tax code overhaul was praised by enterprise analysts, who noted its practical feasibility.\n\nChoose the correct form of the word family.",
       "options": [
-        "admonished",
-        "admonition",
-        "admonitory",
-        "admonishingly"
+        "tractability",
+        "tractable",
+        "tractably",
+        "tractableness"
       ],
-      "correctIndex": 1,
-      "explanation": "The noun phrase introduced by the indefinite article 'a' and adjective 'stern' requires a singular countable noun. 'Admonition' is the noun meaning a firm warning or reprimand. 'Admonished' is a verb form and 'admonitory' is an adjective, neither of which can function as the noun object.",
+      "correctIndex": 0,
+      "explanation": "The sentence begins with the definite article 'The' followed by 'of', requiring a standard abstract noun ('tractability') to serve as the subject. 'Tractable' is an adjective, and 'tractably' is an adverb. 'Tractableness' exists but is considered non-standard and less academic compared to 'tractability'.",
       "words": [
-        "admonish"
+        "tractable"
       ]
     }
   ]

@@ -8,176 +8,176 @@
     "You have 40 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-06",
+  "week": "2026-12-13",
   "questions": [
     {
       "id": 1,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "During the archaeological survey in the Western Ghats, researchers uncovered an untouched cave sanctuary that had remained sealed for millennia. The interior was preserved in its pris____ condition, entirely free from modern atmospheric pollutants and vandalism.",
+      "prompt": "During the mid-nineteenth century, consumer culture shifted rapidly as manufacturing techniques evolved. Rather than modest displays of utility, wealthier households began favoring ostent____ furnishings that signaled prestige to visiting peers. Sociologists argue that these lavish patterns of domestic presentation fundamentally reshaped class distinctions.",
       "options": [
-        "pristine",
-        "prism",
-        "prismatic",
-        "prison"
+        "ostensible",
+        "ostentatious",
+        "ostracized",
+        "ostensive"
       ],
-      "correctIndex": 0,
-      "explanation": "The contextual clues 'untouched' and 'entirely free from modern atmospheric pollutants' indicate an immaculate, undamaged state. 'Pristine' correctly fits both the root letters and this definition. 'Prismatic' is a morphological distractor relating to light refraction rather than preservation.",
+      "correctIndex": 1,
+      "explanation": "The context clues 'modest displays of utility' contrasted with 'lavish patterns' and signaling 'prestige' denote an showy or pretentious display. 'Ostentatious' means intended to attract notice and impress others, fitting the sentence logically. 'Ostensible' is a trap because it also starts with 'osten-' and relates to outward appearances, but it means stated or appearing to be true rather than pretentious.",
       "words": [
-        "pristine"
+        "ostentatious"
       ]
     },
     {
       "id": 2,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "The principal convened a meeting to adm____ the senior researchers for repeatedly ignoring laboratory safety protocols. While she recognized their groundbreaking discoveries, she stressed that procedural violations could endanger the entire faculty.",
+      "prompt": "The excavation team anticipated finding numerous residential artifacts at the periphery of the citadel. Instead, they encountered a de____ of domestic tools, which forced archaeologists to reconsider whether the outer boundary was inhabited permanently or only during military sieges.",
       "options": [
-        "admonish",
-        "admit",
-        "admire",
-        "admix"
+        "dearth",
+        "debacle",
+        "debris",
+        "decadence"
       ],
       "correctIndex": 0,
-      "explanation": "The context of addressing 'repeatedly ignoring laboratory safety protocols' and 'procedural violations' points to a formal reprimand. 'Admonish' means to warn or reprimand someone firmly. 'Admire' is an antonym trap based on the later clause recognizing their achievements.",
+      "explanation": "The contrast indicated by 'Instead' shows the archaeologists found an acute scarcity of tools rather than the anticipated abundance. 'Dearth' denotes a lack or scarcity, perfectly completing 'de____'. While 'debris' begins similarly and often appears in archaeological contexts, it refers to rubble rather than an absence of items.",
       "words": [
-        "admonish"
+        "dearth"
       ]
     },
     {
       "id": 3,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Despite facing relentless opposition and personal attacks throughout the border dispute negotiations, the diplomat harbored no ran____ toward his counterparts. Instead, he maintained an objective stance that ultimately produced an enduring bilateral treaty.",
+      "prompt": "Early colonial administrators often misunderstood local governance mechanisms as mere administrative paralysis. In reality, the prolonged tor____ observed in village councils during the harvest was a calculated pause, allowing elders to evaluate resources before making judicial decrees.",
       "options": [
-        "rancor",
-        "random",
-        "rancid",
-        "ranking"
+        "torment",
+        "torpor",
+        "tornado",
+        "torsion"
       ],
-      "correctIndex": 0,
-      "explanation": "The contrast with 'facing relentless opposition and personal attacks' and maintaining an 'objective stance' indicates absence of deep-seated bitterness or ill will. 'Rancor' precisely denotes bitterness or resentment. 'Rancid' relates to stale or spoiled organic matter rather than emotional malice.",
+      "correctIndex": 1,
+      "explanation": "The passage discusses a period described as 'administrative paralysis' and a 'calculated pause,' pointing to a state of sluggish inactivity. 'Torpor' refers to a state of physical or mental inactivity or lethargy. 'Torment' begins with the same letters, but it denotes severe suffering rather than inactivity.",
       "words": [
-        "rancor"
+        "torpor"
       ]
     },
     {
       "id": 4,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Sociological studies of urbanization in Bengaluru indicate that modern migrants often develop tran____ relationships rather than lifelong community ties. Because career opportunities require frequent relocation, these brief associations dissolve almost as rapidly as they form.",
+      "prompt": "Urban historians observe that when municipal governments invest heavily in transit corridors, commercial activities along those routes burg____ rapidly. Small retail markets and service hubs multiply within months, revitalizing previously neglected districts.",
       "options": [
-        "transient",
-        "transactional",
-        "transverse",
-        "transit"
+        "burgle",
+        "burgeon",
+        "burgrave",
+        "burgonet"
       ],
-      "correctIndex": 0,
-      "explanation": "The phrase 'brief associations dissolve almost as rapidly as they form' in contrast to 'lifelong community ties' defines impermanence. 'Transient' means lasting only for a short time. 'Transactional' might seem plausible in urban sociology, but it does not capture the passage's explicit focus on brief temporal duration.",
+      "correctIndex": 1,
+      "explanation": "The text explains that markets and hubs 'multiply within months' and revitalize the district, requiring a verb indicating rapid growth. 'Burgeon' means to begin to grow or increase rapidly. The other choices, such as 'burgle' (to commit theft), do not fit the academic context.",
       "words": [
-        "transient"
+        "burgeon"
       ]
     },
     {
       "id": 5,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "The research committee faced a serious pau____ of reliable empirical data regarding microclimate changes in rural Maharashtra. Without adequate baseline measurements, the climatologists were unable to formulate definitive long-term projections.",
+      "prompt": "The investigative committee attempted to re____ the economist's findings by citing contrasting statistical datasets. However, their counterarguments lacked rigorous empirical support, leaving the core conclusions of the original report fully intact.",
       "options": [
-        "paucity",
-        "pause",
-        "paunch",
-        "pauper"
+        "refute",
+        "refract",
+        "refurbish",
+        "refund"
       ],
       "correctIndex": 0,
-      "explanation": "The clue 'Without adequate baseline measurements' directly signals a scarcity or lack of data. 'Paucity' means the presence of something only in small or insufficient quantities. 'Pause' is grammatically incorrect in this noun phrase requiring a quantitative measure.",
+      "explanation": "The committee presented 'contrasting statistical datasets' and 'counterarguments' to challenge the findings, pointing to an attempt to prove them false. 'Refute' means to prove a statement or theory to be wrong or false. 'Refract' is a distractor sharing the prefix 'ref-', but it refers to the bending of light or waves.",
       "words": [
-        "paucity"
+        "refute"
       ]
     },
     {
       "id": 6,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Although several corporate conglomerates attempted to fl____ environmental regulations by discharging untreated runoff into the river, regulatory inspectors imposed severe statutory penalties. These punitive measures signaled that deliberate noncompliance would no longer be tolerated.",
+      "prompt": "Environmental researchers studying monsoon patterns noted that the rainfall distribution exhibited ab____ characteristics during the El Niño Southern Oscillation. Instead of following historical averages across the Deccan Plateau, the precipitation dropped to unprecedented lows before spiking irregularly.",
       "options": [
-        "flout",
-        "flourish",
-        "flounder",
-        "float"
+        "aberrant",
+        "abundant",
+        "abstract",
+        "absolute"
       ],
       "correctIndex": 0,
-      "explanation": "The phrases 'discharging untreated runoff' and 'deliberate noncompliance' clearly signal openly defying or ignoring rules. 'Flout' means to openly disregard a rule or law. 'Flounder' is a common phonetic trap meaning to struggle clumsily rather than to intentionally disobey.",
+      "explanation": "The passage contrasts the weather pattern with 'historical averages,' noting that it varied irregularly and unusually. 'Aberrant' means departing from an accepted or standard course. 'Abundant' is an attractive distractor for weather contexts, but it contradicts 'dropped to unprecedented lows.'",
       "words": [
-        "flout"
+        "aberrant"
       ]
     },
     {
       "id": 7,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Public health officials in New Delhi introduced targeted subsidies to all____ the burden of seasonal healthcare costs on lower-income households. By lowering direct out-of-pocket medical expenses, the initiative provided immediate financial relief to thousands of families.",
+      "prompt": "When the central bank proposed revised lending ratios to stabilize private credit, commercial bank executives proved surprisingly am____ to the regulatory changes. Rather than lodging protests, they participated constructively in preliminary drafting sessions.",
       "options": [
-        "alleviate",
-        "allocate",
-        "allude",
-        "ally"
+        "amenable",
+        "ambivalent",
+        "ambiguous",
+        "amorphous"
       ],
       "correctIndex": 0,
-      "explanation": "The clue 'provided immediate financial relief' demonstrates that the goal was to make burdens less severe. 'Alleviate' means to make suffering or a deficiency less severe. 'Allocate' is an administrative distractor meaning to apportion funds, which does not govern 'the burden' idiomatically.",
+      "explanation": "The sentence states that executives did not protest and instead participated constructively, showing readiness to cooperate. 'Amenable' means open and responsive to suggestion or easily persuaded. 'Ambivalent' is a common trap starting with 'am-', but it indicates mixed or conflicting feelings rather than cooperation.",
       "words": [
-        "alleviate"
+        "amenable"
       ]
     },
     {
       "id": 8,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "The astronomer noted a puzzling ano____ in the orbital trajectory of the newly discovered celestial body. Because its path diverged significantly from the mathematical model predicted by Newtonian physics, the team initiated further spectroscopic observations.",
+      "prompt": "To expedite diplomatic clearance for humanitarian aid, the border logistics team responded with unexpected alac____. Within two hours of receiving ministerial authorization, cargo manifests were processed and the first relief convoys crossed the checkpoint.",
       "options": [
-        "anomaly",
-        "anonymity",
-        "anode",
-        "anointing"
+        "alacrity",
+        "alacritous",
+        "alchemical",
+        "alarmist"
       ],
       "correctIndex": 0,
-      "explanation": "The clause 'its path diverged significantly from the mathematical model' points to an unexpected deviation or irregularity. 'Anomaly' denotes something that deviates from what is standard, normal, or expected. 'Anonymity' is a distractor describing namelessness rather than physical deviation.",
+      "explanation": "The prompt describes rapid action completed 'within two hours' with clearance expedited, demanding a noun that means cheerful readiness or brisk speed. 'Alacrity' is the noun meaning brisk and cheerful readiness. 'Alacritous' is the adjective form and therefore grammatically incorrect after 'unexpected'.",
       "words": [
-        "anomaly"
+        "alacrity"
       ]
     },
     {
       "id": 9,
       "type": "Vocabulary in Context",
       "label": "Vocabulary in Context",
-      "prompt": "Unlike the concise presenters who preceded him at the economics symposium, the final speaker proved extraordinarily garrulous. His digressive anecdotes extended the session by nearly an hour, diluting the impact of his theoretical conclusions.\n\nThe word garrulous in the passage is closest in meaning to",
+      "prompt": "The court historian’s treatises were notorious among foreign emissaries for their hyperbolic praise of the reigning monarch. Such uncritical adulation served not only to secure royal favor but also to silence dissenting voices within the administrative capital.\n\nThe word adulation in the passage is closest in meaning to",
       "options": [
-        "excessively talkative",
-        "intellectually rigorous",
-        "openly hostile",
-        "visibly nervous"
+        "slander",
+        "veneration",
+        "scrutiny",
+        "skepticism"
       ],
-      "correctIndex": 0,
-      "explanation": "The passage contrasts the speaker with 'concise presenters' and notes that his 'digressive anecdotes extended the session by nearly an hour.' This shows 'garrulous' means overly talkative or rambling. 'Intellectually rigorous' misconstrues an academic context as an endorsement of his presentation style.",
+      "correctIndex": 1,
+      "explanation": "The text links the word directly to 'hyperbolic praise' and securing 'royal favor.' 'Adulation' means excessive praise or admiration, making 'veneration' the closest synonym. 'Scrutiny' is incorrect because it implies critical examination, the opposite of uncritical praise.",
       "words": [
-        "garrulous"
+        "adulation"
       ]
     },
     {
       "id": 10,
       "type": "Vocabulary in Context",
       "label": "Vocabulary in Context",
-      "prompt": "The literary critic was well known for his acerbic reviews of contemporary fiction, frequently dismissing bestsellers with biting sarcasm and sharp insults. Authors feared his columns because even minor narrative flaws were dissected without mercy.\n\nThe word acerbic in the passage is closest in meaning to",
+      "prompt": "Nineteenth-century patent medicine vendors relied heavily on credulous consumers who rarely demanded scientific verification for curative claims. By exploiting the public's widespread faith in natural remedies, proprietors generated immense profits without offering therapeutic efficacy.\n\nThe word credulous in the passage is closest in meaning to",
       "options": [
-        "caustic",
-        "ambiguous",
-        "flattering",
-        "impartial"
+        "gullible",
+        "discerning",
+        "indifferent",
+        "cautious"
       ],
       "correctIndex": 0,
-      "explanation": "The passage characterizes the reviews using 'biting sarcasm,' 'sharp insults,' and dissection 'without mercy.' 'Caustic' precisely mirrors 'acerbic' in conveying sharp, biting, or sarcastic criticism. 'Impartial' is incorrect because the critic's intense sarcasm and harshness reflect subjective severity rather than neutral balance.",
+      "explanation": "The text explains that these consumers 'rarely demanded scientific verification' and held unquestioned 'faith,' indicating extreme willingness to believe. 'Credulous' means showing too great a readiness to believe things, which corresponds to 'gullible.' 'Discerning' is an antonym trap indicating good judgment.",
       "words": [
-        "acerbic"
+        "credulous"
       ]
     }
   ]
