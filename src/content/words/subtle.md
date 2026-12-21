@@ -15,5 +15,5 @@ antonyms: ["overt","blatant","obvious","conspicuous"]
 memoryTrick: {"mnemonic":"Remember the silent 'b' in SUBTLE—it's so SUBTLE you barely hear it.","etymology":"From Old French sotil, from Latin subtilis (fine-woven, delicate), literally 'under the weave'."}
 examNote: "Extremely frequent in GRE and SAT reading sections to describe arguments, tone, or artistic choices. The most common distractor is mistaking 'subtle' for 'insignificant' or 'weak'; a subtle point can be highly significant."
 quickCheck: {"prompt":"Instead of relying on broad comedic tropes, the director employed ____ humor that required attentive viewing.","options":["blatant","subtle","overt","garish"],"answerIndex":1,"explanation":"Subtle' fits the context of understated humor needing attention. 'Blatant' and 'overt' describe obvious things, contrasting with the prompt."}
-featuredDate: ""
+featuredDate: "2026-12-22"
 ---

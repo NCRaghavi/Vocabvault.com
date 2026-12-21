@@ -15,5 +15,5 @@ antonyms: ["expedite","hasten","confront","resist"]
 memoryTrick: {"mnemonic":"DEFER = Delay or Offer respect to an Elder/Expert.","etymology":"From Latin differre ('to carry apart, delay') and Latin deferre ('to carry down, offer, submit')."}
 examNote: "Tests frequently exploit the dual meaning: sense 1 (postpone) vs sense 2 (defer to = yield). Ensure you check prepositions in the sentence."
 quickCheck: {"prompt":"Out of respect for her extensive experience, the junior analysts decided to ____ to her judgment.","options":["defer","expedite","dictate","divert"],"answerIndex":0,"explanation":"Defer' paired with 'to' means yielding to someone's authority. 'Dictate' would mean giving orders instead."}
-featuredDate: ""
+featuredDate: "2026-12-22"
 ---
