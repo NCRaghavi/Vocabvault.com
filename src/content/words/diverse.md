@@ -15,5 +15,5 @@ antonyms: ["homogeneous","uniform","identical","similar"]
 memoryTrick: {"mnemonic":"Di (two/apart) + verse (turning). Turning in different directions means being diverse!","etymology":"From Latin diversus, past participle of divertere (to turn aside, separate), from dis- (apart) + vertere (to turn)."}
 examNote: "Frequent in essays and passages about globalization, biology, and sociology. A common trap is using it as a noun ('diversity') when an adjective is required."
 quickCheck: {"prompt":"Metropolitan cities are known for hosting a ____ population with many different traditions.","options":["diverse","uniform","scarce","rigid"],"answerIndex":0,"explanation":"Diverse' matches a population with many different traditions. Uniform means identical, which is the opposite."}
-featuredDate: ""
+featuredDate: "2026-12-23"
 ---

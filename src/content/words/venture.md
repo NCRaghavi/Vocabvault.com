@@ -15,5 +15,5 @@ antonyms: ["abstention","inactivity","stagnation"]
 memoryTrick: {"mnemonic":"Adventure minus 'ad' equals venture—a risky business journey!","etymology":"Aphetic form of 'adventure', from Old French 'aventure'."}
 examNote: "Tests often use it in the phrase 'venture capital' or to test precise business vocabulary in reading passages."
 quickCheck: {"prompt":"Investing in renewable energy in a developing market was a risky ____ that required deep pockets.","options":["venture","routine","stagnation","inertia"],"answerIndex":0,"explanation":"Venture means a risky business undertaking. Routine implies safety and repetition."}
-featuredDate: ""
+featuredDate: "2026-12-23"
 ---

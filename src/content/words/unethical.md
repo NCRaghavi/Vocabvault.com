@@ -15,5 +15,5 @@ antonyms: ["ethical","principled","honorable","righteous"]
 memoryTrick: {"mnemonic":"Un- (not) + ethical (doing right). Simply put, not following ethical rules.","etymology":"Derived from un- (not) + Greek ethikos (pertaining to character)."}
 examNote: "Often tested in Reading Comprehension passages dealing with corporate governance and scientific research. Do not confuse it with 'illegal', as not all unethical acts are strictly unlawful."
 quickCheck: {"prompt":"The board of directors resigned following revelations of their ____ financial dealings.","options":["unethical","unconscious","unanimous","unabashed"],"answerIndex":0,"explanation":"Unethical' fits financial misconduct violating professional standards. 'Unanimous' means in complete agreement, which is incorrect here."}
-featuredDate: ""
+featuredDate: "2026-12-23"
 ---

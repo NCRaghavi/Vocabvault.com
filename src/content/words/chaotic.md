@@ -15,5 +15,5 @@ antonyms: ["ordered","organized","methodical","systematic","harmonious"]
 memoryTrick: {"mnemonic":"Chaos creates a chaotic mess.","etymology":"From Greek 'khaotikos', from 'khaos' (vast chasm, empty space)."}
 examNote: "Frequently tested in Sentence Equivalence questions where synonyms like 'tumultuous' or 'turbulent' are paired together."
 quickCheck: {"prompt":"Traffic in the megacity became entirely ____ after the main power grid failed during rush hour.","options":["chaotic","methodical","pristine","serene"],"answerIndex":0,"explanation":"Chaotic means completely disordered, matching the result of a power grid failure during rush hour."}
-featuredDate: ""
+featuredDate: "2026-12-23"
 ---
