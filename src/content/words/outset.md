@@ -15,5 +15,5 @@ antonyms: ["conclusion","end","termination","culmination"]
 memoryTrick: {"mnemonic":"Think of setting out on a journey; the outset is the exact moment you set off.","etymology":"From the English phrasal verb 'set out', combining 'out' and 'set' (to place or fix)."}
 examNote: "Tests frequently use 'outset' in reading passages within prepositional phrases like 'at the outset'. Avoid confusing it with 'outcome', which means the final result."
 quickCheck: {"prompt":"Although the project seemed promising at its ____, budget cuts soon crippled its progress.","options":["outset","outcome","outcry","outpour"],"answerIndex":0,"explanation":"Outset' means the beginning, contrasting the early promise with later budget cuts. 'Outcome' refers to the end result, which violates the sentence logic."}
-featuredDate: ""
+featuredDate: "2026-12-24"
 ---

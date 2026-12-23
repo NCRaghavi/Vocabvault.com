@@ -15,5 +15,5 @@ antonyms: ["calculated","premeditated","deliberate","planned","rehearsed"]
 memoryTrick: {"mnemonic":"Spon (like sponsor yourself); acting on your own inner prompt without an outside plan.","etymology":"From Late Latin spontaneus, from (sua) sponte ('of one's own free will')."}
 examNote: "A frequent test trap is treating 'spontaneous' as exclusively meaning 'lively' or 'fun'; in scientific reading passages, it strictly means 'occurring without external driving force'."
 quickCheck: {"prompt":"Rather than following a rigid script, the comedian preferred ____ interactions with the audience.","options":["premeditated","calculated","spontaneous","rehearsed"],"answerIndex":2,"explanation":"Spontaneous' contrasts directly with 'rigid script' by meaning unplanned. The other options are antonyms indicating advance planning."}
-featuredDate: ""
+featuredDate: "2026-12-24"
 ---

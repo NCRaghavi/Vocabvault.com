@@ -15,5 +15,5 @@ antonyms: ["prevent","deter","discourage","halt"]
 memoryTrick: {"mnemonic":"Com- (together) + pellere (to drive). Driven together by force.","etymology":"From Latin compellere, from com- 'together' + pellere 'to drive'."}
 examNote: "Frequently tested in GRE Sentence Equivalence alongside 'coerce'. Remember that 'compelling' (adjective) means gripping or highly persuasive."
 quickCheck: {"prompt":"The sheer weight of the evidence ____ the jury to deliver a guilty verdict.","options":["compelled","forestall","subsidized","undertook"],"answerIndex":0,"explanation":"Compelled' means forced or obliged by circumstances. The other words do not fit the logical relation."}
-featuredDate: ""
+featuredDate: "2026-12-24"
 ---

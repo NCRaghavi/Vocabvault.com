@@ -15,5 +15,5 @@ antonyms: ["irrelevant","extraneous","impertinent","inapplicable"]
 memoryTrick: {"mnemonic":"Re- (again) + levare (to lift). Something relevant lifts up the main point.","etymology":"From medieval Latin relevant-, relevans, present participle of relevare 'to raise up'."}
 examNote: "Extremely common across all exams. Test questions often trap students with the negative form 'irrelevant' in reading comprehension inference questions."
 quickCheck: {"prompt":"During the interview, the candidate made several points that were not ____ to the core question.","options":["relevant","compelled","subsidized","undertaking"],"answerIndex":0,"explanation":"Relevant' means closely connected. 'Not relevant' matches the context of drifting away from the core question."}
-featuredDate: ""
+featuredDate: "2026-12-24"
 ---
