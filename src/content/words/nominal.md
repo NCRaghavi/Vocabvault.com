@@ -15,5 +15,5 @@ antonyms: ["actual","substantial","real","genuine"]
 memoryTrick: {"mnemonic":"Think of 'name' (nom-)—it exists only in name, not in real power or size.","etymology":"From Latin nominalis ('pertaining to a name'), from nomen ('name')."}
 examNote: "Tests often contrast 'nominal' with 'real' or 'substantial' in economic and political contexts. A common trap is confusing it with 'normative' (relating to standards)."
 quickCheck: {"prompt":"Although the monarch remained the ____ head of state, political authority resided entirely with the elected parliament.","options":["nominal","authoritative","absolute","substantial"],"answerIndex":0,"explanation":"Nominal' fits because the monarch has the title without real power. 'Authoritative' is incorrect as it implies actual power."}
-featuredDate: ""
+featuredDate: "2026-12-25"
 ---

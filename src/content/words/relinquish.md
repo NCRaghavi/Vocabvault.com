@@ -15,5 +15,5 @@ antonyms: ["retain","assert","withhold","maintain","clinch"]
 memoryTrick: {"mnemonic":"Relinquish = Re-LEAVING-quish: leaving behind control or ownership.","etymology":"From Old French relinquiss-, from Latin relinquere ('to leave behind')."}
 examNote: "High-frequency word in GRE/GMAT verbal sections, often appearing in questions about shifts in argument or power dynamics. Watch out for distractors like 'retain', which means the exact opposite."
 quickCheck: {"prompt":"Facing mounting pressure from institutional investors, the CEO was compelled to ____ control of the board.","options":["consolidate","relinquish","fabricate","subpoena"],"answerIndex":1,"explanation":"Relinquish correctly means yielding control under pressure. Consolidate is an antonym meaning to strengthen or combine control."}
-featuredDate: ""
+featuredDate: "2026-12-25"
 ---

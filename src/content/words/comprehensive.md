@@ -15,5 +15,5 @@ antonyms: ["limited","partial","incomplete","restricted"]
 memoryTrick: {"mnemonic":"Comprehend means to understand completely; comprehensive covers everything needed to do so.","etymology":"From French compréhensif, from Latin comprehendere ('to seize together, take in')."}
 examNote: "Do not confuse with 'comprehensible' (easy to understand); standardized tests often place both in sentence-completion answer choices."
 quickCheck: {"prompt":"Rather than focusing solely on GDP growth, the agency proposed a ____ index that factors in literacy, healthcare, and income inequality.","options":["comprehensible","comprehensive","circumscribed","tentative"],"answerIndex":1,"explanation":"Comprehensive' means all-inclusive. 'Comprehensible' means understandable, which misses the intended meaning of wide scope."}
-featuredDate: ""
+featuredDate: "2026-12-25"
 ---

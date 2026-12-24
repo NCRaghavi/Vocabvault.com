@@ -15,5 +15,5 @@ antonyms: ["stagnation","halt","stop"]
 memoryTrick: {"mnemonic":"A racecourse dictates the direction runners follow; the course of events is the direction history moves.","etymology":"From Old French 'cours', from Latin 'cursus', meaning 'a running, path, or flow', from 'currere' (to run)."}
 examNote: "Exam passages often use 'course' in idioms like 'in due course' or 'course of history'. Do not confuse this noun sense with the verb meaning to flow rapidly."
 quickCheck: {"prompt":"Scientists monitored the patient's condition over the ____ of several months to track long-term recovery.","options":["cause","course","court","coarse"],"answerIndex":1,"explanation":"Course' refers to the passage of time. 'Coarse' is an adjective meaning rough, and 'cause' refers to an origin or reason."}
-featuredDate: ""
+featuredDate: "2026-12-25"
 ---

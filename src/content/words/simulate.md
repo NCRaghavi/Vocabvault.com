@@ -15,5 +15,5 @@ antonyms: ["originate","invent","reveal"]
 memoryTrick: {"mnemonic":"Simulate sounds like similar; when you simulate something, you make a system act similarly to the real thing.","etymology":"From Latin 'simulatus', past participle of 'simulare' (to make similar, copy), from 'similis' (like, similar)."}
 examNote: "Common in GRE/GMAT science passages. Beware of confusing 'simulate' with 'dissimulate' (to hide one's true feelings)."
 quickCheck: {"prompt":"Advanced software was deployed to ____ the structural stress on the bridge during severe earthquakes.","options":["stimulate","simulate","assimilate","dissimulate"],"answerIndex":1,"explanation":"Simulate' means to model or replicate physical conditions. 'Stimulate' means to encourage activity, which does not fit modeling structural stress."}
-featuredDate: ""
+featuredDate: "2026-12-25"
 ---
