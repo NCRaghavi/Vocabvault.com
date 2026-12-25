@@ -15,5 +15,5 @@ antonyms: ["explicit statement","fact","premise"]
 memoryTrick: {"mnemonic":"IN + FERR (carry): carrying a thought INward to draw a logical conclusion.","etymology":"From Medieval Latin inferentia, from Latin inferre ('to bring in, introduce, conclude'), from in- (in) + ferre (to carry)."}
 examNote: "A core term in GRE, GMAT, and SAT verbal sections. High-frequency trap: selecting an answer that is true in real life but cannot be inferred directly from the passage."
 quickCheck: {"prompt":"Although the report does not state the outcome directly, a logical ____ can be drawn from the presented figures.","options":["speculation","inference","contradiction","fabrication"],"answerIndex":1,"explanation":"Inference' means a deduction based on evidence. 'Speculation' implies guessing without solid evidence."}
-featuredDate: ""
+featuredDate: "2026-12-26"
 ---

@@ -15,5 +15,5 @@ antonyms: ["spacious","diffuse","spread-out","loose"]
 memoryTrick: {"mnemonic":"COM (together) + PACT (fastened); things packed tightly together form a compact unit.","etymology":"From Latin 'compactus', past participle of 'compingere' (to fasten together), from com- + pangere (to fasten)."}
 examNote: "Test-takers often confuse the adjective 'compact' (dense/small) with the noun 'compact' (agreement), leading to misreadings in text completion sections."
 quickCheck: {"prompt":"Modern laptops are designed to be light and ____ so that students can carry them easily in backpacks.","options":["compact","cumbersome","massive","extended"],"answerIndex":0,"explanation":"Compact means neatly packed into a small space, which explains why it is easy to carry. 'Cumbersome' means heavy and awkward."}
-featuredDate: ""
+featuredDate: "2026-12-26"
 ---

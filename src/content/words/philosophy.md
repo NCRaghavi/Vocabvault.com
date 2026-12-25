@@ -15,5 +15,5 @@ antonyms: ["ignorance","thoughtlessness","irrationality"]
 memoryTrick: {"mnemonic":"Philo means love, and sophia means wisdom. Philosophy is literally the love of wisdom.","etymology":"Derived from Greek 'philosophia', meaning 'love of wisdom'."}
 examNote: "Frequently found in Reading Comprehension passages on humanities and social sciences; watch out for options that narrow its definition to just academic study."
 quickCheck: {"prompt":"The startup's operating ____ emphasizes open communication and flat management structures.","options":["philosophy","hypothesis","syllogism","rhetoric"],"answerIndex":0,"explanation":"Philosophy' correctly refers to a guiding set of principles. 'Hypothesis' is a testable scientific proposition."}
-featuredDate: ""
+featuredDate: "2026-12-26"
 ---

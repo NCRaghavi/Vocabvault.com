@@ -15,5 +15,5 @@ antonyms: ["underwhelm","fall short of","yield to"]
 memoryTrick: {"mnemonic":"Think of a balance scale where one side has 'out' (more) 'weight' than the other.","etymology":"From English 'out-' (exceeding) + 'weigh' (to measure weight), originating in Middle English."}
 examNote: "Frequently tested in GRE/GMAT argument analysis and TOEFL/IELTS writing essays evaluating pros and cons. A common trap is confusing a quantitative imbalance with a qualitative preference."
 quickCheck: {"prompt":"Analysts argue that the strategic advantages of the merger will far ____ the short-term operational disruptions.","options":["outweigh","underermine","obfuscate","preclude"],"answerIndex":0,"explanation":"Outweigh' fits the context of benefits exceeding costs. 'Undermine' is incorrect as it means to weaken, which contradicts the positive outcome described."}
-featuredDate: ""
+featuredDate: "2026-12-26"
 ---

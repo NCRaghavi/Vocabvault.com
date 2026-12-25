@@ -15,5 +15,5 @@ antonyms: ["arrogant","boastful","immodest","excessive","ostentatious"]
 memoryTrick: {"mnemonic":"Think of a 'MODE' or average setting — someone who is modest stays near the middle mode without showing off.","etymology":"From Middle French 'modeste', from Latin 'modestus' meaning 'keeping due measure', from 'modus' (measure)."}
 examNote: "Exams frequently test the secondary sense of 'modest' meaning 'limited or small' (e.g., 'modest gains'). Do not assume it only refers to personal humility."
 quickCheck: {"prompt":"Although the initial investment yielded only ______ financial returns, the long-term strategic value of the acquisition was substantial.","options":["extravagant","modest","profound","excessive"],"answerIndex":1,"explanation":"Modest' correctly contrasts small initial returns with substantial long-term value. 'Profound' contradicts the contrast established by 'only'."}
-featuredDate: ""
+featuredDate: "2026-12-26"
 ---
