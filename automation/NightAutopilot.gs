@@ -20,7 +20,7 @@
  *   09:00 daily       digestBatch()        Sunday digest per exam (continues daily under email limits)
  *   10:00 daily       memberBatch()        Vault Pass PDF to paying members (continues daily)
  *   18:00 Sun–Fri     generateExamPost()   tomorrow's exam article (checked before it can publish)
- *   14/16/18 Saturday generateQuizzes()    Sunday's 6 quizzes (blind-solved before they can publish)
+ *   10–18 Saturday   generateQuizzes()    Sunday's 6 quizzes (saved first, blind-solved after; Saturday evening runs finish any left)
  *   every hour        fulfillOrders()      Razorpay payments → product link or Vault Pass
  *
  * Secrets live in Project Settings → Script Properties. Nothing secret is in this file.
@@ -157,10 +157,12 @@ function setupAutopilot() {
   daily('memberBatch', 10);
   daily('generateExamPost', 18);
   weekly('buildWeeklyPacks', ScriptApp.WeekDay.SUNDAY, 6);
+  weekly('generateQuizzes', ScriptApp.WeekDay.SATURDAY, 10);
+  weekly('generateQuizzes', ScriptApp.WeekDay.SATURDAY, 12);
   weekly('generateQuizzes', ScriptApp.WeekDay.SATURDAY, 14);
   weekly('generateQuizzes', ScriptApp.WeekDay.SATURDAY, 16);
   weekly('generateQuizzes', ScriptApp.WeekDay.SATURDAY, 18);
-  log_('setup', 'INFO', 'Autopilot installed: 17 schedules.');
+  log_('setup', 'INFO', 'Autopilot installed: 19 schedules.');
   return 'Installed.';
 }
 
@@ -209,6 +211,7 @@ function generateRun() {
     let made = 0, approved = 0, reviewed = 0;
     try {
       finishPendingPost_(msgs); // an exam post saved at 6 PM whose fact check didn't fit in that run
+      if (dow_() === 6 && !quizSteps_(msgs)) return `Saturday: quizzes first. ${msgs.join('; ')}`; // Sunday's quizzes come before new words
       while (timeLeft_() > CONFIG.SAFE_CALL_MS) {
         const rows = readRows_(CONFIG.SHEETS.WORDS);
         // Step 1: words drafted in an earlier step but not yet reviewed → review them (2 Gemini calls)
@@ -481,20 +484,39 @@ function weekWords_(dateStr, exam) {
 // ============================== 3. SUNDAY QUIZZES (drafted Saturday) ==============================
 function generateQuizzes() {
   return runJob_('generateQuizzes', () => {
-    const t0 = Date.now();
-    const quizDate = dow_() === 7 ? today_() : quizSunday_(today_());
-    const done = new Set(readRows_(CONFIG.SHEETS.QUIZ).filter(q => fmtDate_(q.quiz_date) === quizDate).map(q => q.exam));
-    const featured = readRows_(CONFIG.SHEETS.WORDS).filter(r => r.featured_date);
     const msgs = [];
-    for (let i = 0; i < CONFIG.EXAMS.length; i++) {
-      const exam = CONFIG.EXAMS[i];
-      if (done.has(exam)) continue;
-      if (Date.now() - t0 > CONFIG.RUN_BUDGET_MS) { msgs.push('time budget reached; next run continues'); break; }
-      const week = weekWords_(quizDate, exam).slice(0, 14);
-      const review = featured.filter(r => { const d = daysBetween_(fmtDate_(r.featured_date), quizDate); return d >= 21 && d <= 34; })
-        .sort((a, b) => (String(b.exams).indexOf(exam) >= 0) - (String(a.exams).indexOf(exam) >= 0)).slice(0, 6);
-      const nReview = review.length ? Math.round(CONFIG.QUIZ_DRAFT * CONFIG.REVIEW_SHARE) : 0;
-      const r = gemini_(`Write original ${exam} practice questions for Indian students. Medium to hard.
+    try { if (quizSteps_(msgs) && !msgs.length) return null; }
+    catch (err) {
+      if (/TIME_UP/.test(err.message)) msgs.push('paused before the 6-minute limit; the next run continues');
+      else if (/FREE_LIMIT/.test(err.message)) msgs.push('Gemini limit reached; the next run continues');
+      else throw err;
+    }
+    return msgs.length ? 'Quizzes: ' + msgs.join('; ') : null;
+  }, 'doc');
+}
+
+/** Works through the 6 quizzes one step at a time (draft = 1 Gemini call, saved at once; check = 1 call). Returns true when all 6 are finished. */
+function quizSteps_(msgs) {
+  const quizDate = dow_() === 7 ? today_() : quizSunday_(today_());
+  while (timeLeft_() > CONFIG.SAFE_CALL_MS) {
+    const all = readRows_(CONFIG.SHEETS.QUIZ).filter(q => fmtDate_(q.quiz_date) === quizDate);
+    const drafted = all.filter(q => q.status === 'DRAFTED');
+    if (drafted.length) { const exam = drafted[0].exam; solveQuiz_(exam, quizDate, drafted.filter(q => q.exam === exam), msgs); continue; }
+    const done = new Set(all.map(q => q.exam));
+    const exam = CONFIG.EXAMS.find(e => !done.has(e));
+    if (!exam) return true;
+    draftQuiz_(exam, quizDate, msgs);
+  }
+  return false;
+}
+
+function draftQuiz_(exam, quizDate, msgs) {
+  const featured = readRows_(CONFIG.SHEETS.WORDS).filter(r => r.featured_date);
+  const week = weekWords_(quizDate, exam).slice(0, 14);
+  const review = featured.filter(r => { const d = daysBetween_(fmtDate_(r.featured_date), quizDate); return d >= 21 && d <= 34; })
+    .sort((a, b) => (String(b.exams).indexOf(exam) >= 0) - (String(a.exams).indexOf(exam) >= 0)).slice(0, 6);
+  const nReview = review.length ? Math.round(CONFIG.QUIZ_DRAFT * CONFIG.REVIEW_SHARE) : 0;
+  const r = gemini_(`Write original ${exam} practice questions for Indian students. Medium to hard.
 FORMAT: ${QUIZ_FORMATS[exam].spec}
 Test these words from this week's lessons in ${CONFIG.QUIZ_DRAFT - nReview} questions: ${week.map(w => w.word).join(', ')}.
 ${nReview ? `Test these words from 3–4 weeks ago in ${nReview} questions (spaced review): ${review.map(w => w.word).join(', ')}.` : ''}
@@ -502,32 +524,68 @@ Each question tests one target word (as the answer, or where understanding it is
 FACTS about the exam: ${EXAM_FACTS[exam]}
 Return JSON {"questions":[{"label": "...", "prompt": "... (use \\n for line breaks)", "options": ["..."], "answer": [correct option indices],
  "explanation": "2–3 sentences: the clue, why the answer fits, why the best trap fails", "words": ["tested word"], "review": true|false}]}`, 0.7);
-      const qs = listOf_(r.questions).filter(q => q && typeof q === 'object' && Array.isArray(q.options));
-      qs.forEach(q => { q.answer = (Array.isArray(q.answer) ? q.answer : [q.answer]).filter(x => x !== null && x !== undefined && x !== '').map(Number); });
-      const issues = qs.map(q => shapeQuestion_(exam, q));
-      try {
-        const s = gemini_(`Solve each ${exam} question independently. For two-answer questions choose exactly two options that give the sentence the same meaning.
-${qs.map((q, k) => `Q${k}: [${q.label}] ${q.prompt}\nOptions: ${q.options.map((o, j) => j + ') ' + o).join('  ')}\nNumber of answers: ${(q.answer || []).length}`).join('\n\n')}
+  const qs = listOf_(r.questions).filter(q => q && typeof q === 'object' && Array.isArray(q.options));
+  qs.forEach(q => { q.answer = (Array.isArray(q.answer) ? q.answer : [q.answer]).filter(x => x !== null && x !== undefined && x !== '').map(Number); });
+  if (!qs.length) {
+    const k = 'QUIZ_TRIES_' + quizDate + '_' + exam, tries = Number(props_().getProperty(k) || 0) + 1;
+    props_().setProperty(k, String(tries));
+    if (tries >= 2) { appendRows_(CONFIG.SHEETS.QUIZ, COLS.QUIZ, [{ quiz_date: quizDate, exam: exam, id: exam.toLowerCase() + '-' + quizDate + '-x', status: 'FAILED', issues: 'Gemini returned no usable questions twice', created_at: new Date() }]); msgs.push(exam + ': no usable questions (last quiz stays live)'); }
+    return;
+  }
+  appendRows_(CONFIG.SHEETS.QUIZ, COLS.QUIZ, qs.map((q, k) => ({ quiz_date: quizDate, exam: exam, id: exam.toLowerCase() + '-' + quizDate + '-' + (k + 1),
+    label: q.label, prompt: q.prompt, options: JSON.stringify(q.options), answer: JSON.stringify(q.answer), explanation: q.explanation,
+    words: listOf_(q.words).join(', ') + (q.review ? ' (review)' : ''), status: 'DRAFTED', issues: shapeQuestion_(exam, q).join(' | '), created_at: new Date() })));
+}
+
+/** Blind-solves one exam's saved questions and sets each to APPROVED (first 10 clean), BONUS (spare clean) or REJECTED. */
+function solveQuiz_(exam, quizDate, rows, msgs) {
+  const sh = sheet_(CONFIG.SHEETS.QUIZ);
+  const qs = rows.map(r => ({ row: r._row, label: r.label, prompt: r.prompt, options: listOf_(safeJson_(r.options, []), true), answer: listOf_(safeJson_(r.answer, [])).map(Number),
+    issues: String(r.issues || '').split(' | ').filter(Boolean) }));
+  try {
+    const s = gemini_(`Solve each ${exam} question independently. For two-answer questions choose exactly two options that give the sentence the same meaning.
+${qs.map((q, k) => `Q${k}: [${q.label}] ${q.prompt}\nOptions: ${q.options.map((o, j) => j + ') ' + o).join('  ')}\nNumber of answers: ${q.answer.length}`).join('\n\n')}
 Return JSON {"answers":[{"q": <number>, "answer": [indices], "unique": true|false}]} — "unique" false if another answer is also defensible.`, 0);
-        const by = {}; (s.answers || []).forEach(a => by[Number(a.q)] = a);
-        qs.forEach((q, k) => {
-          const a = by[k];
-          if (!a) { issues[k].push('solver skipped it'); return; }
-          if ((a.answer || []).map(Number).sort().join(',') !== (q.answer || []).map(Number).sort().join(',')) issues[k].push('blind solver disagreed');
-          if (a.unique === false) issues[k].push('more than one defensible answer');
-        });
-      } catch (err) { if (/TIME_UP|FREE_LIMIT/.test(err.message)) throw err; qs.forEach((q, k) => issues[k].push('solver failed: ' + err.message)); }
-      let kept = 0;
-      const rows = qs.map((q, k) => {
-        const status = issues[k].length ? 'REJECTED' : (kept < CONFIG.QUIZ_KEEP ? (kept++, 'APPROVED') : 'BONUS');
-        return { quiz_date: quizDate, exam: exam, id: exam.toLowerCase() + '-' + quizDate + '-' + (k + 1), label: q.label, prompt: q.prompt,
-          options: JSON.stringify(q.options), answer: JSON.stringify(q.answer), explanation: q.explanation,
-          words: listOf_(q.words).join(', ') + (q.review ? ' (review)' : ''), status: status, issues: issues[k].join(' | '), created_at: new Date() };
-      });
-      if (rows.length) appendRows_(CONFIG.SHEETS.QUIZ, COLS.QUIZ, rows);
-      msgs.push(`${exam}: ${kept}/${qs.length} passed${kept < CONFIG.QUIZ_MIN ? ' (TOO FEW — last week stays live)' : ''}`);
-    }
-    return msgs.length ? `Quizzes for ${quizDate}: ` + msgs.join('; ') : null;
+    const by = {}; listOf_(s.answers).forEach(a => { if (a && typeof a === 'object') by[Number(a.q)] = a; });
+    qs.forEach((q, k) => {
+      const a = by[k];
+      if (!a) { q.issues.push('solver skipped it'); return; }
+      const got = (Array.isArray(a.answer) ? a.answer : [a.answer]).map(Number).sort().join(',');
+      if (got !== q.answer.slice().sort().join(',')) q.issues.push('blind solver disagreed');
+      if (a.unique === false) q.issues.push('more than one defensible answer');
+    });
+  } catch (err) {
+    if (/TIME_UP|FREE_LIMIT/.test(err.message)) throw err; // stays DRAFTED; the next run checks it
+    qs.forEach(q => q.issues.push('solver failed: ' + err.message.slice(0, 120)));
+  }
+  let kept = 0;
+  qs.forEach(q => {
+    const status = q.issues.length ? 'REJECTED' : (kept < CONFIG.QUIZ_KEEP ? (kept++, 'APPROVED') : 'BONUS');
+    updateRow_(sh, q.row, COLS.QUIZ, { status: status, issues: q.issues.join(' | ') });
+  });
+  msgs.push(`${exam} ${quizDate}: ${kept}/${qs.length} passed${kept < CONFIG.QUIZ_MIN ? ' (TOO FEW — last quiz stays live)' : ''}`);
+}
+
+/** Quiz files for a Sunday (exams with enough approved questions). */
+function quizFiles_(date) {
+  const qs = readRows_(CONFIG.SHEETS.QUIZ).filter(q => fmtDate_(q.quiz_date) === date && q.status === 'APPROVED');
+  const files = [], exams = [];
+  CONFIG.EXAMS.forEach(exam => {
+    const mine = qs.filter(q => q.exam === exam);
+    if (mine.length >= CONFIG.QUIZ_MIN) { files.push({ path: `${CONFIG.PATHS.QUIZ}/${exam.toLowerCase()}-challenge.json`, content: JSON.stringify(quizJson_(exam, date, mine), null, 2) }); exams.push(exam); }
+  });
+  return { files: files, exams: exams };
+}
+
+/** Run by hand (Sunday) to publish today's quizzes if they were finished after the 1 AM publish. */
+function publishQuizzesNow() {
+  return runJob_('publishQuizzesNow', () => {
+    const today = today_();
+    const q = quizFiles_(today);
+    if (!q.files.length) return 'No finished quizzes for ' + today + '.';
+    const sha = commitFiles_(q.files, `Autopilot ${today}: quizzes ${q.exams.join(', ')}`);
+    props_().setProperty('LAST_QUIZ_DATE', today);
+    return `Commit ${sha.slice(0, 7)}: quizzes ${q.exams.join(', ')}.`;
   });
 }
 
@@ -575,11 +633,8 @@ function nightlyPublish() {
     // d) Sunday: the six quizzes
     const quizNotes = [];
     if (dow_() === 7) {
-      const qs = readRows_(CONFIG.SHEETS.QUIZ).filter(q => fmtDate_(q.quiz_date) === today && q.status === 'APPROVED');
-      CONFIG.EXAMS.forEach(exam => {
-        const mine = qs.filter(q => q.exam === exam);
-        if (mine.length >= CONFIG.QUIZ_MIN) { files.push({ path: `${CONFIG.PATHS.QUIZ}/${exam.toLowerCase()}-challenge.json`, content: JSON.stringify(quizJson_(exam, today, mine), null, 2) }); quizNotes.push(exam); }
-      });
+      const q = quizFiles_(today);
+      q.files.forEach(f => files.push(f)); quizNotes.push.apply(quizNotes, q.exams);
       if (quizNotes.length) notes.push('quizzes: ' + quizNotes.join(', '));
     }
     if (!files.length) return 'Nothing to publish.';
