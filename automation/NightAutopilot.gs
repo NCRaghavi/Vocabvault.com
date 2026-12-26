@@ -524,9 +524,9 @@ Each question tests one target word (as the answer, or where understanding it is
 FACTS about the exam: ${EXAM_FACTS[exam]}
 Return JSON {"questions":[{"label": "...", "prompt": "... (use \\n for line breaks)", "options": ["..."], "answer": [correct option indices],
  "explanation": "2–3 sentences: the clue, why the answer fits, why the best trap fails", "words": ["tested word"], "review": true|false}]}`, 0.7);
-  const qs = listOf_(r.questions).filter(q => q && typeof q === 'object' && Array.isArray(q.options));
-  qs.forEach(q => { q.answer = (Array.isArray(q.answer) ? q.answer : [q.answer]).filter(x => x !== null && x !== undefined && x !== '').map(Number); });
+  const qs = normalizeQuestions_(r);
   if (!qs.length) {
+    log_('generateQuizzes', 'WARN', exam + ': unusable reply shape: ' + JSON.stringify(r).slice(0, 400));
     const k = 'QUIZ_TRIES_' + quizDate + '_' + exam, tries = Number(props_().getProperty(k) || 0) + 1;
     props_().setProperty(k, String(tries));
     if (tries >= 2) { appendRows_(CONFIG.SHEETS.QUIZ, COLS.QUIZ, [{ quiz_date: quizDate, exam: exam, id: exam.toLowerCase() + '-' + quizDate + '-x', status: 'FAILED', issues: 'Gemini returned no usable questions twice', created_at: new Date() }]); msgs.push(exam + ': no usable questions (last quiz stays live)'); }
@@ -535,6 +535,39 @@ Return JSON {"questions":[{"label": "...", "prompt": "... (use \\n for line brea
   appendRows_(CONFIG.SHEETS.QUIZ, COLS.QUIZ, qs.map((q, k) => ({ quiz_date: quizDate, exam: exam, id: exam.toLowerCase() + '-' + quizDate + '-' + (k + 1),
     label: q.label, prompt: q.prompt, options: JSON.stringify(q.options), answer: JSON.stringify(q.answer), explanation: q.explanation,
     words: listOf_(q.words).join(', ') + (q.review ? ' (review)' : ''), status: 'DRAFTED', issues: shapeQuestion_(exam, q).join(' | '), created_at: new Date() })));
+}
+
+/** Accepts the shapes Gemini actually sends: {"questions":[…]} or a bare list or another key; options as a list, an object
+ *  {"A": "…"} or lines "A) …"; answers as indices, letters ("B"), option text, or a single value. */
+function normalizeQuestions_(r) {
+  let list = r && r.questions;
+  if (!Array.isArray(list)) list = Array.isArray(r) ? r : (Object.values(r || {}).find(v => Array.isArray(v) && v.some(x => x && typeof x === 'object')) || []);
+  const strip = o => String(o).replace(/^\s*\(?[A-Fa-f1-6][).:]\s+/, '').trim();
+  return list.filter(q => q && typeof q === 'object').map(q => {
+    let opts = q.options || q.choices || q.answer_choices;
+    if (opts && !Array.isArray(opts) && typeof opts === 'object') opts = Object.keys(opts).sort().map(k => opts[k]);
+    if (typeof opts === 'string') opts = opts.split(/\n+/).map(x => x.trim()).filter(Boolean);
+    opts = (opts || []).map(o => (o && typeof o === 'object') ? (o.text || o.option || Object.values(o).join(' ')) : o).map(strip);
+    let ans = q.answer !== undefined ? q.answer : (q.answers !== undefined ? q.answers : q.correct);
+    ans = (Array.isArray(ans) ? ans : [ans]).filter(x => x !== null && x !== undefined && x !== '').map(a => {
+      if (typeof a === 'number') return a;
+      const t = String(a).trim();
+      if (/^\d+$/.test(t)) return Number(t);
+      if (/^\(?[A-Fa-f]\)?$/.test(t)) return t.replace(/[()]/g, '').toUpperCase().charCodeAt(0) - 65;
+      const i = opts.findIndex(o => o.toLowerCase() === strip(t).toLowerCase());
+      return i >= 0 ? i : NaN;
+    });
+    return Object.assign({}, q, { prompt: q.prompt || q.question || q.stem || '', options: opts, answer: ans, explanation: q.explanation || q.rationale || '' });
+  }).filter(q => q.options.length >= 2 && q.prompt);
+}
+
+/** Run by hand: lets exams marked FAILED for the coming/current quiz Sunday be tried again. */
+function retryFailedQuizzes() {
+  const quizDate = dow_() === 7 ? today_() : quizSunday_(today_());
+  const sh = sheet_(CONFIG.SHEETS.QUIZ);
+  const rows = readRows_(CONFIG.SHEETS.QUIZ).filter(q => fmtDate_(q.quiz_date) === quizDate && q.status === 'FAILED');
+  rows.slice().reverse().forEach(q => { sh.deleteRows(q._row, 1); props_().deleteProperty('QUIZ_TRIES_' + quizDate + '_' + q.exam); });
+  log_('retryFailedQuizzes', 'INFO', 'Cleared ' + rows.length + ' failed quiz marker(s) for ' + quizDate + '.');
 }
 
 /** Blind-solves one exam's saved questions and sets each to APPROVED (first 10 clean), BONUS (spare clean) or REJECTED. */
