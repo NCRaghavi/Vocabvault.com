@@ -420,7 +420,8 @@ function draftTomorrowPost_(msgs) {
   const exam = CONFIG.POST_DAY[dow_(1)];
   const postDate = today_(1);
   if (!exam) return false; // tomorrow is Sunday (quiz day)
-  if (readRows_(CONFIG.SHEETS.POSTS).some(p => fmtDate_(p.post_date) === postDate)) return false;
+  const forDay = readRows_(CONFIG.SHEETS.POSTS).filter(p => fmtDate_(p.post_date) === postDate);
+  if (forDay.some(p => ['DRAFTED', 'APPROVED', 'PUBLISHED'].indexOf(p.status) >= 0) || forDay.length >= 2) return false; // a held post doesn't block the day
   const prior = readRows_(CONFIG.SHEETS.POSTS).filter(p => p.exam === exam).length;
   const topic = POST_TOPICS[exam][prior % POST_TOPICS[exam].length];
   const words = weekWords_(postDate, exam).slice(0, 10);
@@ -445,6 +446,32 @@ Return JSON {"title": "under 65 characters", "description": "under 155 character
   return true;
 }
 
+/** One-off (run by hand): moves past posts that never went out (APPROVED or NEEDS_REVIEW) to their exam's next free days,
+ *  one per day, starting tomorrow. Approved ones stay approved; held ones go back to DRAFTED so the evening runs fix and re-check them. */
+function reschedulePosts() {
+  const sh = sheet_(CONFIG.SHEETS.POSTS), today = today_();
+  const rows = readRows_(CONFIG.SHEETS.POSTS);
+  const stuck = rows.filter(p => fmtDate_(p.post_date) < today && (p.status === 'APPROVED' || p.status === 'NEEDS_REVIEW'))
+    .sort((a, b) => (a.status === 'APPROVED' ? 0 : 1) - (b.status === 'APPROVED' ? 0 : 1) || (fmtDate_(a.post_date) < fmtDate_(b.post_date) ? -1 : 1));
+  const taken = new Set(rows.filter(p => fmtDate_(p.post_date) >= today && p.status !== 'NEEDS_REVIEW' && p.status !== 'REJECTED').map(p => fmtDate_(p.post_date)));
+  const plan = [];
+  stuck.forEach(p => {
+    for (let d = 1; d < 200; d++) {
+      const date = today_(d);
+      if (CONFIG.POST_DAY[dow_(d)] !== p.exam || taken.has(date)) continue;
+      taken.add(date);
+      const from = fmtDate_(p.post_date);
+      updateRow_(sh, p._row, COLS.POSTS, Object.assign({ post_date: date, topic: String(p.topic || '') + ' [rescheduled from ' + from + ']' },
+        p.status === 'NEEDS_REVIEW' ? { status: 'DRAFTED' } : {}));
+      plan.push(`${p.exam} ${from} → ${date}${p.status === 'APPROVED' ? ' (ready)' : ' (fix + re-check first)'}`);
+      break;
+    }
+  });
+  log_('reschedulePosts', 'INFO', plan.length ? 'Rescheduled ' + plan.length + ': ' + plan.join('; ') : 'Nothing to reschedule.');
+  Logger.log(plan.join('\n'));
+  return plan;
+}
+
 function postShapeIssues_(title, body, slugs) {
   const issues = [], wc = String(body || '').split(/\s+/).filter(Boolean).length;
   if (wc < 700) issues.push('too short (' + wc + ' words)');
@@ -456,7 +483,7 @@ function postShapeIssues_(title, body, slugs) {
 /** One step for a DRAFTED post: fact-check it; if problems are found the first time, Gemini fixes exactly those and it goes back
  *  to DRAFTED for one more check. Still wrong after the fix → NEEDS_REVIEW (never published without you). Returns true if it did a step. */
 function finishPendingPost_(msgs) {
-  const post = readRows_(CONFIG.SHEETS.POSTS).find(p => p.status === 'DRAFTED');
+  const post = readRows_(CONFIG.SHEETS.POSTS).filter(p => p.status === 'DRAFTED').sort((x, y) => fmtDate_(x.post_date) < fmtDate_(y.post_date) ? -1 : 1)[0];
   if (!post) return false;
   const sh = sheet_(CONFIG.SHEETS.POSTS), date = fmtDate_(post.post_date);
   const revisedKey = 'POST_REVISED_' + date + '_' + post.exam, revised = props_().getProperty(revisedKey) === '1';
