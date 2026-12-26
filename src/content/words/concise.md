@@ -15,5 +15,5 @@ antonyms: ["verbose","wordy","prolix","loquacious"]
 memoryTrick: {"mnemonic":"Think of 'scissors' cutting away extra words to make text concise.","etymology":"From Latin concisus, past participle of concidere ('to cut to pieces')."}
 examNote: "Commonly tested in writing modules and sentence correction tasks. Beware of confusing it with 'terse', which can carry a negative connotation of rudeness."
 quickCheck: {"prompt":"The editor asked the journalist to provide a ____ report that captured the essential facts without superfluous detail.","options":["verbose","concise","protracted","circuitous"],"answerIndex":1,"explanation":"Concise' correctly describes writing that is brief and free of extra words. 'Verbose' means wordy, the exact opposite."}
-featuredDate: ""
+featuredDate: "2026-12-27"
 ---

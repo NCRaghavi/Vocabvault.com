@@ -15,5 +15,5 @@ antonyms: ["disorder","disarray","confusion","jumble"]
 memoryTrick: {"mnemonic":"A-ray of light shows an orderly arrangement of sunbeams.","etymology":"From Old French areer, from Vulgar Latin *arraidare (to put in order)."}
 examNote: "Exam questions often use 'array' to mean a wide variety or range in scientific or sociological contexts. Do not confuse it with 'disarray' (state of disorganization)."
 quickCheck: {"prompt":"The laboratory was equipped with an impressive ____ of modern diagnostic tools.","options":["array","distress","pending","baffle"],"answerIndex":0,"explanation":"Array means an impressive display or range. The other options do not fit the grammatical structure or meaning."}
-featuredDate: ""
+featuredDate: "2026-12-27"
 ---

@@ -15,5 +15,5 @@ antonyms: ["conservative","reactionary","traditional","stagnant"]
 memoryTrick: {"mnemonic":"A revolution 'revolves' the system completely around, overturning what came before.","etymology":"From Medieval Latin revolutionarius, from Latin revolutio ('a turn around'), from revolvere ('to roll back, unwind')."}
 examNote: "Often seen in science and history passages. Test writers frequently contrast 'revolutionary' shifts (abrupt and paradigm-altering) with 'evolutionary' or 'incremental' adjustments."
 quickCheck: {"prompt":"Rather than proposing modest revisions, the treatise offered a ____ framework that dismantled prevailing economic theory.","options":["marginal","derivative","revolutionary","negligible"],"answerIndex":2,"explanation":"Rather than proposing modest revisions' signals a need for a word indicating radical transformation; 'revolutionary' fits, while 'marginal' contradicts the clue."}
-featuredDate: ""
+featuredDate: "2026-12-27"
 ---

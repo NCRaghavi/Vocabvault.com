@@ -15,5 +15,5 @@ antonyms: ["instigate","provoke","aggravate","incite"]
 memoryTrick: {"mnemonic":"MEDIATE = standing in the MIDDLE to help two sides communicate.","etymology":"From Late Latin 'mediat-', past participle of 'mediare' (to be in the middle), from Latin 'medius' (middle)."}
 examNote: "Test questions frequently test the distinction between 'mediate' (facilitate a compromise) and 'arbitrate' (judge a dispute). Do not confuse them."
 quickCheck: {"prompt":"Recognizing the deadlock in contract talks, both the union and management agreed to let a neutral third party ____ the dispute.","options":["mediate","provoke","abandon","ignore"],"answerIndex":0,"explanation":"Mediate means to intervene to help resolve a conflict. 'Provoke' would worsen the deadlock rather than resolve it."}
-featuredDate: ""
+featuredDate: "2026-12-27"
 ---

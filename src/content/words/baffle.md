@@ -15,5 +15,5 @@ antonyms: ["clarify","enlighten","explain","understand"]
 memoryTrick: {"mnemonic":"A buffalo in a maze would baffle anyone trying to guide it.","etymology":"Origin uncertain; possibly related to Scottish baffle (to treat with contempt), or French beffler (to mock)."}
 examNote: "Tests use 'baffle' in scientific or analytical reading passages where a phenomenon defies explanation. Watch out for distractors like 'bolster' or 'barren' that share initial letters."
 quickCheck: {"prompt":"Despite years of research, the exact cause of the disease continues to ____ medical experts.","options":["baffle","pending","array","distress"],"answerIndex":0,"explanation":"Baffle means to bewilder or perplex. The other words do not fit the verb slot required by the sentence."}
-featuredDate: ""
+featuredDate: "2026-12-27"
 ---
