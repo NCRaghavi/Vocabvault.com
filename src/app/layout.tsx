@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE } from "@/config/site";
 import Link from "next/link";
+import Script from "next/script";
 import "./globals.css";
 import { BookOpen, GraduationCap } from "lucide-react";
 import { MyWordsNavLink } from "@/components/MyWords";
@@ -28,6 +29,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="bg-slate-50 text-slate-900 antialiased font-sans min-h-screen flex flex-col">
+        {/* Vercel Web Analytics (visits, countries, top pages). No cookies. */}
+        <Script id="vercel-analytics-init" strategy="afterInteractive">
+          {`window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };`}
+        </Script>
+        <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
         {/* Top Notification Strip */}
         <div className="bg-slate-900 text-slate-300 text-xs py-2 px-4 text-center border-b border-slate-800">
           New every Sunday: free quizzes for GRE · GMAT · IELTS · TOEFL · SAT · PTE.{" "}
