@@ -210,7 +210,9 @@ function generateRun() {
     const msgs = [];
     let made = 0, approved = 0, reviewed = 0;
     try {
-      finishPendingPost_(msgs); // an exam post saved at 6 PM whose fact check didn't fit in that run
+      while (timeLeft_() > CONFIG.SAFE_CALL_MS && finishPendingPost_(msgs)) { /* exam post: check → fix once → check again */ }
+      if (timeLeft_() > CONFIG.SAFE_CALL_MS) draftTomorrowPost_(msgs); // 6 PM run missed it: write it now
+      while (timeLeft_() > CONFIG.SAFE_CALL_MS && finishPendingPost_(msgs)) { /* same for the new one */ }
       if (dow_() === 6 && !quizSteps_(msgs)) return `Saturday: quizzes first. ${msgs.join('; ')}`; // Sunday's quizzes come before new words
       while (timeLeft_() > CONFIG.SAFE_CALL_MS) {
         const rows = readRows_(CONFIG.SHEETS.WORDS);
@@ -402,15 +404,27 @@ function generateExamPost() {
   return runJob_('generateExamPost', () => {
     const msgs = [];
     try {
-      if (finishPendingPost_(msgs)) return msgs.join('; ');
-      const exam = CONFIG.POST_DAY[dow_(1)];
-      const postDate = today_(1);
-      if (!exam) return 'Tomorrow is Sunday (quiz day): no post.';
-      if (readRows_(CONFIG.SHEETS.POSTS).some(p => fmtDate_(p.post_date) === postDate)) return 'Post for ' + postDate + ' already drafted.';
-      const prior = readRows_(CONFIG.SHEETS.POSTS).filter(p => p.exam === exam).length;
-      const topic = POST_TOPICS[exam][prior % POST_TOPICS[exam].length];
-      const words = weekWords_(postDate, exam).slice(0, 10);
-      const r = gemini_(`Write a ${exam} vocabulary article for Indian students, about 900–1,100 words, in Markdown.
+      while (timeLeft_() > CONFIG.SAFE_CALL_MS && finishPendingPost_(msgs)) { /* check → fix once → check again */ }
+      if (draftTomorrowPost_(msgs)) while (timeLeft_() > CONFIG.SAFE_CALL_MS && finishPendingPost_(msgs)) { /* same */ }
+    } catch (err) {
+      if (/TIME_UP/.test(err.message)) msgs.push('paused before the 6-minute limit; the evening runs finish it');
+      else if (/FREE_LIMIT/.test(err.message)) msgs.push('Gemini limit reached; the evening runs retry');
+      else throw err;
+    }
+    return msgs.join('; ') || null;
+  });
+}
+
+/** Writes tomorrow's exam post if it doesn't exist yet (1 Gemini call, saved at once). Returns true if it wrote one. */
+function draftTomorrowPost_(msgs) {
+  const exam = CONFIG.POST_DAY[dow_(1)];
+  const postDate = today_(1);
+  if (!exam) return false; // tomorrow is Sunday (quiz day)
+  if (readRows_(CONFIG.SHEETS.POSTS).some(p => fmtDate_(p.post_date) === postDate)) return false;
+  const prior = readRows_(CONFIG.SHEETS.POSTS).filter(p => p.exam === exam).length;
+  const topic = POST_TOPICS[exam][prior % POST_TOPICS[exam].length];
+  const words = weekWords_(postDate, exam).slice(0, 10);
+  const r = gemini_(`Write a ${exam} vocabulary article for Indian students, about 950–1,150 words, in Markdown.
 Topic: "${topic}".
 ${words.length ? `Use these words from this week's lessons, each at least once, and link the FIRST mention of each as [word](/words/slug):
 ${words.map(w => `${w.word} (/words/${w.slug}) — ${w.definition}`).join('\n')}` : 'Use 6–8 useful exam words naturally (no links).'}
@@ -418,35 +432,34 @@ Structure: an opening paragraph that states the key idea; the explanation; 3 wor
 each followed by the answer and why; a short "Words to know for ${exam}" section; a 5-minute daily practice routine;
 a final line inviting readers to Sunday's ${exam} quiz at ${CONFIG.CHALLENGE_URL[exam]}.
 FACTS you may state about the exam (state no other format facts, numbers or dates): ${EXAM_FACTS[exam]}
+Use every word only in its exact dictionary meaning and part of speech. In worked examples, the answer must be one of the options exactly as written.
 Plain, direct English. No hype, no score guarantees. Do not invent statistics.
 Return JSON {"title": "under 65 characters", "description": "under 155 characters", "slug": "url-slug", "body_md": "the article, starting with a ## heading, no H1"}`, 0.6);
-      const issues = [];
-      const body = String(r.body_md || '');
-      const wc = body.split(/\s+/).length;
-      if (wc < 700) issues.push('too short (' + wc + ' words)');
-      if (!r.title) issues.push('no title');
-      words.forEach(w => { if (body.indexOf('/words/' + w.slug) < 0) issues.push('missing link to ' + w.word); });
-      // save first, so a slow fact check can never lose the article
-      appendRows_(CONFIG.SHEETS.POSTS, COLS.POSTS, [{
-        post_date: postDate, exam: exam, topic: topic, title: r.title || '', slug: slugify_(r.slug || r.title || topic),
-        description: r.description || '', words: words.map(w => w.word).join(', '), body_md: body.slice(0, 45000),
-        status: 'DRAFTED', issues: issues.join(' | '), created_at: new Date(),
-      }]);
-      msgs.push(`${exam} post for ${postDate} drafted — "${r.title}"`);
-      finishPendingPost_(msgs);
-    } catch (err) {
-      if (/TIME_UP/.test(err.message)) msgs.push('paused before the 6-minute limit; the 7 PM run finishes it');
-      else if (/FREE_LIMIT/.test(err.message)) msgs.push('Gemini free daily limit reached');
-      else throw err;
-    }
-    return msgs.join('; ');
-  });
+  const body = String(r.body_md || '');
+  appendRows_(CONFIG.SHEETS.POSTS, COLS.POSTS, [{
+    post_date: postDate, exam: exam, topic: topic, title: r.title || '', slug: slugify_(r.slug || r.title || topic),
+    description: r.description || '', words: words.map(w => w.word).join(', '), body_md: body.slice(0, 45000),
+    status: 'DRAFTED', issues: postShapeIssues_(r.title, body, words.map(w => w.slug)).join(' | '), created_at: new Date(),
+  }]);
+  msgs.push(`${exam} post for ${postDate} drafted — "${r.title}"`);
+  return true;
 }
 
-/** Fact-checks any DRAFTED exam post (1 Gemini call). Returns true if it handled one. */
+function postShapeIssues_(title, body, slugs) {
+  const issues = [], wc = String(body || '').split(/\s+/).filter(Boolean).length;
+  if (wc < 700) issues.push('too short (' + wc + ' words)');
+  if (!title) issues.push('no title');
+  (slugs || []).forEach(sl => { if (String(body).indexOf('/words/' + sl) < 0) issues.push('missing link to ' + sl); });
+  return issues;
+}
+
+/** One step for a DRAFTED post: fact-check it; if problems are found the first time, Gemini fixes exactly those and it goes back
+ *  to DRAFTED for one more check. Still wrong after the fix → NEEDS_REVIEW (never published without you). Returns true if it did a step. */
 function finishPendingPost_(msgs) {
   const post = readRows_(CONFIG.SHEETS.POSTS).find(p => p.status === 'DRAFTED');
   if (!post) return false;
+  const sh = sheet_(CONFIG.SHEETS.POSTS), date = fmtDate_(post.post_date);
+  const revisedKey = 'POST_REVISED_' + date + '_' + post.exam, revised = props_().getProperty(revisedKey) === '1';
   const issues = String(post.issues || '').split(' | ').filter(Boolean);
   try {
     const v = gemini_(`You check articles for a test-prep site. FACTS about ${post.exam}: ${EXAM_FACTS[post.exam]}
@@ -454,14 +467,42 @@ List real problems only: any claim about the exam's format, timing, scoring or q
 any word used with the wrong meaning; any worked example whose stated answer is wrong.
 Article: ${post.body_md}
 Return JSON {"errors": ["short description"]}`, 0);
-    (v.errors || []).forEach(x => issues.push('reviewer: ' + x));
+    listOf_(v.errors, true).forEach(x => issues.push('reviewer: ' + x));
   } catch (err) {
     if (/TIME_UP|FREE_LIMIT/.test(err.message)) throw err; // stays DRAFTED; the next run checks it
     issues.push('review failed: ' + err.message.slice(0, 150));
   }
-  const st = issues.length ? 'NEEDS_REVIEW' : 'APPROVED';
-  updateRow_(sheet_(CONFIG.SHEETS.POSTS), post._row, COLS.POSTS, { status: st, issues: issues.join(' | ') });
-  msgs.push(`${post.exam} post for ${fmtDate_(post.post_date)}: ${st}${issues.length ? ' (' + issues.length + ' issue(s))' : ''}`);
+  if (!issues.length) {
+    updateRow_(sh, post._row, COLS.POSTS, { status: 'APPROVED', issues: revised ? '(fixed automatically, then passed)' : '' });
+    msgs.push(`${post.exam} post for ${date}: APPROVED${revised ? ' after automatic fix' : ''}`);
+    return true;
+  }
+  if (revised || issues.some(x => /^review failed/.test(x))) {
+    updateRow_(sh, post._row, COLS.POSTS, { status: 'NEEDS_REVIEW', issues: issues.join(' | ') });
+    msgs.push(`${post.exam} post for ${date}: NEEDS_REVIEW (${issues.length} issue(s))`);
+    return true;
+  }
+  // first time with problems: fix them (1 Gemini call), save, and let the next step check again
+  const words = String(post.words || '').split(/,\s*/).filter(Boolean);
+  const r = gemini_(`You edit articles for a test-prep vocabulary site for Indian students. Fix EVERY problem listed below in this ${post.exam} article.
+Keep the title's topic, the structure, the tone and every existing [word](/words/slug) link. Change only what is needed, but make sure the article is 950–1,150 words.
+Use every word only in its exact dictionary meaning and part of speech. In worked examples, the answer must be one of the options exactly as written.
+FACTS you may state about the exam (state no other format facts): ${EXAM_FACTS[post.exam]}
+PROBLEMS:
+${issues.map(x => '- ' + x.replace(/^reviewer:\s*/, '')).join('\n')}
+ARTICLE (Markdown):
+${post.body_md}
+Return JSON {"title": "under 65 characters", "description": "under 155 characters", "body_md": "the corrected article, starting with a ## heading"}`, 0.3);
+  const body = String(r.body_md || '');
+  if (body.split(/\s+/).length < 300) { // the fix came back broken: keep the original and send it to you
+    updateRow_(sh, post._row, COLS.POSTS, { status: 'NEEDS_REVIEW', issues: issues.join(' | ') });
+    msgs.push(`${post.exam} post for ${date}: NEEDS_REVIEW (automatic fix failed)`);
+    return true;
+  }
+  props_().setProperty(revisedKey, '1');
+  updateRow_(sh, post._row, COLS.POSTS, { title: r.title || post.title, description: r.description || post.description, body_md: body.slice(0, 45000),
+    status: 'DRAFTED', issues: postShapeIssues_(r.title || post.title, body, words.map(slugify_)).join(' | ') });
+  msgs.push(`${post.exam} post for ${date}: fixed ${issues.length} issue(s) automatically, re-checking`);
   return true;
 }
 
