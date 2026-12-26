@@ -306,17 +306,17 @@ Return JSON {"entries":[ one object per word, same order, with exactly these key
             "explanation": "why it fits and why the best distractor fails, under 190 characters"}
 ]}`, 0.6);
   const byWord = {};
-  (r.entries || []).forEach(x => { if (x && x.word) byWord[String(x.word).toLowerCase()] = x; });
+  listOf_(r.entries).forEach(x => { if (x && typeof x === 'object' && x.word) byWord[String(x.word).toLowerCase()] = x; });
   return words.map(w => {
     const x = byWord[w] || { word: w };
     const mq = x.mini_q || {};
     return {
-      word: w, slug: slugify_(w), want_featured: wantFeatured[w] ? 'YES' : '', exams: (x.exams || []).join(', '),
+      word: w, slug: slugify_(w), want_featured: wantFeatured[w] ? 'YES' : '', exams: listOf_(x.exams).join(', '),
       frequency: x.frequency || '', pos: x.pos || '', pronunciation: x.pronunciation || '', definition: x.definition || '',
-      register_note: x.register_note || '', examples: JSON.stringify(x.examples || []), synonyms: (x.synonyms || []).join(', '),
-      synonym_nuance: x.synonym_nuance || '', antonyms: (x.antonyms || []).join(', '), mnemonic: x.mnemonic || '',
+      register_note: x.register_note || '', examples: JSON.stringify(listOf_(x.examples, true)), synonyms: listOf_(x.synonyms).join(', '),
+      synonym_nuance: x.synonym_nuance || '', antonyms: listOf_(x.antonyms).join(', '), mnemonic: x.mnemonic || '',
       etymology: x.etymology || '', exam_note: x.exam_note || '', mini_q_prompt: mq.prompt || '',
-      mini_q_options: JSON.stringify(mq.options || []), mini_q_answer: mq.answer, mini_q_explanation: mq.explanation || '',
+      mini_q_options: JSON.stringify(listOf_(mq.options, true)), mini_q_answer: mq.answer, mini_q_explanation: mq.explanation || '',
       issues: [],
     };
   });
@@ -370,6 +370,15 @@ ${ok.map(e => `id=${e.word}: ${e.mini_q_prompt}  Options: ${safeJson_(e.mini_q_o
     updateRow_(sh, r._row, COLS.WORDS, { status: st, issues: issues[r._row].join(' | ') });
   });
   return approved;
+}
+
+/** Gemini sometimes returns a list as one string ("a, b, c") or a single value. Always give back an array. */
+function listOf_(v, keepWhole) {
+  if (Array.isArray(v)) return v.filter(x => x !== null && x !== undefined && String(x).trim() !== '');
+  if (v === null || v === undefined || v === '') return [];
+  if (typeof v === 'string') { const t = v.trim(); const j = safeJson_(t, null); if (Array.isArray(j)) return listOf_(j, keepWhole); return keepWhole ? [t] : t.split(/\s*[,;\n]\s*/).filter(Boolean); }
+  if (typeof v === 'object') return Object.values(v).filter(x => typeof x === 'string');
+  return [String(v)];
 }
 
 function shapeCheck_(e) {
@@ -493,7 +502,8 @@ Each question tests one target word (as the answer, or where understanding it is
 FACTS about the exam: ${EXAM_FACTS[exam]}
 Return JSON {"questions":[{"label": "...", "prompt": "... (use \\n for line breaks)", "options": ["..."], "answer": [correct option indices],
  "explanation": "2–3 sentences: the clue, why the answer fits, why the best trap fails", "words": ["tested word"], "review": true|false}]}`, 0.7);
-      const qs = (r.questions || []).filter(q => q && Array.isArray(q.options));
+      const qs = listOf_(r.questions).filter(q => q && typeof q === 'object' && Array.isArray(q.options));
+      qs.forEach(q => { q.answer = (Array.isArray(q.answer) ? q.answer : [q.answer]).filter(x => x !== null && x !== undefined && x !== '').map(Number); });
       const issues = qs.map(q => shapeQuestion_(exam, q));
       try {
         const s = gemini_(`Solve each ${exam} question independently. For two-answer questions choose exactly two options that give the sentence the same meaning.
@@ -512,7 +522,7 @@ Return JSON {"answers":[{"q": <number>, "answer": [indices], "unique": true|fals
         const status = issues[k].length ? 'REJECTED' : (kept < CONFIG.QUIZ_KEEP ? (kept++, 'APPROVED') : 'BONUS');
         return { quiz_date: quizDate, exam: exam, id: exam.toLowerCase() + '-' + quizDate + '-' + (k + 1), label: q.label, prompt: q.prompt,
           options: JSON.stringify(q.options), answer: JSON.stringify(q.answer), explanation: q.explanation,
-          words: (q.words || []).join(', ') + (q.review ? ' (review)' : ''), status: status, issues: issues[k].join(' | '), created_at: new Date() };
+          words: listOf_(q.words).join(', ') + (q.review ? ' (review)' : ''), status: status, issues: issues[k].join(' | '), created_at: new Date() };
       });
       if (rows.length) appendRows_(CONFIG.SHEETS.QUIZ, COLS.QUIZ, rows);
       msgs.push(`${exam}: ${kept}/${qs.length} passed${kept < CONFIG.QUIZ_MIN ? ' (TOO FEW — last week stays live)' : ''}`);
