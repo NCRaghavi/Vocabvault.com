@@ -8,176 +8,176 @@
     "You have 45 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-13",
+  "week": "2026-12-27",
   "questions": [
     {
       "id": 1,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "After months of seismic activity, the volcanic ridge remained entirely ____, leading geologists to mistakenly conclude that the danger of eruption had passed.",
+      "prompt": "The researcher detected a ____ shift in consumer sentiment that standard statistical models had previously failed to register.",
       "options": [
-        "quiescent",
-        "ostentatious",
-        "tractable",
-        "precarious"
+        "subtle",
+        "subtly",
+        "subtlety",
+        "subtler"
       ],
       "correctIndex": 0,
-      "explanation": "The context clues 'after months of activity' and assuming danger had passed point to a state of dormancy or temporary inactivity. 'Quiescent' precisely means dormant or at rest in an academic context. 'Precarious' is a common distractor indicating danger, but it contradicts the notion of calmness that fooled the geologists.",
+      "explanation": "The blank requires an adjective to modify the noun 'shift'. 'Subtle' fits naturally here to describe a fine, delicate change that was hard to detect. The adverb 'subtly' and noun 'subtlety' are grammatically incorrect before a noun.",
       "words": [
-        "quiescent"
+        "subtle"
       ]
     },
     {
       "id": 2,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Critics argued that the billionaire's donation was merely an ____ display of philanthropy rather than a genuine commitment to social reform.",
+      "prompt": "In modern computational linguistics, reliable high-performance servers have become ____ to processing vast datasets in real time.",
       "options": [
-        "aesthetic",
-        "ostentatious",
-        "reticent",
-        "credulous"
+        "indifferent",
+        "indispensable",
+        "excessive",
+        "inconsequential"
       ],
       "correctIndex": 1,
-      "explanation": "The contrast between 'merely' and 'genuine commitment' highlights a vulgar or showy attempt to attract attention. 'Ostentatious' collocated with 'display' fits the context of pretentious flaunting. 'Aesthetic' is an attractive distractor relating to art or beauty, but it fails to capture the insincerity described.",
+      "explanation": "The sentence discusses tools that are absolutely essential for data processing, which points directly to 'indispensable'. The dependent preposition 'to' reinforces the collocation 'indispensable to'. While 'indifferent' takes the preposition 'to', its meaning makes no sense in this academic context.",
       "words": [
-        "ostentatious"
+        "indispensable"
       ]
     },
     {
       "id": 3,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The research team faced significant setbacks due to a severe ____ of empirical data on rural migration patterns in the region.",
+      "prompt": "Due to unexpected supply chain disruptions, the executive committee decided to ____ the factory expansion until the following fiscal year.",
       "options": [
-        "dearth",
-        "penchant",
-        "chicanery",
-        "anomaly"
+        "defer",
+        "deter",
+        "defy",
+        "concur"
       ],
       "correctIndex": 0,
-      "explanation": "The phrase 'setbacks due to' requires a noun that indicates a lack or scarcity, making 'dearth' (scarcity/shortage) the correct choice. The collocation 'dearth of data' is standard in academic English. 'Penchant' is incorrect because having a liking or preference for data would not cause setbacks.",
+      "explanation": "The context mentions postponing an event 'until the following fiscal year', making 'defer' (to delay or postpone) the correct verb. 'Deter' is a frequent distractor that means to discourage or prevent someone from doing something.",
       "words": [
-        "dearth"
+        "defer"
       ]
     },
     {
       "id": 4,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "While the bridge's design fulfilled all structural requirements, its striking ____ appeal made it an architectural landmark.",
+      "prompt": "Without a centralized scheduling protocol, the operations within the transport terminal grew increasingly ____ and unpredictable.",
       "options": [
-        "quiescent",
-        "aesthetic",
-        "precarious",
-        "credulous"
+        "coherent",
+        "lucid",
+        "chaotic",
+        "systematic"
       ],
-      "correctIndex": 1,
-      "explanation": "The context balances utilitarian 'structural requirements' with visual beauty, which is described by 'aesthetic appeal'. 'Aesthetic' functions here as an adjective modifying 'appeal' in the domain of architecture. 'Quiescent' makes no sense when modifying a landmark's visual quality.",
+      "correctIndex": 2,
+      "explanation": "The coordinator 'and unpredictable' signals a negative synonym indicating total disorder, matching 'chaotic'. 'Coherent' and 'systematic' are positive antonyms that contradict the lack of protocol.",
       "words": [
-        "aesthetic"
+        "chaotic"
       ]
     },
     {
       "id": 5,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Emerging economies frequently attempt to ____ the industrial frameworks of developed nations to accelerate modernization.",
+      "prompt": "The technology consortium has launched a collaborative joint ____ designed to develop scalable renewable energy solutions.",
       "options": [
-        "emulate",
-        "alleviate",
-        "articulate",
-        "undermine"
+        "venture",
+        "ventured",
+        "venturing",
+        "venturesome"
       ],
       "correctIndex": 0,
-      "explanation": "The sentence discusses copying or striving to equal successful models to advance quickly. 'Emulate' means to match or surpass a role model by imitation. 'Articulate' is a plausible academic verb, but it means to express clearly, not to model an industrial framework.",
+      "explanation": "The phrase 'joint venture' is a standard academic and business collocation meaning a commercial enterprise undertaken collaboratively. The other options are incorrect parts of speech such as participles or adjectives.",
       "words": [
-        "emulate"
+        "venture"
       ]
     },
     {
       "id": 6,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Without permanent funding, the institute remains in a ____ financial position, vulnerable to minor market fluctuations.",
+      "prompt": "Urban sociological studies suggest that communities flourish best when supported by a culturally ____ population with wide-ranging skills.",
       "options": [
-        "tractable",
-        "precarious",
-        "quiescent",
-        "credulous"
+        "diverse",
+        "divergent",
+        "monotonous",
+        "singular"
       ],
-      "correctIndex": 1,
-      "explanation": "The clue 'vulnerable to minor market fluctuations' points to instability and danger, directly matching the academic collocation 'precarious financial position'. 'Tractable' is an incorrect distractor that denotes manageability or obedience rather than hazard. 'Quiescent' incorrectly suggests a steady, inactive state rather than a risky one.",
+      "correctIndex": 0,
+      "explanation": "The noun phrase 'diverse population' is an established collocation meaning varied and composed of distinct elements. 'Divergent' refers to differing paths or opinions rather than multi-faceted composition, making it an unidiomatic modifier for 'population'.",
       "words": [
-        "precarious"
+        "diverse"
       ]
     },
     {
       "id": 7,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Spreading unverified rumors during the crisis will only serve to ____ public panic and hinder relief efforts.",
+      "prompt": "Legacy irrigation systems have been heavily criticized for being economically ____ and prone to wasting scarce water reserves.",
       "options": [
-        "exacerbate",
-        "alleviate",
-        "articulate",
-        "negate"
+        "inefficient",
+        "inefficiently",
+        "inefficiency",
+        "efficiency"
       ],
       "correctIndex": 0,
-      "explanation": "The clue 'hinder relief efforts' shows that the rumors worsen an already bad situation, pointing to 'exacerbate' (to make worse). 'Alleviate' is an antonym trap meaning to relieve or lessen distress. 'Negate' does not fit because rumors amplify panic rather than cancel it out.",
+      "explanation": "The structure 'economically ____' followed by 'and prone to wasting' requires a negative adjective describing wastefulness, which is 'inefficient'. 'Inefficiency' is a noun and cannot follow the adverb 'economically' in this predicate position.",
       "words": [
-        "exacerbate"
+        "inefficient"
       ]
     },
     {
       "id": 8,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "The scholar demonstrated a notable ____ for multidisciplinary research, frequently combining linguistics with cognitive science.",
+      "prompt": "The disciplinary board concluded that fabricating clinical trial results was not only irresponsible but fundamentally ____.",
       "options": [
-        "penchant",
-        "dearth",
-        "chicanery",
-        "anomaly"
+        "ethical",
+        "unethical",
+        "ethically",
+        "unethically"
       ],
-      "correctIndex": 0,
-      "explanation": "The context explains that the scholar frequently engages in this specific research style, indicating a strong inclination or preference. 'Penchant' correctly forms the collocation 'penchant for'. 'Dearth' fits grammatically with 'for' or 'of' but signifies a lack, which contradicts the scholar's active engagement.",
+      "correctIndex": 1,
+      "explanation": "The modifier 'fundamentally' precedes a predicate adjective that reinforces 'irresponsible', pointing to 'unethical'. An adverb like 'unethically' cannot complete the copular clause after 'was'.",
       "words": [
-        "penchant"
+        "unethical"
       ]
     },
     {
       "id": 9,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Despite intense pressure from investigative journalists, the spokesperson remained uncharacteristically ____ regarding the cabinet reshuffle.",
+      "prompt": "Rising geopolitical tensions may ultimately ____ member states to reconsider their multilateral trade obligations.",
       "options": [
-        "reticent",
-        "credulous",
-        "ostentatious",
-        "obstinate"
+        "compel",
+        "compulsion",
+        "compelling",
+        "compelled"
       ],
       "correctIndex": 0,
-      "explanation": "The scenario describes a spokesperson refusing to speak freely despite probing questions, which denotes silence and reserve. 'Reticent' means disinclined to speak or reveal information. 'Obstinate' is a tempting distractor implying stubbornness, but 'reticent' specifically captures verbal restraint regarding information.",
+      "explanation": "The modal auxiliary 'may' must be followed by a base form verb (V1), making 'compel' the only grammatically correct option. 'Compulsion' is a noun, and 'compelled' is an inflected past form.",
       "words": [
-        "reticent"
+        "compel"
       ]
     },
     {
       "id": 10,
       "type": "Reading & Writing: Fill in the Blanks",
       "label": "Reading & Writing: Fill in the Blanks",
-      "prompt": "Corporate audits revealed that the executive had engaged in elaborate financial ____ to conceal offshore debts from shareholders.",
+      "prompt": "Students must demonstrate that their chosen research methodology is directly ____ to the core thesis questions.",
       "options": [
-        "chicanery",
-        "penchant",
-        "anomaly",
-        "apathy"
+        "reliant",
+        "relevant",
+        "immune",
+        "resistant"
       ],
-      "correctIndex": 0,
-      "explanation": "The phrase 'to conceal offshore debts' necessitates a noun denoting trickery, deception, or fraudulent maneuvers. 'Chicanery' precisely means the use of clever deception or deceit in business/legal matters. 'Anomaly' describes an irregular data point or deviation, not deliberate deceptive practice.",
+      "correctIndex": 1,
+      "explanation": "The collocation 'relevant to' means having a direct connection or bearing on the matter at hand. 'Reliant' also pairs with 'on/upon', while 'immune to' implies protection against a pathogen or consequence.",
       "words": [
-        "chicanery"
+        "relevant"
       ]
     }
   ]
