@@ -8,176 +8,176 @@
     "You have 70 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-13",
+  "week": "2026-12-27",
   "questions": [
     {
       "id": 1,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Architect Raj Rewal's designs for New Delhi's modern civic institutions often display a distinct ____ for combining sandstone cladding with geometric lattices. This inclination reflects both a deep reverence for traditional Mughal architecture and a commitment to contemporary functionalism.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Operating a digital startup in Mumbai often requires navigating a(n) ____ regulatory landscape, where entrepreneurs must constantly adapt to shifting compliance mandates and bureaucratic delays.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "disdain",
-        "penchant",
-        "reproach",
-        "surfeit"
+        "chaotic",
+        "obsequious",
+        "indispensable",
+        "pedantic"
       ],
-      "correctIndex": 1,
-      "explanation": "The context clue 'inclination' indicates that Rewal had a strong habitual preference or tendency toward this design style. 'Penchant' precisely means a strong liking or tendency for something. 'Surfeit' is an attractive trap meaning an excessive amount, but the sentence describes a deliberate stylistic preference rather than an overabundance.",
+      "correctIndex": 0,
+      "explanation": "The context mentions shifting mandates and bureaucratic delays, which points to a disorganized or turbulent environment. 'Chaotic' perfectly captures this disorder. 'Obsequious' means overly obedient, which does not fit a landscape.",
       "words": [
-        "penchant"
+        "chaotic"
       ]
     },
     {
       "id": 2,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "During parliamentary debates on fiscal policy, the finance minister was famously ____ about future interest rate adjustments, refusing to offer any forward guidance despite relentless questioning from journalists and opposition leaders alike.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Dr. Swaminathan was celebrated as a true agricultural ____, boldly challenging conventional farming dogmas to introduce high-yielding seed varieties that sparked India's Green Revolution.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "reticent",
-        "ebullient",
-        "loquacious",
-        "strident"
+        "mendacious",
+        "maverick",
+        "paucity",
+        "expedient"
       ],
-      "correctIndex": 0,
-      "explanation": "The text notes that the minister was 'refusing to offer any forward guidance' despite intense questioning, showing a marked reluctance to speak freely. 'Reticent' means reserved or disinclined to talk, fitting the context perfectly. 'Loquacious' is an antonym trap meaning overly talkative.",
+      "correctIndex": 1,
+      "explanation": "The clue 'boldly challenging conventional farming dogmas' indicates a nonconformist or independent thinker. 'Maverick' fits this description precisely. 'Mendacious' means untruthful, which contradicts the positive tone.",
       "words": [
-        "reticent"
+        "maverick"
       ]
     },
     {
       "id": 3,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Financial regulators in Mumbai warned that unsophisticated retail investors can be remarkably ____, frequently accepting fraudulent promises of guaranteed double-digit weekly returns without verifying the legitimacy of the underlying trading algorithms.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "While preparing for the highly competitive Joint Entrance Examination, many aspirants view mock tests as ____ tools that reveal exact conceptual gaps and drive targeted revision.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "circumspect",
-        "credulous",
-        "judicious",
-        "fastidious"
+        "inefficient",
+        "irascible",
+        "indispensable",
+        "subtle"
       ],
-      "correctIndex": 1,
-      "explanation": "The passage explains that these investors are 'frequently accepting fraudulent promises... without verifying,' demonstrating excessive gullibility. 'Credulous' means showing too great a readiness to believe things. 'Circumspect' is the opposite, describing someone cautious and unwilling to take risks.",
+      "correctIndex": 2,
+      "explanation": "The text states that these tests reveal exact gaps and drive revision, showing they are absolutely necessary. 'Indispensable' means essential. 'Inefficient' is an antonym for the intended positive meaning.",
       "words": [
-        "credulous"
+        "indispensable"
       ]
     },
     {
       "id": 4,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "The corporate scandal involving the infrastructure conglomerate revealed an intricate web of accounting ____; shell entities and fabricated invoices were systematically deployed over a decade to mislead auditors and inflate asset valuations.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Indian classical music performances often rely on ____ variations in microtones and rhythm that only a trained ear can fully appreciate during a prolonged concert.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "probity",
-        "candor",
-        "chicanery",
-        "benevolence"
+        "chaotic",
+        "subtle",
+        "mendacious",
+        "diverse"
       ],
-      "correctIndex": 2,
-      "explanation": "The mention of 'shell entities and fabricated invoices' used 'to mislead auditors' points directly to intentional deception and trickery. 'Chicanery' denotes clever, dishonest behavior or trickery used to deceive others. 'Probity' is an antonym trap signifying uprightness and integrity.",
+      "correctIndex": 1,
+      "explanation": "The clue 'that only a trained ear can fully appreciate' suggests delicate or understated differences. 'Subtle' is the ideal word here. 'Diverse' simply means varied, not necessarily hard to perceive.",
       "words": [
-        "chicanery"
+        "subtle"
       ]
     },
     {
       "id": 5,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Urban planners initially assumed that street vendors would prove ____ when asked to relocate to designated hawking zones; however, the vendors mounted unified, intractable protests that completely halted the municipality's redevelopment plans.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Indian cinema critics frequently ____ Satyajit Ray's cinematic masterpieces for their profound humanism and uncompromising artistic integrity.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "tractable",
-        "pugnacious",
-        "erratic",
-        "belligerent"
+        "extol",
+        "defer",
+        "compel",
+        "enervate"
       ],
       "correctIndex": 0,
-      "explanation": "The contrast signaled by 'however' and 'intractable protests' indicates that authorities originally expected the vendors to be easy to manage and compliant. 'Tractable' means easily controlled, influenced, or managed. 'Pugnacious' is a trap because while it matches the vendors' later resistance, it fails to establish the contrast set up by 'initially assumed.'",
+      "explanation": "The phrase 'profound humanism and uncompromising artistic integrity' indicates high praise. 'Extol' means to praise enthusiastically. 'Defer' means to submit or postpone, which makes no sense here.",
       "words": [
-        "tractable"
+        "extol"
       ]
     },
     {
       "id": 6,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Despite the deafening ____ heaped upon him by millions of cricket fans after winning the World Cup final, the captain remained visibly humble, deflecting personal praise and attributing the triumph entirely to squad-wide resilience.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "During the rigorous corporate governance seminar, the ethics officer argued that cutting corners on environmental safety reports is not merely misguided, but fundamentally ____.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "censure",
-        "apathy",
-        "adulation",
-        "derision"
+        "unethical",
+        "relevant",
+        "expedient",
+        "diverse"
       ],
-      "correctIndex": 2,
-      "explanation": "The clues 'heaped upon him by millions of cricket fans' and 'deflecting personal praise' indicate immense public worship and praise. 'Adulation' means excessive admiration or praise. 'Censure' is a trap meaning strong disapproval, which directly contradicts the passage's celebration of victory.",
+      "correctIndex": 0,
+      "explanation": "The clue 'cutting corners on environmental safety reports' describes morally wrong actions. 'Unethical' directly addresses this lack of moral principles. 'Expedient' means convenient, which downplays the severity.",
       "words": [
-        "adulation"
+        "unethical"
       ]
     },
     {
       "id": 7,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "While empirical science values tentative hypotheses and ongoing peer review, the institute's director became increasingly ____ in his late career, asserting that his pet theories were unassailable truths and refusing to consider contrary experimental evidence.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Faced with an overwhelming backlog of pending court cases, the judicial council felt forced to ____ to senior judges regarding expedited scheduling protocols.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "dogmatic",
-        "equivocal",
-        "pragmatic",
-        "tentative"
+        "extol",
+        "defer",
+        "compel",
+        "venture"
       ],
-      "correctIndex": 0,
-      "explanation": "The contrast with 'tentative hypotheses' and the clue 'asserting that his pet theories were unassailable truths' point to an inflexible, authoritarian attitude. 'Dogmatic' describes the rigid assertion of opinions as incontrovertible truth. 'Equivocal' is an incorrect trap meaning ambiguous or open to multiple interpretations.",
+      "correctIndex": 1,
+      "explanation": "In this context, the council yields or submits to the judgment of senior authorities. 'Defer' means to submit to another's opinion or authority. 'Compel' means to force, which reverses the direction of submission.",
       "words": [
-        "dogmatic"
+        "defer"
       ]
     },
     {
       "id": 8,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Historians of the Indus Valley Civilization have used recent isotope analyses of pottery shards to decisively ____ the long-held hypothesis that an abrupt, catastrophic invasion caused the abandonment of major urban settlements.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "The historical research paper offered a remarkably ____ collection of primary sources, drawing from colonial archives in Goa, Puducherry, and Bengal.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "corroborate",
-        "refute",
-        "vindicate",
-        "disseminate"
+        "diverse",
+        "inefficient",
+        "mendacious",
+        "pedantic"
       ],
-      "correctIndex": 1,
-      "explanation": "The passage discusses historical reevaluation, challenging a 'long-held hypothesis' about an abrupt invasion using newer isotopic data. 'Refute' means to prove a statement or theory to be wrong or false. 'Corroborate' and 'vindicate' are incorrect because they imply validating or supporting the traditional claim rather than overturning it.",
+      "correctIndex": 0,
+      "explanation": "The mention of multiple different geographic archives indicates variety. 'Diverse' means showing a great deal of variety. 'Mendacious' means deceptive, which is irrelevant to archival variety.",
       "words": [
-        "refute"
+        "diverse"
       ]
     },
     {
       "id": 9,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "Unlike the ornate, lyrical verse typical of 19th-century court poetry, modern realism in Indian literature favors a more ____ style, drawing vocabulary from everyday domestic chores, neighborhood squabbles, and mundane office commutes.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "Without proper automation, traditional supply chains in rural agricultural sectors remain painfully ____, resulting in massive post-harvest crop losses.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "sublime",
-        "prosaic",
-        "florid",
-        "ethereal"
+        "indispensable",
+        "inefficient",
+        "relevant",
+        "subtle"
       ],
       "correctIndex": 1,
-      "explanation": "The contrast with 'ornate, lyrical verse' coupled with descriptors like 'everyday domestic chores' and 'mundane office commutes' points to an ordinary, matter-of-fact style. 'Prosaic' means commonplace, unromantic, or dull. 'Florid' is a trap that aligns with the ornate court poetry rather than the everyday realism described.",
+      "explanation": "The result of 'massive post-harvest crop losses' clearly points to a wasteful and poorly functioning system. 'Inefficient' accurately describes this lack of productivity. 'Indispensable' is the opposite of what causes losses.",
       "words": [
-        "prosaic"
+        "inefficient"
       ]
     },
     {
       "id": 10,
       "type": "Words in Context",
       "label": "Words in Context",
-      "prompt": "The restored havelis of Shekhawati feature extraordinarily ____ interiors, lined with Belgian chandeliers, imported Italian marble, and ceilings embossed with gold leaf that illustrate the immense mercantile wealth of their former patrons.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "prompt": "The investigative journalist exposed a ____ web of shell corporations designed to siphon public funds meant for infrastructure development in Tier-2 cities.\nWhich choice completes the text with the most logical and precise word or phrase?",
       "options": [
-        "austere",
-        "spartan",
-        "opulent",
-        "drab"
+        "mendacious",
+        "chaotic",
+        "extol",
+        "diverse"
       ],
-      "correctIndex": 2,
-      "explanation": "The details 'Belgian chandeliers, imported Italian marble, and ceilings embossed with gold leaf' along with 'immense mercantile wealth' indicate luxurious extravagance. 'Opulent' means ostentatiously rich and luxurious or lavish. 'Austere' and 'spartan' are trap words representing severe simplicity without comfort.",
+      "correctIndex": 0,
+      "explanation": "The context describes fraudulent shell corporations designed to deceive. 'Mendacious' means not telling the truth or deceitful. 'Chaotic' describes disorder, but doesn't capture the deliberate deception.",
       "words": [
-        "opulent"
+        "mendacious"
       ]
     }
   ]

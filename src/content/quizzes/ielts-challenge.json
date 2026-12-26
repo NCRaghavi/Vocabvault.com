@@ -8,176 +8,176 @@
     "You have 40 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-13",
+  "week": "2026-12-27",
   "questions": [
     {
       "id": 1,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The primary objective of the monetary policy adjustment is to ______ the acute shortage of liquidity in developing markets.\n\nChoose the verb that naturally collocate with 'shortage'.",
+      "prompt": "In contemporary sociolinguistic research, large-scale digital corpora have proved to be an ____ tool for tracking language change.",
       "options": [
-        "alleviate",
-        "appease",
-        "quench",
-        "comfort"
+        "indispensable",
+        "unavoidable",
+        "unbreakable",
+        "inflexible"
       ],
       "correctIndex": 0,
-      "explanation": "The clue is the object 'shortage', which naturally pairs with 'alleviate' to mean lessening or reducing a deficit. 'Alleviate the shortage' is a standard academic and economic collocation. While 'appease' and 'quench' convey satisfaction of desire or anger, they do not collocate with economic deficits.",
+      "explanation": "The adjective 'indispensable' naturally collocates with 'tool' or 'resource' to denote something essential that cannot be omitted. 'Unavoidable' relates to inevitability rather than usefulness, making it an unnatural modifier for an academic instrument.",
       "words": [
-        "alleviate"
+        "indispensable"
       ]
     },
     {
       "id": 2,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Empirical data from the census revealed a statistical ______ that contradicted established demographic projections.\n\nChoose the noun that naturally collocates with 'statistical'.",
+      "prompt": "Despite extensive stakeholder consultations, the urban planning commission failed to reach a broad ____ on the proposed expressway route.",
       "options": [
-        "deviationism",
-        "anomaly",
-        "eccentricity",
-        "aberrance"
+        "unison",
+        "consensus",
+        "harmony",
+        "solidarity"
       ],
       "correctIndex": 1,
-      "explanation": "The context discusses data that violates standard models, where 'statistical anomaly' forms an established academic collocation. 'Anomaly' denotes an irregularity or unexpected result in data sets. 'Eccentricity' and 'aberrance' do not standardly pair with 'statistical' in formal academic research.",
+      "explanation": "The standard academic collocation for collective agreement following formal deliberation is to 'reach a broad consensus'. While 'unison' and 'harmony' denote agreement, they collocate with musical or interpersonal contexts rather than institutional policy decisions.",
       "words": [
-        "anomaly"
+        "consensus"
       ]
     },
     {
       "id": 3,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The research team sought to ______ the findings of the 2018 clinical trial by introducing a rigorous double-blind methodology.\n\nChoose the verb that fits the academic context of disproving an empirical claim.",
+      "prompt": "The lead researcher made it clear from the ____ that all interview transcripts would remain strictly confidential.",
       "options": [
-        "negate",
-        "refute",
-        "renounce",
-        "repeal"
+        "source",
+        "genesis",
+        "outset",
+        "outbreak"
       ],
-      "correctIndex": 1,
-      "explanation": "The academic clue is challenging experimental 'findings' with contrary methodology, making 'refute' (disprove with evidence) the precise fit. 'Refute the findings' is a recognized formal research collocation. 'Repeal' applies to legislation, and 'renounce' typically applies to beliefs or claims rather than empirical findings.",
+      "correctIndex": 2,
+      "explanation": "The fixed academic phrase 'from the outset' means from the very start of a process or investigation. While 'genesis' refers to origins, it does not combine with 'from the' in this standard idiomatic structure.",
       "words": [
-        "refute"
+        "outset"
       ]
     },
     {
       "id": 4,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Rural health centers continue to face a ______ of qualified pediatricians, compromising child welfare initiatives.\n\nChoose the noun that best denotes an acute scarcity.",
+      "prompt": "Longitudinal data collected over the ____ of two decades demonstrates a pronounced shift in rural consumption habits.",
       "options": [
-        "dearth",
-        "famine",
-        "parsimony",
-        "voidance"
+        "passage",
+        "stretch",
+        "track",
+        "course"
       ],
-      "correctIndex": 0,
-      "explanation": "The phrase 'a dearth of [qualified staff/resources]' is a high-frequency academic collocation signifying an acute scarcity. 'Famine' strictly applies to food shortages or figurative extremes, whereas 'dearth' precisely describes institutional understaffing. 'Voidance' refers to invalidation, not shortage.",
+      "correctIndex": 3,
+      "explanation": "The prepositional sequence 'over the course of [time period]' is the primary academic collocation used to describe trends unfolding over time. 'Passage' typically takes 'with the' (e.g., 'with the passage of time') rather than 'over the passage of'.",
       "words": [
-        "dearth"
+        "course"
       ]
     },
     {
       "id": 5,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The regional administrator maintained that complex socio-economic disputes are rarely ______ to simple regulatory solutions.\n\nSelect the adjective that correctly complements the preposition 'to'.",
+      "prompt": "Faced with escalating research and development costs, the public university entered into a collaborative joint ____ with a pharmaceutical firm.",
       "options": [
-        "amenable",
-        "conducive",
-        "compliant",
-        "tractable"
+        "venture",
+        "campaign",
+        "crusade",
+        "adventure"
       ],
       "correctIndex": 0,
-      "explanation": "The clue is the dependent preposition 'to' denoting susceptibility to treatment, where 'amenable to [solutions/treatment]' is the exact academic collocation. While 'tractable' has a similar meaning, it does not typically govern 'to' in this structure ('tractable disputes' rather than 'disputes are tractable to'). 'Conducive' means encouraging a result, not responsive to a fix.",
+      "explanation": "A 'joint venture' is the formal economic and academic collocation denoting a shared institutional or commercial undertaking. 'Campaign' implies political or promotional activity, while 'adventure' carries an informal, exploratory connotation unsuitable for formal enterprise.",
       "words": [
-        "amenable"
+        "venture"
       ]
     },
     {
       "id": 6,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Sociologists argue that ______ consumerism often serves to display social status rather than meet genuine needs.\n\nIdentify the modifier that completes the standard academic collocation.",
+      "prompt": "Economists cautioned that a sudden withdrawal of agrarian subsidies could ____ a severe crisis in the rural credit market.",
       "options": [
-        "ostentatious",
-        "erudite",
-        "onerous",
-        "opulent"
+        "propel",
+        "precipitate",
+        "enact",
+        "dispense"
       ],
-      "correctIndex": 0,
-      "explanation": "The academic collocation 'ostentatious consumerism' (or consumption) denotes conspicuous display intended to impress others. 'Opulent' describes luxurious environments or lifestyles rather than the behavioral pattern of consumption. 'Erudite' describes scholarly knowledge, which is irrelevant here.",
+      "correctIndex": 1,
+      "explanation": "The academic verb 'precipitate' collocates strongly with negative outcomes such as 'a crisis', 'a collapse', or 'a decline', meaning to cause them prematurely or suddenly. 'Propel' means to drive something forward but does not collocate naturally with initiating a systemic crisis.",
       "words": [
-        "ostentatious"
+        "precipitate"
       ]
     },
     {
       "id": 7,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "Following decades of tectonic stability, the volcano entered a ______ phase that perplexed geologists.\n\nSelect the term that describes a temporary state of inactivity.",
+      "prompt": "Clinical protocol required that all trial subjects strictly ____ from alcohol consumption during the twenty-four hours preceding the scan.",
       "options": [
-        "quiescent",
-        "complacent",
-        "sedentary",
-        "static"
+        "forbear",
+        "withhold",
+        "abstain",
+        "relinquish"
       ],
-      "correctIndex": 0,
-      "explanation": "In scientific contexts, 'quiescent phase' or 'quiescent period' is the precise academic collocation used to describe dormant natural systems. 'Sedentary' refers to sitting-based human lifestyles, not geological inactivity. 'Static' implies an unchanging state rather than temporary latency.",
+      "correctIndex": 2,
+      "explanation": "The verb 'abstain' specifically takes the preposition 'from' when describing deliberate avoidance of ingestible substances like alcohol or tobacco. 'Withhold' is a transitive verb that requires a direct object (e.g., withholding information), and 'relinquish' refers to surrendering possession.",
       "words": [
-        "quiescent"
+        "abstain"
       ]
     },
     {
       "id": 8,
       "type": "Academic Collocation",
       "label": "Academic Collocation",
-      "prompt": "The university's ethics committee expressed a ______ hope that the reformed guidelines would prevent academic malpractice.\n\nChoose the adjective that forms a common collocation with 'hope'.",
+      "prompt": "To minimize bias, the sociological study evaluated a remarkably ____ population comprising individuals from widely divergent socioeconomic backgrounds.",
       "options": [
-        "fervent",
-        "passionate",
-        "heated",
-        "zealous"
+        "heterogeneous",
+        "multifaceted",
+        "scattered",
+        "divergent"
       ],
       "correctIndex": 0,
-      "explanation": "The combination 'fervent hope' is an established academic and formal collocation meaning a deeply felt, sincere wish. While 'passionate' expresses strong emotion, it does not collocate as idiomatically with institutional or serious 'hope'. 'Zealous' carries connotations of fanatical devotion, which is inappropriate in this register.",
+      "explanation": "Heterogeneous population' (or sample) is the precise research methodology collocation used to describe groups containing varied constituent parts. 'Divergent' normally modifies opinions, viewpoints, or paths rather than the compositional diversity of a sampled group.",
       "words": [
-        "fervent"
+        "heterogeneous"
       ]
     },
     {
       "id": 9,
       "type": "Word Form",
       "label": "Word Form",
-      "prompt": "The candidate was chosen for the diplomatic mission because she was exceptionally ______ and able to clarify nuanced treaty terms under pressure.\n\nChoose the correct form of the word family.",
+      "prompt": "While both policy drafts seemed similar on the surface, legal analysts highlighted several critical ____ regarding liability clauses.",
       "options": [
-        "articulate",
-        "articulately",
-        "articulateness",
-        "articulation"
+        "subtly",
+        "subtleties",
+        "subtleness",
+        "subtle"
       ],
-      "correctIndex": 0,
-      "explanation": "The linking verb 'was' combined with the adverb 'exceptionally' requires an adjective ('articulate') to modify 'the candidate'. 'Articulation' and 'articulateness' are nouns, which cannot fulfill this predicate adjective role. 'Articulately' is an adverb and cannot describe the noun subject directly.",
+      "correctIndex": 1,
+      "explanation": "The blank follows the adjective 'critical' and the quantifier 'several', necessitating a plural countable noun. 'Subtleties' correctly refers to fine distinctions or nuanced points, whereas 'subtle' is an adjective and 'subtly' is an adverb.",
       "words": [
-        "articulate"
+        "subtle"
       ]
     },
     {
       "id": 10,
       "type": "Word Form",
       "label": "Word Form",
-      "prompt": "The ______ of the proposed tax code overhaul was praised by enterprise analysts, who noted its practical feasibility.\n\nChoose the correct form of the word family.",
+      "prompt": "Due to unexpected laboratory renovations, the department approved a four-month ____ of the experimental trials.",
       "options": [
-        "tractability",
-        "tractable",
-        "tractably",
-        "tractableness"
+        "deferential",
+        "deference",
+        "deferred",
+        "deferment"
       ],
-      "correctIndex": 0,
-      "explanation": "The sentence begins with the definite article 'The' followed by 'of', requiring a standard abstract noun ('tractability') to serve as the subject. 'Tractable' is an adjective, and 'tractably' is an adverb. 'Tractableness' exists but is considered non-standard and less academic compared to 'tractability'.",
+      "correctIndex": 3,
+      "explanation": "The position requires a noun meaning official postponement or delay, which is 'deferment'. 'Deference' is a deceptive trap from the same root family, but it means courteous regard or respect rather than temporal delay.",
       "words": [
-        "tractable"
+        "defer"
       ]
     }
   ]

@@ -8,176 +8,176 @@
     "You have 40 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-13",
+  "week": "2026-12-27",
   "questions": [
     {
       "id": 1,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "During the mid-nineteenth century, consumer culture shifted rapidly as manufacturing techniques evolved. Rather than modest displays of utility, wealthier households began favoring ostent____ furnishings that signaled prestige to visiting peers. Sociologists argue that these lavish patterns of domestic presentation fundamentally reshaped class distinctions.",
+      "prompt": "Modern meteorological models rely extensively on satellite telemetry to predict tropical cyclones with reasonable precision. Without these high-resolution observations, real-time tracking of storm trajectories would be nearly impossible, making orbital sensors an indisp____ tool for disaster mitigation agencies worldwide.",
       "options": [
-        "ostensible",
-        "ostentatious",
-        "ostracized",
-        "ostensive"
+        "indisputable",
+        "indispensable",
+        "indisposed",
+        "indiscreet"
       ],
       "correctIndex": 1,
-      "explanation": "The context clues 'modest displays of utility' contrasted with 'lavish patterns' and signaling 'prestige' denote an showy or pretentious display. 'Ostentatious' means intended to attract notice and impress others, fitting the sentence logically. 'Ostensible' is a trap because it also starts with 'osten-' and relates to outward appearances, but it means stated or appearing to be true rather than pretentious.",
+      "explanation": "The context clue 'Without these... real-time tracking would be nearly impossible' demonstrates that the tool is absolutely necessary or essential. 'Indispensable' precisely matches this meaning of being vital and impossible to manage without. The trap 'indisputable' means unquestionable or undeniable, which describes a proven fact rather than a functional tool.",
       "words": [
-        "ostentatious"
+        "indispensable"
       ]
     },
     {
       "id": 2,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "The excavation team anticipated finding numerous residential artifacts at the periphery of the citadel. Instead, they encountered a de____ of domestic tools, which forced archaeologists to reconsider whether the outer boundary was inhabited permanently or only during military sieges.",
+      "prompt": "Due to severe seasonal monsoon flooding across the low-lying agricultural districts, civil engineers had to def____ the scheduled construction of the municipal aqueduct until the dry winter season. Local administrators agreed that pouring concrete foundations during torrential downpours would compromise structural integrity.",
       "options": [
-        "dearth",
-        "debacle",
-        "debris",
-        "decadence"
+        "defend",
+        "defer",
+        "defame",
+        "deflect"
       ],
-      "correctIndex": 0,
-      "explanation": "The contrast indicated by 'Instead' shows the archaeologists found an acute scarcity of tools rather than the anticipated abundance. 'Dearth' denotes a lack or scarcity, perfectly completing 'de____'. While 'debris' begins similarly and often appears in archaeological contexts, it refers to rubble rather than an absence of items.",
+      "correctIndex": 1,
+      "explanation": "The phrase 'until the dry winter season' signals that the project was postponed to a later date. 'Defer' means to put off or delay an action until a future time. The trap 'deflect' means to turn aside or divert from a course, which does not fit the temporal delay required by the sentence.",
       "words": [
-        "dearth"
+        "defer"
       ]
     },
     {
       "id": 3,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Early colonial administrators often misunderstood local governance mechanisms as mere administrative paralysis. In reality, the prolonged tor____ observed in village councils during the harvest was a calculated pause, allowing elders to evaluate resources before making judicial decrees.",
+      "prompt": "Before establishing trade colonies along the Coromandel Coast, merchant consortiums sought royal charters to mitigate the financial hazards of maritime trade. Very few private financiers were willing to ven____ substantial capital on voyages that were frequently jeopardized by shipwrecks and piracy.",
       "options": [
-        "torment",
-        "torpor",
-        "tornado",
-        "torsion"
+        "venture",
+        "venerate",
+        "ventilate",
+        "vend"
       ],
-      "correctIndex": 1,
-      "explanation": "The passage discusses a period described as 'administrative paralysis' and a 'calculated pause,' pointing to a state of sluggish inactivity. 'Torpor' refers to a state of physical or mental inactivity or lethargy. 'Torment' begins with the same letters, but it denotes severe suffering rather than inactivity.",
+      "correctIndex": 0,
+      "explanation": "The passage discusses 'financial hazards' and expeditions 'jeopardized by shipwrecks,' indicating a willingness to risk money. 'Venture' means to dare to undertake a risky journey or put capital at commercial risk. The trap 'venerate' means to treat with deep respect or reverence, which makes no sense with 'substantial capital.'",
       "words": [
-        "torpor"
+        "venture"
       ]
     },
     {
       "id": 4,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Urban historians observe that when municipal governments invest heavily in transit corridors, commercial activities along those routes burg____ rapidly. Small retail markets and service hubs multiply within months, revitalizing previously neglected districts.",
+      "prompt": "Immediately following the abrupt demonetization announcement, commercial banking branches struggled to process the overwhelming volume of currency exchanges. The lack of standardized procedural guidelines created a cha____ environment characterized by unmanageable queues and widespread public confusion.",
       "options": [
-        "burgle",
-        "burgeon",
-        "burgrave",
-        "burgonet"
+        "chaotic",
+        "characteristic",
+        "chastened",
+        "chary"
       ],
-      "correctIndex": 1,
-      "explanation": "The text explains that markets and hubs 'multiply within months' and revitalize the district, requiring a verb indicating rapid growth. 'Burgeon' means to begin to grow or increase rapidly. The other choices, such as 'burgle' (to commit theft), do not fit the academic context.",
+      "correctIndex": 0,
+      "explanation": "The clues 'unmanageable queues' and 'widespread public confusion' describe a state of complete disorder. 'Chaotic' means completely disordered, disarranged, or unpredictable. The trap 'characteristic' means typical or distinctive, which fails to capture the turmoil depicted in the sentence.",
       "words": [
-        "burgeon"
+        "chaotic"
       ]
     },
     {
       "id": 5,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "The investigative committee attempted to re____ the economist's findings by citing contrasting statistical datasets. However, their counterarguments lacked rigorous empirical support, leaving the core conclusions of the original report fully intact.",
+      "prompt": "While many cellular reactions require active catalysis by protein enzymes, certain conformational shifts occur without any external thermodynamic input. Biologists classify such unprompted molecular adjustments as spon____ occurrences driven entirely by internal kinetic energy.",
       "options": [
-        "refute",
-        "refract",
-        "refurbish",
-        "refund"
+        "spontaneous",
+        "sponsored",
+        "spongiform",
+        "spontoon"
       ],
       "correctIndex": 0,
-      "explanation": "The committee presented 'contrasting statistical datasets' and 'counterarguments' to challenge the findings, pointing to an attempt to prove them false. 'Refute' means to prove a statement or theory to be wrong or false. 'Refract' is a distractor sharing the prefix 'ref-', but it refers to the bending of light or waves.",
+      "explanation": "The clues 'without any external thermodynamic input' and 'unprompted molecular adjustments' signify actions happening by natural impulse without external force. 'Spontaneous' denotes processes arising from internal energy without being forced or planned. The trap 'sponsored' means supported financially or officially, which is entirely irrelevant in a biochemical context.",
       "words": [
-        "refute"
+        "spontaneous"
       ]
     },
     {
       "id": 6,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "Environmental researchers studying monsoon patterns noted that the rainfall distribution exhibited ab____ characteristics during the El Niño Southern Oscillation. Instead of following historical averages across the Deccan Plateau, the precipitation dropped to unprecedented lows before spiking irregularly.",
+      "prompt": "Despite decades of bitter cross-border disputes over riparian water-sharing agreements, diplomats from the rival provinces met to negotiate an equitable treaty. Observers were encouraged by the absence of historical ran____ during the talks, as both delegations focused strictly on pragmatic hydrological data.",
       "options": [
-        "aberrant",
-        "abundant",
-        "abstract",
-        "absolute"
+        "rancor",
+        "rancidity",
+        "ransom",
+        "randomness"
       ],
       "correctIndex": 0,
-      "explanation": "The passage contrasts the weather pattern with 'historical averages,' noting that it varied irregularly and unusually. 'Aberrant' means departing from an accepted or standard course. 'Abundant' is an attractive distractor for weather contexts, but it contradicts 'dropped to unprecedented lows.'",
+      "explanation": "The passage refers back to 'bitter cross-border disputes,' meaning negotiators managed to avoid deep-seated ill will or malice. 'Rancor' denotes bitterness or resentfulness, especially long-standing animosity. The trap 'rancidity' refers literally to the spoilage and offensive smell of decomposing fats and oils.",
       "words": [
-        "aberrant"
+        "rancor"
       ]
     },
     {
       "id": 7,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "When the central bank proposed revised lending ratios to stabilize private credit, commercial bank executives proved surprisingly am____ to the regulatory changes. Rather than lodging protests, they participated constructively in preliminary drafting sessions.",
+      "prompt": "The academic integrity committee determined that the senior researcher had deliberately falsified three years of clinical trial data to secure pharmaceutical grants. The dean publicly denounced this repr____ conduct, noting that prioritizing personal renown over patient safety violated every fundamental scientific norm.",
       "options": [
-        "amenable",
-        "ambivalent",
-        "ambiguous",
-        "amorphous"
+        "reprehensible",
+        "reproducible",
+        "representative",
+        "reproachful"
       ],
       "correctIndex": 0,
-      "explanation": "The sentence states that executives did not protest and instead participated constructively, showing readiness to cooperate. 'Amenable' means open and responsive to suggestion or easily persuaded. 'Ambivalent' is a common trap starting with 'am-', but it indicates mixed or conflicting feelings rather than cooperation.",
+      "explanation": "The text explains that the researcher 'deliberately falsified' data and that the dean 'denounced' the behavior as a violation of norms. 'Reprehensible' describes conduct that is blameworthy and deserving of severe condemnation. The trap 'reproachful' describes someone expressing disapproval (e.g., 'a reproachful look'), whereas 'reprehensible' describes the wrongful action itself.",
       "words": [
-        "amenable"
+        "reprehensible"
       ]
     },
     {
       "id": 8,
       "type": "Complete the Words",
       "label": "Complete the Words",
-      "prompt": "To expedite diplomatic clearance for humanitarian aid, the border logistics team responded with unexpected alac____. Within two hours of receiving ministerial authorization, cargo manifests were processed and the first relief convoys crossed the checkpoint.",
+      "prompt": "When municipal authorities abruptly doubled toll rates on the urban expressway, commuters staged widespread protests that paralyzed vehicular traffic. In an urgent bid to mol____ the infuriated motorists, the mayor announced an immediate suspension of the tariff increase pending public review.",
       "options": [
-        "alacrity",
-        "alacritous",
-        "alchemical",
-        "alarmist"
+        "mollify",
+        "molest",
+        "molder",
+        "molt"
       ],
       "correctIndex": 0,
-      "explanation": "The prompt describes rapid action completed 'within two hours' with clearance expedited, demanding a noun that means cheerful readiness or brisk speed. 'Alacrity' is the noun meaning brisk and cheerful readiness. 'Alacritous' is the adjective form and therefore grammatically incorrect after 'unexpected'.",
+      "explanation": "The mayor's suspension of the toll increase is designed to appease or placate 'infuriated motorists' who were protesting. 'Mollify' means to soothe the anger or anxiety of someone. The trap 'molder' means to decay or turn to dust, which does not relate to pacifying human emotion.",
       "words": [
-        "alacrity"
+        "mollify"
       ]
     },
     {
       "id": 9,
       "type": "Vocabulary in Context",
       "label": "Vocabulary in Context",
-      "prompt": "The court historian’s treatises were notorious among foreign emissaries for their hyperbolic praise of the reigning monarch. Such uncritical adulation served not only to secure royal favor but also to silence dissenting voices within the administrative capital.\n\nThe word adulation in the passage is closest in meaning to",
+      "prompt": "Early linguistic researchers often overlooked minor variations in regional speech, assuming that primary dialects were uniform across river valleys. However, modern acoustic phonetics reveals subtle shifts in vowel duration and pitch contours between adjacent rural hamlets. These nuanced distinctions indicate that dialect boundaries are fluid rather than rigidly demarcated.\n\nThe word \"subtle\" in the passage is closest in meaning to:",
       "options": [
-        "slander",
-        "veneration",
-        "scrutiny",
-        "skepticism"
+        "slight",
+        "pronounced",
+        "redundant",
+        "deceptive"
       ],
-      "correctIndex": 1,
-      "explanation": "The text links the word directly to 'hyperbolic praise' and securing 'royal favor.' 'Adulation' means excessive praise or admiration, making 'veneration' the closest synonym. 'Scrutiny' is incorrect because it implies critical examination, the opposite of uncritical praise.",
+      "correctIndex": 0,
+      "explanation": "The context pairs the word with 'minor variations' and 'nuanced distinctions' that were easily overlooked by earlier scholars. 'Slight' means small, delicate, and not immediately conspicuous, which accurately matches 'subtle.' The trap 'pronounced' means strongly marked or conspicuous, which is the direct antonym.",
       "words": [
-        "adulation"
+        "subtle"
       ]
     },
     {
       "id": 10,
       "type": "Vocabulary in Context",
       "label": "Vocabulary in Context",
-      "prompt": "Nineteenth-century patent medicine vendors relied heavily on credulous consumers who rarely demanded scientific verification for curative claims. By exploiting the public's widespread faith in natural remedies, proprietors generated immense profits without offering therapeutic efficacy.\n\nThe word credulous in the passage is closest in meaning to",
+      "prompt": "The Western Ghats mountain range shelters an exceptionally diverse assemblage of flora and fauna, containing thousands of endemic species found nowhere else on the subcontinent. Because distinct microclimates exist across varying elevations, biological lineages have differentiated into countless specialized forms.\n\nThe word \"diverse\" in the passage is closest in meaning to:",
       "options": [
-        "gullible",
-        "discerning",
-        "indifferent",
-        "cautious"
+        "varied",
+        "uniform",
+        "resilient",
+        "isolated"
       ],
       "correctIndex": 0,
-      "explanation": "The text explains that these consumers 'rarely demanded scientific verification' and held unquestioned 'faith,' indicating extreme willingness to believe. 'Credulous' means showing too great a readiness to believe things, which corresponds to 'gullible.' 'Discerning' is an antonym trap indicating good judgment.",
+      "explanation": "The text references 'thousands of endemic species' and 'countless specialized forms,' highlighting high variability among organisms. 'Varied' accurately represents the state of having many different forms or elements. The trap 'isolated' reflects that species are endemic, but 'diverse' refers to the variety itself, not geographical separation.",
       "words": [
-        "credulous"
+        "diverse"
       ]
     }
   ]

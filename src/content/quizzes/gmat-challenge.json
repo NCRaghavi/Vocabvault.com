@@ -8,186 +8,186 @@
     "You have 120 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-13",
+  "week": "2026-12-27",
   "questions": [
     {
       "id": 1,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "An executive at an Indian consumer goods firm observed that Tier-2 city consumers display an unmistakable penchant for premium imported personal-care items despite local alternatives being substantially cheaper. Consequently, the firm plans to discontinue its budget-friendly domestic product lines in these markets and reallocate all shelf space to high-end imported brands. The management projects that this pivot will dramatically increase gross sales within two quarters.\n\nWhich of the following, if true, casts the most serious doubt on the management's projection?",
+      "prompt": "The board of a major Indian tech conglomerate selected a maverick CEO known for discarding established corporate hierarchies in favor of radical, unstructured innovation teams. Management predicts that this leadership style will significantly increase the company's patent filings over the next three years. However, industry analysts argue that this unconventional approach will ultimately reduce the company's long-term research output.\n\nWhich of the following, if true, most strengthens the industry analysts' argument?",
       "options": [
-        "Consumers who show a penchant for premium goods buy them sparingly for special occasions, relying on budget products for their daily routines.",
-        "Retailers in Tier-2 cities often demand higher commission margins to stock imported items compared to domestic brands.",
-        "Domestic competitors are planning to launch aggressive marketing campaigns emphasizing national origin.",
-        "A small fraction of consumers in Tier-1 metropolitan areas also prefer imported brands.",
-        "Supply chain disruptions occasionally delay shipments of imported personal-care products."
+        "The firm's existing researchers thrive under clear hierarchical guidance and tend to resign when structural norms are abruptly removed.",
+        "Patents filed by unconventional leaders are typically licensed at higher rates by international competitors.",
+        "Unstructured innovation teams historically generate fewer total product ideas than traditional corporate R&D departments.",
+        "The company's primary competitors have recently adopted similar flexible management frameworks.",
+        "The new CEO previously increased patent output at a smaller financial technology startup."
       ],
       "correctIndex": 0,
-      "explanation": "Understanding that 'penchant' means a strong taste or inclination reveals the trap: having an inclination toward luxury goods does not mean consumers will replace everyday volume with them. Option A directly shows that removing budget lines eliminates everyday sales, undermining the revenue projection. Option B concerns margins rather than gross sales, making it an irrelevant trap.",
+      "explanation": "The argument hinges on whether appointing a maverick—someone who rejects established conventions—will harm research output. Option A strengthens the analysts' view by showing that the current workforce requires structure and will leave without it, directly impairing output. Option C is a trap because generating fewer 'ideas' does not necessarily translate to lower rigorous research output or patents.",
       "words": [
-        "penchant"
+        "maverick"
       ]
     },
     {
       "id": 2,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "Corporate governance analysts noted that independent directors at a major fintech conglomerate were uncharacteristically reticent during recent board audits of suspicious overseas fund transfers. Investigative journalists concluded that this silence proved the directors were actively complicit in the financial irregularities. However, the legal counsel asserted that the journalists' conclusion is unwarranted.\n\nWhich of the following, if true, most strongly supports the legal counsel's position?",
+      "prompt": "Industry analysts frequently extol the high energy efficiency of newly developed solid-state electric vehicle batteries, urging immediate government subsidies for manufacturing plants. However, the raw materials required to produce these batteries are currently mined using processes that release massive amounts of carbon dioxide. Therefore, subsidizing these batteries now will not yield a net reduction in national carbon emissions over the next decade.\n\nWhich of the following is an assumption required by the argument?",
       "options": [
-        "The directors had previously voted in favor of tighter internal accounting controls during routine quarterly reviews.",
-        "Regulatory protocols legally bound the directors to remain reticent until an external statutory investigation concluded.",
-        "The journalists had published speculative reports about the company's fiscal standing in prior years.",
-        "Several junior executives within the finance division were also interviewed by internal auditors.",
-        "The overseas accounts were located in jurisdictions with strict banking secrecy laws."
+        "Solid-state batteries will completely replace traditional lithium-ion batteries within ten years.",
+        "The carbon emissions from raw material mining will not decrease significantly through cleaner mining technologies over the next decade.",
+        "Government subsidies are the only mechanism by which manufacturing plants can achieve commercial scale.",
+        "Consumer demand for electric vehicles will remain stagnant unless battery prices drop substantially.",
+        "Traditional lithium-ion battery manufacturing produces fewer carbon emissions than solid-state battery mining."
       ],
       "correctIndex": 1,
-      "explanation": "Reticent' means reserved or restrained in speech; Option B provides an alternate, non-incriminating justification for why directors were silent, directly defending counsel's claim. Option A is a trap because past support for controls does not rule out complicity in current illicit transfers.",
+      "explanation": "The conclusion claims that subsidies will not yield a net emission reduction because current mining processes release massive CO2. This assumes that those mining processes will not become significantly cleaner during the ten-year timeframe, as stated in Option B. Option E is a trap because the comparison to traditional batteries is not strictly necessary to assess the net reduction promised by adopting this technology.",
       "words": [
-        "reticent"
+        "extol"
       ]
     },
     {
       "id": 3,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "A sudden surge in unverified social media tips promising tenfold returns on small-cap equities led thousands of novice retail investors in Mumbai to liquidate their fixed deposits. Financial columnists argued that only exceptionally credulous investors could be manipulated by such transparently deceptive schemes. Market regulators, however, warned that educational initiatives targeting financial literacy would not entirely halt these speculative inflows.\n\nWhich of the following, if true, most logically explains why financial literacy initiatives might fail to halt the inflows?",
+      "prompt": "For decades, Western semiconductor firms maintained an unchallenged hegemony over global supply chains, allowing them to dictate pricing and technical standards. In response, a coalition of Asian technology firms recently established an open-source hardware architecture designed to bypass proprietary Western designs. Analysts conclude that Western firms will soon lose their ability to set global pricing standards for microchips.\n\nWhich of the following, if true, most seriously weakens the analysts' conclusion?",
       "options": [
-        "Novice investors rarely monitor quarterly corporate earnings statements before purchasing shares.",
-        "The investors were fully aware of the high risk and fraudulent tactics but pursued the scheme out of desperation rather than credulous belief.",
-        "Regulators lack the statutory authority to freeze trading accounts without prior judicial approval.",
-        "Social media platforms employ sophisticated algorithms that amplify promotional posts across multiple demographics.",
-        "Established mutual funds have delivered moderate returns over the preceding five-year period."
+        "The open-source hardware architecture requires specialized manufacturing facilities that currently exist only in Western-owned fabrication plants.",
+        "Asian technology firms currently consume more than half of the world's annually produced microchips.",
+        "Several Western semiconductor firms have recently reported declining profit margins in consumer electronics.",
+        "Open-source hardware architectures generally take longer to achieve international safety certifications.",
+        "Governments in Asian nations have pledged substantial subsidies to support local chip designers."
       ],
-      "correctIndex": 1,
-      "explanation": "If investors are not 'credulous' (gullible/ready to believe anything) but acting out of conscious desperation, teaching them financial literacy will not solve the underlying motive driving their purchases. Option D describes the medium of dissemination rather than the consumer psychology that literacy campaigns aim to address.",
+      "correctIndex": 0,
+      "explanation": "The passage discusses how Asian firms hope to break Western hegemony (dominance/control) via open-source designs. Option A weakens the conclusion by showing that the open-source alternative still relies on Western fabrication facilities, preserving Western leverage and pricing power. Option B is a trap because high consumption in Asia does not overcome the manufacturing bottleneck introduced in Option A.",
       "words": [
-        "credulous"
+        "hegemony"
       ]
     },
     {
       "id": 4,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "An independent investigation into a private infrastructure developer revealed extensive accounting chicanery, including off-balance-sheet vehicles and forged procurement invoices. Despite these revelations, several prominent institutional credit funds decided to roll over the developer's maturing short-term debt rather than trigger immediate bankruptcy proceedings.\n\nWhich of the following, if true, best explains the decision of the credit funds?",
+      "prompt": "A prominent logistics platform claimed in its annual report that over ninety percent of its delivery drivers earn above the national median wage. However, an independent audit revealed that the company calculated driver earnings by excluding fuel costs, vehicle maintenance, and unpaid waiting times at distribution hubs. Critics argue that the company's reporting was mendacious and deliberately designed to mislead prospective investors about operating expenses.\n\nWhich of the following, if true, provides the strongest support for the critics' reasoning?",
       "options": [
-        "The developer operated several infrastructure assets whose liquidated value under immediate bankruptcy would fall far short of the debt obligations.",
-        "The regulatory agency imposed a severe monetary penalty on the firm for its reliance on accounting chicanery.",
-        "Other infrastructure companies in the same state had maintained pristine accounting standards.",
-        "A portion of the borrowed funds had been channeled into genuine public infrastructure projects.",
-        "The executive leadership that orchestrated the chicanery resigned immediately after the report was published."
+        "The company's internal accounting manual explicitly instructed staff to omit driver expenses from public reports to present an inflated earnings metric.",
+        "Competitor logistics platforms use similar accounting methods when reporting earnings to public shareholders.",
+        "Federal labor regulations do not strictly mandate the inclusion of vehicle maintenance in gig-worker income definitions.",
+        "The average national median wage increased slightly over the previous fiscal year.",
+        "Many delivery drivers use personal vehicles rather than company-issued vans for daily operations."
       ],
       "correctIndex": 0,
-      "explanation": "Chicanery' denotes clever deceit or trickery; knowing the firm engaged in severe fraud makes the rollover paradoxical unless liquidated recovery is catastrophic, which Option A explains. Option E removes the bad actors but does not explain why debt holders would risk keeping their capital in a compromised asset.",
+      "explanation": "The critics claim the reporting was mendacious (truthless/deceitful). Option A directly supports this claim by proving intentional deception through explicit internal instructions. Option B is a trap because showing that competitors use similar methods does not prove the report was accurate or honest; it merely shows widespread industry practice.",
       "words": [
-        "chicanery"
+        "mendacious"
       ]
     },
     {
       "id": 5,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "Urban transport planners in Bengaluru argued that the city's severe vehicular congestion could be rendered tractable if the municipal corporation doubled the parking levies in commercial hubs. They reasoned that steep fees would disincentivize single-occupancy car travel and push commuters toward the expanded metro rail network.\n\nWhich of the following constitutes an assumption on which the planners' argument depends?",
+      "prompt": "Pharmaceutical researchers noted a subtle alteration in the molecular binding speed of a novel cardiovascular drug during high-temperature stress tests. Although the drug's overall chemical composition remained unchanged, lead scientists inferred that this minute shift could significantly alter the drug's therapeutic efficacy in tropical climates.\n\nWhich of the following, if true, provides the strongest justification for the scientists' inference?",
       "options": [
-        "A substantial proportion of commuters parking in commercial hubs are sensitive enough to fee hikes to alter their transit choices.",
-        "Metro rail ridership is currently operating at maximum carrying capacity during peak commuting windows.",
-        "Doubling parking levies will raise sufficient civic municipal revenue to fund further public transport projects.",
-        "Alternative private modes of transport, such as shared auto-rickshaws, will raise their fares proportionally.",
-        "Private parking lot operators will face administrative penalties if they refuse to implement the civic levy."
+        "Even minor variations in binding speed can alter how rapidly the human liver metabolizes active pharmaceutical compounds.",
+        "Tropical climates typically experience higher humidity levels than temperate laboratory testing environments.",
+        "The drug passed all standard phase-three clinical trials conducted in climate-controlled urban hospitals.",
+        "Competing cardiovascular medications exhibit identical chemical stability under high-temperature stress tests.",
+        "The manufacturing cost of the novel drug is significantly lower than that of existing therapeutic alternatives."
       ],
       "correctIndex": 0,
-      "explanation": "For the congestion problem to become 'tractable' (easily managed or controlled) via price hikes, commuters must actually respond to the price signal; Option A is a necessary assumption. Option B is a distractor that actually weakens the plan by showing the alternative cannot absorb new riders.",
+      "explanation": "The scientists inferred that a subtle (clue: minute/hard to detect) shift in binding speed impacts drug efficacy. Option A directly connects small variations in binding speed to drug metabolism changes, justifying the inference. Option B is a trap because it introduces humidity without explaining how humidity relates to binding speed or therapeutic efficacy.",
       "words": [
-        "tractable"
+        "subtle"
       ]
     },
     {
       "id": 6,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "Economists subscribing to a dogmatic monetarist framework insisted that any injection of liquidity by the central bank would inevitably fuel inflation, regardless of market conditions. In response to recent deflationary pressures, the central bank expanded open-market asset purchases, yet core inflation remained virtually flat over the following year.\n\nWhich of the following, if true, most clearly helps to resolve the discrepancy between the dogmatic prediction and the actual economic outcome?",
+      "prompt": "A major online retailer recently introduced an automated fraud-detection system that flags unusual transaction patterns. Executive leadership claims this software has become indispensable to maintaining customer trust and protecting revenue streams. However, small business vendors on the platform report that the software frequently freezes legitimate payouts for weeks without explanation.\n\nWhich of the following best expresses the main point of the argument?",
       "options": [
-        "The commercial banking system held the newly injected funds as excess reserves rather than disbursing them as loans into the broader economy.",
-        "The central bank had maintained historically high interest rates for over three consecutive years prior to the stimulus.",
-        "Industrial output in export-oriented manufacturing sectors grew faster than projected by market analysts.",
-        "Consumer confidence surveys indicated widespread optimism regarding impending wage hikes.",
-        "Global crude oil prices experienced slight volatility during the first six months of the liquidity injection."
+        "Automated fraud-detection software cannot distinguish between legitimate high-volume vendors and fraudulent accounts.",
+        "While management considers the fraud system vital, its operational flaws severely disrupt legitimate vendor transactions.",
+        "Small business vendors should migrate to alternative retail platforms with less stringent security protocols.",
+        "The online retailer's revenue streams have declined due to vendor dissatisfaction with automated payouts.",
+        "Protecting customer trust is more important to retail executives than maintaining vendor relationships."
       ],
-      "correctIndex": 0,
-      "explanation": "Dogmatic' means rigidly clinging to unproved principles; the stimulus failed to generate inflation because money was never circulated, resolving the breakdown of the rigid theory. Option B explains the past context but does not account for the immediate absorption of newly injected cash.",
+      "correctIndex": 1,
+      "explanation": "The passage presents management's view that the system is indispensable (essential/vital) alongside the vendors' complaint about frozen payouts. Option B correctly synthesizes both parts of the passage to express the main point. Option A is a trap because it overgeneralizes vendor complaints into an absolute claim that the software 'cannot' distinguish legitimate accounts.",
       "words": [
-        "dogmatic"
+        "indispensable"
       ]
     },
     {
       "id": 7,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "Pharmaceutical researchers published a clinical trial claiming that a novel synthetic peptide accelerates the regeneration of damaged nerve tissue in diabetic neuropathy patients. A competing team sought to refute this claim by demonstrating that the patient cohort in the trial also received intensive physical therapy, an established therapeutic intervention known to facilitate functional nerve recovery.\n\nWhich of the following best describes the logical method used by the competing team to refute the claim?",
+      "prompt": "When regional regulators raised compliance standards for municipal water treatment plants, city council members urged the mayor to defer implementation until the next fiscal year. They argued that immediate compliance would force the city to cut funding for emergency public health services. However, public health experts counter that postponing water quality improvements poses a far greater risk to residents.\n\nIn the argument given, the recommendation to defer implementation plays which of the following roles?",
       "options": [
-        "Demonstrating that the clinical researchers had a direct commercial interest in the outcome of the trial.",
-        "Providing an alternative explanation for the observed therapeutic outcome that accounts for the results without the synthetic peptide.",
-        "Challenging the diagnostic criteria used to assess baseline nerve tissue damage in the initial patient group.",
-        "Arguing that the sample size utilized in the study was statistically insufficient to justify broad conclusions.",
-        "Proving that the synthetic peptide has severe adverse side effects that outweigh its potential benefits."
+        "It is the main conclusion of the argument advanced by the public health experts.",
+        "It is a proposal advocated by city council members that the argument's context contrasts with the views of public health experts.",
+        "It is an undisputed empirical fact accepted by both city council members and public health experts.",
+        "It provides evidence supporting the claim that immediate compliance would jeopardize public health services.",
+        "It is a intermediate premise used by regulators to justify stricter environmental enforcement."
       ],
       "correctIndex": 1,
-      "explanation": "To 'refute' a claim is to prove it wrong; the second team did so by introducing a confounding factor (physical therapy) that serves as an alternative cause. Option A is an ad hominem trap that attacks motives rather than logical causal methodology.",
+      "explanation": "The word defer means to put off or delay. The city council advocates postponing implementation, which is then countered by health experts; thus Option B accurately describes its role. Option D is a trap because the recommendation itself is not evidence; rather, the potential health cuts are the evidence used to justify the recommendation.",
       "words": [
-        "refute"
+        "defer"
       ]
     },
     {
       "id": 8,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "Design critics derided a modern commercial office complex in Hyderabad, calling its exterior architecture thoroughly prosaic and devoid of aesthetic imagination. Nevertheless, commercial real estate leasing agencies successfully rented 100% of the available office space at a premium within two weeks of launch.\n\nWhich of the following, if true, most helps to resolve the apparent paradox between the critics' assessment and the commercial success of the complex?",
+      "prompt": "During peak morning hours, traffic movement across Mumbai's primary suburban transit corridors is notoriously chaotic, resulting in extensive commuter delays and unpredictable shipping schedules. Urban planners proposed dedicated high-occupancy bus lanes to streamline flow. Critics contend that reserving lane space will reduce available road area for private vehicles, thereby worsening overall gridlock.\n\nWhich of the following, if true, most undermines the critics' contention?",
       "options": [
-        "Corporate tenants prioritized functional interior layouts and energy efficiency over an avant-garde exterior appearance.",
-        "The architectural firm had previously won prestigious international design awards for civic buildings.",
-        "Surrounding commercial buildings also featured plain glass-and-steel facades built by the same developer.",
-        "The local municipal authority granted a temporary property tax waiver to businesses leasing space in the building.",
-        "Several technology startups in the city have adopted remote-first working arrangements."
+        "A single high-occupancy bus can transport the equivalent passenger capacity of forty private automobiles using a fraction of the lane space.",
+        "Private automobile ownership in suburban transit corridors has grown steadily over the last decade.",
+        "Constructing physically separated bus lanes requires higher initial capital expenditure than adjusting traffic signal timing.",
+        "Many commuters prefer traveling in personal vehicles despite long commuting delays.",
+        "Neighboring cities that expanded road lanes for private cars experienced minor reductions in evening traffic."
       ],
       "correctIndex": 0,
-      "explanation": "Prosaic' means dull, ordinary, or matter-of-fact; Option A resolves the paradox by proving that corporate buyers value functional utility over visual excitement. Option C explains that the building is not unique, which fails to explain why it leased at a premium.",
+      "explanation": "The text describes chaotic (disordered/uncontrolled) traffic conditions and proposals to fix them. Option A undermines the critics by showing that high-occupancy buses carry far more commuters efficiently in less space, reducing total gridlock rather than increasing it. Option D is a trap because commuter preferences do not address the physical traffic throughput or gridlock dynamics.",
       "words": [
-        "prosaic"
+        "chaotic"
       ]
     },
     {
       "id": 9,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "Luxury real estate developers in Gurugram launched an ultra-opulent residential enclave boasting private helipads, concierge services, and artificial lakes. The developers claimed that targeting the ultra-wealthy would insulate the project entirely from the broader domestic real estate slowdown, ensuring that every unit would sell out during pre-launch.\n\nWhich of the following, if true, reveals the most serious vulnerability in the developers' claim?",
+      "prompt": "A venture capital firm specializing in agricultural technology plans to invest heavily in drone-based crop monitoring systems across rural India. Firm directors reason that real-time data will allow farmers to optimize fertilizer application, drastically lowering production costs. However, rural infrastructure consultants point out that many targeted farming regions lack stable cellular networks required to upload real-time drone data.\n\nWhich of the following, if true, cast the most serious doubt on the feasibility of the venture capital firm's plan?",
       "options": [
-        "High maintenance charges for opulent amenities deter ultra-wealthy buyers who purchase luxury properties primarily as non-occupied speculative assets.",
-        "The developer utilized eco-friendly construction materials that adhere to national green building standards.",
-        "Similar luxury developments in coastal cities have experienced modest price appreciation over the past decade.",
-        "Commercial office vacancy rates in Gurugram have remained stable over the last four financial quarters.",
-        "A small percentage of pre-launch reservations were made by overseas non-resident Indian investors."
+        "The high-resolution cameras on crop-monitoring drones require internet bandwidth that far exceeds basic 2G network capabilities.",
+        "Synthetic fertilizer prices are projected to remain stable over the next five years.",
+        "Several regional agricultural universities offer free training modules on traditional soil testing methods.",
+        "Drones manufactured overseas incur import tariffs when brought into Indian commercial ports.",
+        "Farmers in neighboring districts have successfully used manual soil sensors to monitor crop health."
       ],
       "correctIndex": 0,
-      "explanation": "Opulent' denotes lavish, luxurious, and wealthy. Option A targets the exact features of opulence, showing that the carrying costs of such lavish amenities alienate speculative high-net-worth investors, weakening the claim of total insulation. Option C draws a weak analogy with coastal cities rather than attacking Gurugram's market.",
+      "explanation": "The passage outlines a business venture (risky commercial undertaking) dependent on uploading data in rural regions. Option A casts severe doubt by confirming that existing weak network infrastructure cannot handle the heavy bandwidth required by the drones. Option D is a trap because import tariffs affect profit margins, but do not undermine the core technical feasibility of the plan in rural areas.",
       "words": [
-        "opulent"
+        "venture"
       ]
     },
     {
       "id": 10,
       "type": "Critical Reasoning",
       "label": "Critical Reasoning",
-      "prompt": "An educational board's decision to ban scientific calculators during advanced engineering entrance examinations seems incongruous with its stated mission of preparing students for modern computational careers. Board officials countered that evaluating fundamental arithmetic and algebraic manipulation without electronic aids is essential to identifying foundational aptitude.\n\nWhich of the following, if true, most strongly supports the board officials' justification?",
+      "prompt": "A multinational consumer goods corporation seeking to expand its footprint in South Asia mandated that its marketing campaigns reflect diverse cultural traditions and local languages across different states. Corporate leadership argues that tailored regional messaging will increase brand loyalty among middle-class households. However, retail analysts suggest that local consumers prioritize price and product availability over localized advertising.\n\nWhich of the following, if true, provides the strongest support for the retail analysts' suggestion?",
       "options": [
-        "Students who rely heavily on algorithmic software without mastering foundational principles struggle when debugging complex engineering simulations.",
-        "Advanced calculators have dropped in price and are affordable to most candidates taking the examination.",
-        "Other international engineering assessments allow candidates to utilize standardized computational software.",
-        "Calculators with programmable memory features create logistical challenges for examination invigilators.",
-        "Coaching institutes frequently drill students on rapid mental math shortcuts prior to the exam date."
+        "Consumers in states targeted with highly localized ads overwhelmingly switched to lower-priced regional brands when supply shortages occurred.",
+        "The corporation spent a higher percentage of its budget on localized digital media than on traditional television broadcasts.",
+        "Regional competitors frequently copy the packaging designs of major multinational consumer brands.",
+        "Focus groups revealed that consumers easily understood advertisements produced in national official languages.",
+        "The cost of producing localized advertising campaigns varies significantly from state to state."
       ],
       "correctIndex": 0,
-      "explanation": "Incongruous' means out of place, inconsistent, or incompatible; Option A defends the seemingly mismatched policy by linking raw foundational manual skills directly to downstream modern computational competence. Option D focuses on administrative ease rather than educational mission justification.",
+      "explanation": "The prompt talks about diverse (varied/differing) cultural marketing. The analysts claim price and availability matter more than localized marketing. Option A directly supports this by showing that even with localized ads, consumers abandoned the brand when prices/supply shifted. Option D is a trap because language comprehension does not prove whether purchasing decisions are driven by price versus marketing customization.",
       "words": [
-        "incongruous"
+        "diverse"
       ]
     }
   ]

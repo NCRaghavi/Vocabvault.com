@@ -8,196 +8,196 @@
     "You have 60 seconds per question; the quiz moves on when time runs out.",
     "Your score appears the moment you finish."
   ],
-  "week": "2026-12-13",
+  "week": "2026-12-27",
   "questions": [
     {
       "id": 1,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Despite the founder's initial claims of complete financial transparency, investigative audits exposed layers of accounting ____ designed to obscure the firm's mounting liabilities.",
+      "prompt": "Rather than adhering to established corporate hierarchies, the young software architect acted as a true ______, openly defying conventional practices to champion open-source tools.",
       "options": [
-        "candor",
-        "chicanery",
-        "magnanimity",
-        "circumspection",
-        "parsimony"
+        "maverick",
+        "conformist",
+        "pedant",
+        "benefactor",
+        "sycophant"
       ],
-      "correctIndex": 1,
-      "explanation": "The clue 'despite... transparency' indicates a shift toward deception, further supported by 'designed to obscure' debts. 'Chicanery' precisely means trickery or deception used to achieve a goal. 'Candor' represents the opposite trap, directly aligning with the initial claims rather than the reality revealed by the audit.",
+      "correctIndex": 0,
+      "explanation": "The clue 'defying conventional practices' and 'rather than adhering' points directly to an unorthodox, independent-minded individual. 'Maverick' accurately describes someone who refuses to follow standard rules. 'Pedant' is tempting due to the academic tone, but it implies excessive concern with minor details rather than defiance of convention.",
       "words": [
-        "chicanery"
+        "maverick"
       ]
     },
     {
       "id": 2,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "While early reviewers dismissed the novel as merely ____ because of its ordinary domestic setting, later critics recognized the profound emotional subtext beneath its mundane surface.",
+      "prompt": "Although industry analysts initially tended to ______ the fintech startup’s radical algorithm, subsequent audits proved the mechanism was prone to catastrophic errors.",
       "options": [
-        "prosaic",
-        "sublime",
-        "singular",
-        "turgid",
-        "esoteric"
+        "deride",
+        "extol",
+        "scrutinize",
+        "disregard",
+        "obscure"
       ],
-      "correctIndex": 0,
-      "explanation": "The context contrasts an 'ordinary domestic setting' and 'mundane surface' with deeper value, requiring a word meaning commonplace or uninspired. 'Prosaic' fits this description of being dull or matter-of-fact. 'Esoteric' is a common trap meaning obscure or specialized, which conflicts directly with the idea of an ordinary surface.",
+      "correctIndex": 1,
+      "explanation": "The contrast signaled by 'Although' and the later discovery of 'catastrophic errors' indicates that the analysts initially praised the system highly. 'Extol' fits the requirement of lavish praise. 'Scrutinize' is an attractive distractor because analysts inspect things, but it lacks the positive valuation required to contrast with the later failure.",
       "words": [
-        "prosaic"
+        "extol"
       ]
     },
     {
       "id": 3,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Given the engineer's well-documented ____ for experimental designs, her colleagues were unsurprised when she bypassed standardized templates in favor of an unconventional approach.",
+      "prompt": "The historical empire sustained its geopolitical ______ not merely through overwhelming military force, but by standardizing commercial laws across all colonized territories.",
       "options": [
-        "aversion",
-        "antipathy",
-        "penchant",
-        "scruple",
-        "diffidence"
+        "frailty",
+        "neutrality",
+        "hegemony",
+        "ambivalence",
+        "paucity"
       ],
       "correctIndex": 2,
-      "explanation": "The phrase 'unsurprised when she bypassed standardized templates in favor of' indicates a strong inclination toward novel ideas. 'Penchant' denotes a strong predilection or liking. Traps like 'aversion' and 'antipathy' suggest dislike, the exact opposite of what the context requires.",
+      "explanation": "The clue 'overwhelming military force' and control over 'colonized territories' requires a noun denoting dominant leadership or supreme influence. 'Hegemony' perfectly captures political or cultural dominance. 'Neutrality' is incorrect because an imperial power enforcing laws and deploying force is far from neutral.",
       "words": [
-        "penchant"
+        "hegemony"
       ]
     },
     {
       "id": 4,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Accustomed to the excessive ____ of sycophants who praised even his most mediocre decisions, the executive was visibly unnerved by the consultant's blunt critique.",
+      "prompt": "Investigative reporters discovered that the spokesperson’s testimony was entirely ______, as internal emails revealed deliberate falsification of clinical trial outcomes.",
       "options": [
-        "adulation",
-        "censure",
-        "invective",
-        "insolence",
-        "probity"
+        "scrupulous",
+        "mendacious",
+        "inconsequential",
+        "lucid",
+        "candid"
       ],
-      "correctIndex": 0,
-      "explanation": "The clue 'sycophants who praised even his most mediocre decisions' requires a word denoting excessive flattery or praise. 'Adulation' directly captures this sentiment. 'Censure' is a trap denoting harsh criticism, contrasting with what sycophants provide.",
+      "correctIndex": 1,
+      "explanation": "The phrase 'deliberate falsification of clinical trial outcomes' indicates that the statement was dishonest and untruthful. 'Mendacious' precisely means lying or deceitful. 'Inconsequential' is tempting if one assumes the testimony was trivial, but the focus of the clue is specifically on dishonesty, not insignificance.",
       "words": [
-        "adulation"
+        "mendacious"
       ]
     },
     {
       "id": 5,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "Even when presented with unambiguous empirical data that contradicted his hypothesis, the researcher remained stubbornly ____, refusing to reconsider his published assertions.",
+      "prompt": "The nuances of the translated poetry were so ______ that an inattentive reader would likely miss the underlying critique of the regime.",
       "options": [
-        "tractable",
-        "equivocal",
-        "dogmatic",
-        "circumspect",
-        "vacillating"
+        "blatant",
+        "chaotic",
+        "subtle",
+        "pedantic",
+        "strident"
       ],
       "correctIndex": 2,
-      "explanation": "The clues 'refusing to reconsider' and 'stubbornly' despite contradictory evidence signal an arrogant assertion of unproven principles. 'Dogmatic' fits someone who lays down principles as incontrovertibly true. 'Tractable' is an antonym trap, which would imply malleability or responsiveness to guidance.",
+      "explanation": "The clue 'inattentive reader would likely miss' implies that the nuances are delicate, understated, and not immediately obvious. 'Subtle' correctly fits this meaning. 'Blatant' and 'strident' are direct antonyms, while 'chaotic' mischaracterizes deliberate poetic nuance as disorder.",
       "words": [
-        "dogmatic"
+        "subtle"
       ]
     },
     {
       "id": 6,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "The defense attorney sought a certified forensic specialist whose expert analysis could decisively ____ the prosecution’s primary theory of the crime.",
+      "prompt": "In an era of relentless automation, critical reasoning remains an ______ asset that algorithms cannot easily replicate.",
       "options": [
-        "corroborate",
-        "substantiate",
-        "dissemble",
-        "refute",
-        "espouse"
+        "indispensable",
+        "ephemeral",
+        "inefficient",
+        "onerous",
+        "expedient"
       ],
-      "correctIndex": 3,
-      "explanation": "A defense attorney seeking to challenge the prosecution needs evidence to disprove their claims. 'Refute' means to prove a statement or theory to be wrong or false. 'Corroborate' and 'substantiate' are traps that indicate supporting or verifying the opposing side's theory.",
+      "correctIndex": 0,
+      "explanation": "The clue 'that algorithms cannot easily replicate' highlights that this human skill is essential and cannot be done without. 'Indispensable' means absolutely necessary. 'Expedient' is a common trap word meaning practically advantageous, but it does not convey the absolute necessity indicated by the sentence.",
       "words": [
-        "refute"
+        "indispensable"
       ]
     },
     {
       "id": 7,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "The professor’s lecture on theoretical physics was so ____ that even graduate students well-versed in advanced mechanics struggled to grasp the underlying mathematics.",
+      "prompt": "Out of respect for the senior researcher’s extensive fieldwork, the junior scholars chose to ______ to her judgment regarding the excavation timeline.",
       "options": [
-        "lucid",
-        "abstruse",
-        "pellucid",
-        "facile",
-        "derivative"
+        "object",
+        "defer",
+        "condescend",
+        "venture",
+        "dictate"
       ],
       "correctIndex": 1,
-      "explanation": "The clause 'even graduate students... struggled to grasp' indicates the material was extremely difficult to comprehend. 'Abstruse' means obscure and difficult to understand. 'Lucid' and 'pellucid' are antonym traps signifying clarity and ease of understanding.",
+      "explanation": "The clue 'Out of respect for' indicates yielding or submitting respectfully to someone else's opinion. 'Defer' means to yield to another's judgment or wishes. 'Condescend' is a false friend relating to status, but it means patronizing rather than respectfully submitting.",
       "words": [
-        "abstruse"
+        "defer"
       ]
     },
     {
       "id": 8,
       "type": "Text Completion",
       "label": "Text Completion",
-      "prompt": "The community organizer welcomed the new municipal guidelines because the neighborhood committee proved surprisingly ____ to the suggested civic reforms.",
+      "prompt": "The scholar’s dissertation was criticized for being excessively ______; it fixated on minuscule grammatical footnotes while entirely ignoring the primary historical argument.",
       "options": [
-        "amenable",
-        "impervious",
-        "intransigent",
-        "recalcitrant",
-        "antipathetic"
+        "maverick",
+        "pedantic",
+        "chaotic",
+        "unethical",
+        "subtle"
       ],
-      "correctIndex": 0,
-      "explanation": "The organizer 'welcomed' the guidelines because the committee was receptive to the reforms. 'Amenable' means open and responsive to suggestion. 'Intransigent' and 'recalcitrant' are false leads describing an unyielding or stubborn refusal to comply.",
+      "correctIndex": 1,
+      "explanation": "The phrase 'fixated on minuscule grammatical footnotes' directly points to an ostentatious or narrow concern with formal rules and trivial details. 'Pedantic' exactly matches this scholarly flaw. 'Subtle' is a trap because footnotes might be nuanced, but the context criticizes obsessive pedantry, not delicate artistry.",
       "words": [
-        "amenable"
+        "pedantic"
       ]
     },
     {
       "id": 9,
       "type": "Sentence Equivalence",
       "label": "Sentence Equivalence",
-      "prompt": "Ordinarily outgoing in small gatherings, the spokesperson became uncharacteristically ____ when questioned about the sudden departure of senior executives.",
+      "prompt": "During the flash floods in the coastal district, communication channels collapsed, reducing emergency coordination to a completely ______ state.\n\nSelect the two answer choices that best complete the sentence and produce sentences that are alike in meaning.",
       "options": [
-        "effusive",
-        "reticent",
-        "loquacious",
-        "reserved",
-        "belligerent",
-        "truculent"
+        "chaotic",
+        "disorderly",
+        "lethargic",
+        "enervated",
+        "inefficient",
+        "systematic"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "correctIndices": [
-        1,
-        3
+        0,
+        1
       ],
-      "explanation": "The sentence contrasts being 'ordinarily outgoing' with becoming 'uncharacteristically' quiet or unwilling to speak freely on a sensitive issue. Both 'reticent' and 'reserved' denote a disinclination to speak openly. The pair 'belligerent' and 'truculent' forms a tempting synonym trap of aggressive hostility, but the contrast with 'outgoing' specifically demands silence or restraint.",
+      "explanation": "The collapse of communication channels suggests utter confusion and lack of structure. 'Chaotic' and 'disorderly' both describe this state of turmoil. 'Lethargic' and 'enervated' form a tempting synonym pair denoting exhaustion, but they do not describe an emergency situation marked by disorganization.",
       "words": [
-        "reticent"
+        "chaotic"
       ]
     },
     {
       "id": 10,
       "type": "Sentence Equivalence",
       "label": "Sentence Equivalence",
-      "prompt": "Targeting ____ consumers, the unscrupulous telemarketers peddled dubious herbal remedies that promised miraculous medical cures without scientific backing.",
+      "prompt": "The committee realized that relying on a single overseas supplier was an inherently ______ strategy that generated unnecessary costs and prolonged delays.\n\nSelect the two answer choices that best complete the sentence and produce sentences that are alike in meaning.",
       "options": [
-        "skeptical",
-        "credulous",
-        "discerning",
-        "gullible",
-        "judicious",
-        "shrewd"
+        "unethical",
+        "incompetent",
+        "inefficient",
+        "cumbersome",
+        "wasteful",
+        "perfidious"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "correctIndices": [
-        1,
-        3
+        2,
+        4
       ],
-      "explanation": "The sentence targets consumers who easily believe implausible medical claims with zero scientific backing. 'Credulous' and 'gullible' both describe individuals who are too ready to believe things. The pair 'discerning' and 'judicious' forms an exact synonym pair that conveys the opposite, describing people who demonstrate good judgment.",
+      "explanation": "The clues 'generated unnecessary costs' and 'prolonged delays' point to poor utilization of resources and productivity. 'Inefficient' and 'wasteful' produce equivalent sentences describing this lack of efficiency. 'Unethical' and 'perfidious' form a deceptive pair related to moral corruption, but the passage concerns practical wastefulness, not malice.",
       "words": [
-        "credulous"
+        "inefficient"
       ]
     }
   ]
