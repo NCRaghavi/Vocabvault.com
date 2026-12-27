@@ -15,5 +15,5 @@ antonyms: ["folly","foolishness","imprudence","ignorance"]
 memoryTrick: {"mnemonic":"Think of a WISE DOMain where experts use mature judgment rather than just raw data.","etymology":"From Old English wīsdōm, derived from wīs (wise) + -dōm (state or condition)."}
 examNote: "Reading passages frequently contrast 'conventional wisdom' with novel research findings. A common trap is confusing it with simple factual knowledge."
 quickCheck: {"prompt":"The board challenged the conventional ____ that market expansion must always precede product refinement.","options":["wisdom","erudition","folly","sensation"],"answerIndex":0,"explanation":"Wisdom' fits the common collocation 'conventional wisdom'. 'Erudition' refers to learning/scholarship, which does not fit the set phrase."}
-featuredDate: ""
+featuredDate: "2026-12-28"
 ---

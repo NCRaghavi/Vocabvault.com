@@ -15,5 +15,5 @@ antonyms: ["natural","organic","authentic","genuine"]
 memoryTrick: {"mnemonic":"Think 'syn-thesis'—putting things together in a lab to make something synthetic.","etymology":"From Greek synthetikos, from syntithenai 'to place together'."}
 examNote: "Tests frequently use this word in passages about material science and environmental impact, often contrasting synthetic materials with biodegradable ones."
 quickCheck: {"prompt":"Because natural rubber was in short supply during the war, engineers sought a reliable ____ alternative.","options":["synthetic","fictional","fanciful","spontaneous"],"answerIndex":0,"explanation":"Synthetic' correctly describes a man-made chemical alternative to a natural material; the other options do not relate to physical manufacturing."}
-featuredDate: ""
+featuredDate: "2026-12-28"
 ---

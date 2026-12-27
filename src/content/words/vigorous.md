@@ -15,5 +15,5 @@ antonyms: ["weak","lethargic","feeble","sluggish","inactive"]
 memoryTrick: {"mnemonic":"Vigor (strength) + ous (full of) = full of strength and energy.","etymology":"From Old French vigoureus, from Latin vigor (activity, force), from vigere (to be lively)."}
 examNote: "Examiners love 'vigorous' in contexts involving scientific methodology, debates, and policy enforcement. Do not confuse it with 'rigorous' (strict and demanding), though both imply high standards."
 quickCheck: {"prompt":"The policy change was met with ____ opposition from trade unions representing factory workers.","options":["vigorous","pending","distress","baffle"],"answerIndex":0,"explanation":"Vigorous describes strong, forceful opposition. Pending, distress, and baffle do not fit logically as adjectives here."}
-featuredDate: ""
+featuredDate: "2026-12-28"
 ---

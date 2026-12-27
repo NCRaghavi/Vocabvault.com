@@ -15,5 +15,5 @@ antonyms: ["immorality","unscrupulousness","dishonesty"]
 memoryTrick: {"mnemonic":"Ethic relates to Ethical standards that guide how people in a system should Act.","etymology":"From Ancient Greek ēthikos, meaning 'arising from habit or character', from ēthos ('custom, character')."}
 examNote: "Standardized tests often use this word in passages on sociology, business, or philosophy. Do not confuse the singular noun 'ethic' with the plural 'ethics' (the field of study)."
 quickCheck: {"prompt":"The journalist refused to reveal her confidential source, citing a professional ____ that prioritizes protection of informants.","options":["lapse","ethic","dogma","incentive"],"answerIndex":1,"explanation":"Ethic' fits as a moral rule governing professional conduct. 'Dogma' implies rigid, unquestioned doctrine rather than moral code."}
-featuredDate: ""
+featuredDate: "2026-12-28"
 ---
