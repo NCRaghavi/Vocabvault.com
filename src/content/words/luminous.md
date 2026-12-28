@@ -15,5 +15,5 @@ antonyms: ["dark","dull","dim","gloomy"]
 memoryTrick: {"mnemonic":"Luminous starts with 'lum', which relates to light, just like 'illuminate' or 'bulb'.","etymology":"From Latin luminosus, from lumen 'light'."}
 examNote: "Examiners frequently test both the literal (glowing) and figurative (brilliant, easily understood) senses in GRE reading passages."
 quickCheck: {"prompt":"The dial of the vintage watch was coated with a ____ paint so it could be read in total darkness.","options":["luminous","opaque","brittle","frigid"],"answerIndex":0,"explanation":"Luminous means emitting light, which explains why the watch can be read in the dark. Opaque blocks light."}
-featuredDate: ""
+featuredDate: "2026-12-29"
 ---

@@ -15,5 +15,5 @@ antonyms: ["anarchy","deregulation","streamlining"]
 memoryTrick: {"mnemonic":"BUREAU (desk/office) + CRACY (rule/power) = rule by office officials behind desks.","etymology":"From French bureau ('desk, office') + Greek -kratia ('power, rule')."}
 examNote: "Common in GRE/GMAT analytical passages. Watch out for spelling traps (e.g., 'bureaucracy' vs 'beurocracy')."
 quickCheck: {"prompt":"The reform aimed to reduce corporate ____ so that product approvals could be processed faster.","options":["autonomy","bureaucracy","sovereignty","transparency"],"answerIndex":1,"explanation":"Bureaucracy' refers to administrative delays and red tape. Reducing 'transparency' would not logically cause faster legitimate approvals."}
-featuredDate: ""
+featuredDate: "2026-12-29"
 ---

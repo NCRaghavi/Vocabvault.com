@@ -15,5 +15,5 @@ antonyms: ["state","express","proclaim","explicitly declare"]
 memoryTrick: {"mnemonic":"The listener IN-fers (brings meaning IN), while the speaker IM-plies (puts meaning out).","etymology":"From Latin inferre ('to bring in, introduce, deduce')."}
 examNote: "Standardized reading tests constantly test 'infer' in reading comprehension questions. A common trap is selecting an option that is directly stated rather than logically inferred."
 quickCheck: {"prompt":"Based on the preliminary data, scientists can ____ that the compound inhibits bacterial growth.","options":["imply","infer","assert","dictate"],"answerIndex":1,"explanation":"Scientists draw a logical conclusion ('infer') from data. 'Imply' is incorrect because the researchers are doing the deducing, not making an indirect suggestion."}
-featuredDate: ""
+featuredDate: "2026-12-29"
 ---

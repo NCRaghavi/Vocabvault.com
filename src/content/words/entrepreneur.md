@@ -15,5 +15,5 @@ antonyms: ["employee","worker","salaried worker"]
 memoryTrick: {"mnemonic":"Think of someone who ENTERS a NEW venture taking RISKS to gain profits.","etymology":"From French entrepreneur, from entreprendre ('to undertake'), from entre- ('between') + prendre ('to take')."}
 examNote: "Reading passages often use this word in discussions of economic history and innovation. Do not confuse it with 'investor', who provides capital rather than operating the enterprise."
 quickCheck: {"prompt":"The young ____ sought seed capital from venture capitalists to launch her software startup.","options":["employee","entrepreneur","bureaucrat","beneficiary"],"answerIndex":1,"explanation":"An 'entrepreneur' starts new business ventures risking capital, unlike an employee or bureaucrat."}
-featuredDate: ""
+featuredDate: "2026-12-29"
 ---

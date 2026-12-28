@@ -15,5 +15,5 @@ antonyms: ["central","core","pivotal","essential"]
 memoryTrick: {"mnemonic":"Think of the perimeter of a circle; peripheral things exist on the outer edge, away from the center.","etymology":"From Greek periphereia ('outer surface, circumference'), from peri- ('around') + pherein ('to carry')."}
 examNote: "Tests frequently use this word to describe secondary arguments or non-essential details in reading passages. A common trap is confusing it with 'worthless'; peripheral items are secondary, not necessarily useless."
 quickCheck: {"prompt":"The director insisted that budget allocations for ____ subprojects be trimmed so that the core research team remained fully funded.","options":["peripheral","pivotal","fundamental","paramount"],"answerIndex":0,"explanation":"The context contrasts core funding with non-essential subprojects, making 'peripheral' correct. 'Pivotal' means crucial, which contradicts the sentence."}
-featuredDate: ""
+featuredDate: "2026-12-29"
 ---
