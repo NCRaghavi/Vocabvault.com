@@ -15,5 +15,5 @@ antonyms: ["conservative","superficial","moderate","incremental"]
 memoryTrick: {"mnemonic":"From radix meaning root; a radical change goes right down to the roots.","etymology":"From Late Latin radicalis, from Latin radix meaning root."}
 examNote: "Tests often test its dual meaning: political extremism vs. fundamental/thoroughgoing change."
 quickCheck: {"prompt":"To rescue the failing company, the new CEO proposed ____ changes to the corporate governance model.","options":["radical","radiant","rational","rancid"],"answerIndex":0,"explanation":"Radical' means thorough and far-reaching, fitting major structural changes. 'Rational' means logical."}
-featuredDate: ""
+featuredDate: "2026-12-30"
 ---

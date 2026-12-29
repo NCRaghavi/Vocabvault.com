@@ -15,5 +15,5 @@ antonyms: ["conditional","qualified","restricted","provisional"]
 memoryTrick: {"mnemonic":"Un (not) + condition (rules) = no rules attached. It is total and free of strings.","etymology":"From un- (not) + conditional (subject to conditions), from Latin condicio."}
 examNote: "Commonly tested in Reading Comprehension as a trap answer when authors actually present 'qualified' or 'moderate' views."
 quickCheck: {"prompt":"The rebels refused to lay down their arms unless they received ____ amnesty.","options":["unconditional","provisional","ambiguous","superficial"],"answerIndex":0,"explanation":"Unconditional' fits because the amnesty must be complete without hidden traps. 'Provisional' means temporary, which contradicts the demand."}
-featuredDate: ""
+featuredDate: "2026-12-30"
 ---

@@ -15,5 +15,5 @@ antonyms: ["trivial","lighthearted","frivolous","cheerful"]
 memoryTrick: {"mnemonic":"A 'grave' (tomb) is a serious, solemn place associated with death.","etymology":"From Old French grave, from Latin gravis 'heavy, weighty, serious'."}
 examNote: "Watch out for the noun form (a burial site) or the homograph meaning a low accent mark in French, though tests almost exclusively target the adjective meaning 'serious'."
 quickCheck: {"prompt":"Failing to address climate change poses a ____ threat to global economic stability.","options":["grave","trivial","frivolous","festive"],"answerIndex":0,"explanation":"Grave means serious or critical, matching the scale of climate threats. Trivial means unimportant."}
-featuredDate: ""
+featuredDate: "2026-12-30"
 ---

@@ -15,5 +15,5 @@ antonyms: ["corruption","dishonesty","debasement","frailty"]
 memoryTrick: {"mnemonic":"An integer is a whole number; integrity is having a whole, unbroken moral character.","etymology":"From Latin 'integritas', from 'integer' (whole, intact)."}
 examNote: "Look out for both of its distinct tested meanings: moral uprightness and structural wholeness (e.g., 'data integrity')."
 quickCheck: {"prompt":"The auditor praised the chief financial officer for maintaining high standards of financial ____ throughout the fiscal year.","options":["integrity","ambiguity","corruption","volatility"],"answerIndex":0,"explanation":"Integrity refers to moral uprightness and adherence to ethical standards, fitting the praise of an auditor."}
-featuredDate: ""
+featuredDate: "2026-12-30"
 ---
