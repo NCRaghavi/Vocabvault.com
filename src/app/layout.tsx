@@ -159,7 +159,7 @@ export default function RootLayout({
         {/* Global Academic Footer */}
         <footer className="bg-slate-900 text-slate-400 border-t border-slate-800 mt-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8">
               {/* Brand Column */}
               <div className="md:col-span-2 space-y-4">
                 <div className="flex items-center gap-2">
@@ -249,6 +249,18 @@ export default function RootLayout({
                   <li><Link href="/#today" className="hover:text-white transition-colors">Today&apos;s 5 words</Link></li>
                   <li><Link href="/spotlights" className="hover:text-white transition-colors">All lessons (archive)</Link></li>
                   <li><Link href="/vault/a" className="hover:text-white transition-colors">Vault A–Z</Link></li>
+                </ul>
+              </div>
+
+              {/* About */}
+              <div>
+                <h4 className="text-xs font-bold text-slate-200 uppercase tracking-wider mb-4">
+                  About
+                </h4>
+                <ul className="space-y-2 text-sm">
+                  <li><Link href="/about" className="hover:text-white transition-colors">About us</Link></li>
+                  <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+                  <li><Link href="/privacy" className="hover:text-white transition-colors">Privacy policy</Link></li>
                 </ul>
               </div>
             </div>
