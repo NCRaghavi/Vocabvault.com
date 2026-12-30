@@ -7,7 +7,7 @@ export const SITE = {
    * The site's public address, used for canonical links and the sitemap.
    * When verbalvaultprep.com is connected in Vercel, set NEXT_PUBLIC_SITE_URL to it (no code change needed).
    */
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://vocabvault-com.vercel.app").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://verbalvaultprep.com").replace(/\/$/, ""),
   name: "VerbalVaultPrep",
   /** Apps Script web app URL (Deploy → Web app). Signups from the quiz and signup box go here. */
   subscribeUrl: process.env.NEXT_PUBLIC_SUBSCRIBE_URL || "",
