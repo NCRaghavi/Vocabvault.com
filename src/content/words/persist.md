@@ -15,5 +15,5 @@ antonyms: ["cease","quit","desist","stop"]
 memoryTrick: {"mnemonic":"Per (through) + sist (stand): standing firm through difficulties.","etymology":"From Latin 'persistere', from 'per-' (through) + 'sistere' (to cause to stand)."}
 examNote: "Frequently tested in context-based vocabulary questions, especially regarding chronic problems or scientific phenomena that 'persist' over time."
 quickCheck: {"prompt":"If the heavy rains ____ through the weekend, the low-lying areas of the city will flood.","options":["persist","cease","subside","vanish"],"answerIndex":0,"explanation":"Persist' means to continue firmly or obstinately. 'Cease' and 'subside' mean to stop or die down, which contradicts the conditional warning."}
-featuredDate: ""
+featuredDate: "2026-12-31"
 ---

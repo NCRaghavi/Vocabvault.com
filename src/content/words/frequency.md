@@ -15,5 +15,5 @@ antonyms: ["rarity","infrequency","scarcity"]
 memoryTrick: {"mnemonic":"Frequent flyers travel with high frequency (often).","etymology":"From Latin 'frequentia', from 'frequens' (crowded, repeated)."}
 examNote: "In data interpretation and graphs on tests like the GRE and GMAT, pay close attention to 'relative frequency' versus absolute counts."
 quickCheck: {"prompt":"Due to the increasing ____ of cyber attacks, the corporation decided to overhaul its entire digital security system.","options":["frequency","scarcity","rarity","duration"],"answerIndex":0,"explanation":"Frequency fits as it denotes how often the attacks occur, justifying an overhaul of security systems."}
-featuredDate: ""
+featuredDate: "2026-12-31"
 ---

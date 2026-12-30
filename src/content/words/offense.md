@@ -15,5 +15,5 @@ antonyms: ["defense","compliment","compliance","vindication"]
 memoryTrick: {"mnemonic":"OFFEND + SENSE = doing something wrong that hurts someone's senses or breaks rules.","etymology":"From Old French 'ofense', from Latin 'offensa' (a striking against, injury), from 'offendere'."}
 examNote: "Watch for spelling variations ('offence' in British English used in IELTS). Tests often contrast its legal meaning (infraction) with its emotional meaning (resentment)."
 quickCheck: {"prompt":"The diplomat was careful with his wording so as not to cause unnecessary diplomatic ____.","options":["offense","compliance","defense","reverence"],"answerIndex":0,"explanation":"Offense' means resentment or insult, fitting the need for careful wording. 'Compliance' means obedience, which distorts the meaning."}
-featuredDate: ""
+featuredDate: "2026-12-31"
 ---

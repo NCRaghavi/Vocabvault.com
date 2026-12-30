@@ -15,5 +15,5 @@ antonyms: ["enhance","upgrade","elevate","restore"]
 memoryTrick: {"mnemonic":"De- (down) + grade (rank/level) = to move down in quality or rank.","etymology":"From Old French degrader, from Late Latin degradare ('to reduce in rank'), from de- ('down') + gradus ('step')."}
 examNote: "Common in environmental science passages (soil/material degradation). Do not confuse with 'demote', which is strictly for job ranks."
 quickCheck: {"prompt":"Improper disposal of industrial waste can severely ____ groundwater quality across the entire county.","options":["degrade","augment","sanctify","mollify"],"answerIndex":0,"explanation":"Degrade' means to lower in quality. 'Augment' means to increase or improve, which contradicts the negative impact of waste."}
-featuredDate: ""
+featuredDate: "2026-12-31"
 ---
