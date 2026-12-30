@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { WithBlanks } from "@/components/Blank";
 import Link from "next/link";
 import type { QuizData, QuizQuestion } from "@/lib/content";
 import { SITE } from "@/config/site";
@@ -211,7 +212,7 @@ export default function CbtQuizEngine({ quizData }: CbtQuizEngineProps) {
             </div>
             <div className="py-1">
               <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-blue-600 block mb-2">{q.label || q.type}</span>
-              <p className="text-base sm:text-lg font-medium text-slate-900 leading-relaxed font-serif whitespace-pre-line">{q.prompt}</p>
+              <p className="text-base sm:text-lg font-medium text-slate-900 leading-relaxed font-serif whitespace-pre-line"><WithBlanks text={q.prompt} /></p>
               {need === 2 && <p className="mt-3 text-xs text-slate-500">Select exactly two answers that give the sentence the same meaning.</p>}
             </div>
             <div className="space-y-3">
@@ -326,7 +327,7 @@ export default function CbtQuizEngine({ quizData }: CbtQuizEngineProps) {
                           {!ok && " · revise it before next Sunday"}
                         </p>
                       )}
-                      <p className="text-sm font-medium text-slate-900 leading-snug whitespace-pre-line">{qq.prompt}</p>
+                      <p className="text-sm font-medium text-slate-900 leading-snug whitespace-pre-line"><WithBlanks text={qq.prompt} /></p>
                       <div className={unlocked ? "" : "blur-sm select-none pointer-events-none"} aria-hidden={!unlocked}>
                         <p className="text-xs text-slate-600">
                           Your answer: <span className="font-semibold">{mine.length ? mine.map((m) => LETTERS.charAt(m)).join(" & ") : "no answer (time ran out)"}</span>

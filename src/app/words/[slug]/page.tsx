@@ -327,7 +327,7 @@ export default function WordPage({ params }: WordPageProps) {
             {word.quickCheck && (
               <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
                 <h2 className="text-xl font-bold text-slate-900 tracking-tight mb-3">Quick check</h2>
-                <p className="font-serif text-lg text-slate-800">{word.quickCheck.prompt}</p>
+                <p className="font-serif text-lg text-slate-800"><MdInline text={word.quickCheck.prompt} /></p>
                 <ol className="mt-3 space-y-1 text-slate-700 list-[upper-alpha] pl-6">
                   {word.quickCheck.options.map((o, i) => (
                     <li key={i}>{o}</li>
