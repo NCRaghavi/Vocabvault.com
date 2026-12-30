@@ -211,7 +211,7 @@ function generateRun() {
     let made = 0, approved = 0, reviewed = 0;
     try {
       while (timeLeft_() > CONFIG.SAFE_CALL_MS && finishPendingPost_(msgs)) { /* exam post: check → fix once → check again */ }
-      if (timeLeft_() > CONFIG.SAFE_CALL_MS) draftTomorrowPost_(msgs); // 6 PM run missed it: write it now
+      if (timeLeft_() > CONFIG.SAFE_CALL_MS) { try { draftTomorrowPost_(msgs); } catch (e) { if (!/BAD_REPLY/.test(e.message)) throw e; msgs.push('post draft unusable, retrying later'); } } // 6 PM run missed it: write it now
       while (timeLeft_() > CONFIG.SAFE_CALL_MS && finishPendingPost_(msgs)) { /* same for the new one */ }
       if (dow_() === 6 && !quizSteps_(msgs)) return `Saturday: quizzes first. ${msgs.join('; ')}`; // Sunday's quizzes come before new words
       while (timeLeft_() > CONFIG.SAFE_CALL_MS) {
@@ -246,6 +246,7 @@ function generateRun() {
     } catch (err) {
       if (/TIME_UP/.test(err.message)) msgs.push('paused before the 6-minute limit; the next run continues');
       else if (/FREE_LIMIT/.test(err.message)) msgs.push('Gemini free daily limit reached; continuing tomorrow');
+      else if (/BAD_REPLY/.test(err.message)) msgs.push('Gemini replies were unusable this time; the next run retries');
       else throw err;
     }
     if (!made && !reviewed && !msgs.length) return null; // nothing to do: quiet
@@ -409,6 +410,7 @@ function generateExamPost() {
     } catch (err) {
       if (/TIME_UP/.test(err.message)) msgs.push('paused before the 6-minute limit; the evening runs finish it');
       else if (/FREE_LIMIT/.test(err.message)) msgs.push('Gemini limit reached; the evening runs retry');
+      else if (/BAD_REPLY/.test(err.message)) msgs.push('Gemini replies were unusable; the evening runs retry');
       else throw err;
     }
     return msgs.join('; ') || null;
@@ -511,7 +513,8 @@ Return JSON {"errors": ["short description"]}`, 0);
   }
   // first time with problems: fix them (1 Gemini call), save, and let the next step check again
   const words = String(post.words || '').split(/,\s*/).filter(Boolean);
-  const r = gemini_(`You edit articles for a test-prep vocabulary site for Indian students. Fix EVERY problem listed below in this ${post.exam} article.
+  let r;
+  try { r = gemini_(`You edit articles for a test-prep vocabulary site for Indian students. Fix EVERY problem listed below in this ${post.exam} article.
 Keep the title's topic, the structure, the tone and every existing [word](/words/slug) link. Change only what is needed, but make sure the article is 950–1,150 words.
 Use every word only in its exact dictionary meaning and part of speech. In worked examples, the answer must be one of the options exactly as written.
 FACTS you may state about the exam (state no other format facts): ${EXAM_FACTS[post.exam]}
@@ -519,7 +522,8 @@ PROBLEMS:
 ${issues.map(x => '- ' + x.replace(/^reviewer:\s*/, '')).join('\n')}
 ARTICLE (Markdown):
 ${post.body_md}
-Return JSON {"title": "under 65 characters", "description": "under 155 characters", "body_md": "the corrected article, starting with a ## heading"}`, 0.3);
+Return JSON {"title": "under 65 characters", "description": "under 155 characters", "body_md": "the corrected article, starting with a ## heading"}`, 0.3); }
+  catch (err) { if (/TIME_UP|FREE_LIMIT/.test(err.message)) throw err; r = {}; } // unusable fix: falls through to NEEDS_REVIEW below
   const body = String(r.body_md || '');
   if (body.split(/\s+/).length < 300) { // the fix came back broken: keep the original and send it to you
     updateRow_(sh, post._row, COLS.POSTS, { status: 'NEEDS_REVIEW', issues: issues.join(' | ') });
@@ -557,6 +561,7 @@ function generateQuizzes() {
     catch (err) {
       if (/TIME_UP/.test(err.message)) msgs.push('paused before the 6-minute limit; the next run continues');
       else if (/FREE_LIMIT/.test(err.message)) msgs.push('Gemini limit reached; the next run continues');
+      else if (/BAD_REPLY/.test(err.message)) msgs.push('Gemini replies were unusable; the next run retries');
       else throw err;
     }
     return msgs.length ? 'Quizzes: ' + msgs.join('; ') : null;
@@ -1159,7 +1164,7 @@ function gemini_(prompt, temperature, light) {
   const gone = safeJson_(props_().getProperty('GEMINI_GONE'), []) || [];
   const spent = geminiSpent_(), now = Date.now();
   const models = order.filter((m, i) => order.indexOf(m) === i && gone.indexOf(m) < 0 && !(spent[m] > now));
-  let lastErr = null;
+  let lastErr = null, bad = 0;
   for (let i = 0; i < models.length; i++) {
     const model = models[i];
     try { return geminiCall_(model, prompt, temperature); }
@@ -1168,9 +1173,11 @@ function gemini_(prompt, temperature, light) {
       if (/MODEL_GONE/.test(err.message)) { gone.push(model); props_().setProperty('GEMINI_GONE', JSON.stringify(gone)); log_('gemini', 'WARN', model + ' retired by Google; using the next model.'); continue; }
       if (/FREE_LIMIT/.test(err.message)) { markSpent_(model, now + retryMs_(err.message)); continue; }
       if (/HTTP (5\d\d|429)/.test(err.message)) { markSpent_(model, Date.now() + 30 * 60000); continue; } // overloaded: rest this model 30 min, use the next one
+      if (/no usable answer/.test(err.message)) { bad++; continue; } // cut-off or broken reply: try the same request on the next model
       throw err;
     }
   }
+  if (bad && lastErr && /no usable answer/.test(lastErr.message)) throw new Error('BAD_REPLY: ' + lastErr.message.slice(0, 200));
   throw new Error('FREE_LIMIT: every Gemini model is at its free daily limit or unavailable. ' + (lastErr ? lastErr.message.slice(0, 200) : ''));
 }
 
@@ -1184,7 +1191,7 @@ function retryMs_(msg) {
 function geminiCall_(model, prompt, temperature) {
   const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent';
   const noThink = safeJson_(props_().getProperty('GEMINI_NO_THINKCFG'), []) || [];
-  const gen = { temperature: temperature, responseMimeType: 'application/json' };
+  const gen = { temperature: temperature, responseMimeType: 'application/json', maxOutputTokens: 32768 };
   // Gemini 3 models "think" before answering by default, which can take minutes. Low thinking keeps each call short.
   if (/^gemini-3/.test(model) && noThink.indexOf(model) < 0) gen.thinkingConfig = { thinkingLevel: 'low' };
   let last = '';
@@ -1200,7 +1207,8 @@ function geminiCall_(model, prompt, temperature) {
       const text = parts.filter(p => !p.thought).map(p => p.text || '').join('');
       const parsed = safeJson_(text.replace(/^\s*```(?:json)?/, '').replace(/```\s*$/, '').trim(), null);
       if (parsed) return parsed;
-      last = 'reply was not JSON: ' + (text || JSON.stringify(data).slice(0, 300)).slice(0, 300);
+      const why = (((data.candidates || [])[0] || {}).finishReason) || '';
+      last = (why === 'MAX_TOKENS' ? 'reply was cut off (too long): ' : 'reply was not JSON: ') + (text || JSON.stringify(data).slice(0, 300)).slice(0, 300);
     } else if (code === 400 && gen.thinkingConfig && /think/i.test(res.getContentText())) {
       delete gen.thinkingConfig; noThink.push(model); props_().setProperty('GEMINI_NO_THINKCFG', JSON.stringify(noThink)); attempt--; continue;
     } else if (code === 404) {
@@ -1211,7 +1219,7 @@ function geminiCall_(model, prompt, temperature) {
       throw new Error('Gemini ' + code + ': ' + res.getContentText().slice(0, 200));
     }
     if (code !== 200) last = 'HTTP ' + code + ': ' + res.getContentText().slice(0, 300);
-    if (code >= 500) break; // overloaded (these can hang for minutes): don't retry this model, move on
+    if (code >= 500 || code === 200) break; // overloaded, or a cut-off/broken reply: don't retry this model, move on
     const wait = code === 429 ? 15000 : 2000;
     if (attempt < 2 && timeLeft_() - wait > CONFIG.SAFE_CALL_MS) Utilities.sleep(wait); else break; // never wait into the 6-minute limit
   }
@@ -1271,6 +1279,7 @@ function runJob_(name, fn, lockKind) {
   try { let msg = fn(); if (msg && GEMINI_TRACE_.length) msg += ' [Gemini: ' + GEMINI_TRACE_.join(', ') + ']'; if (msg) log_(name, 'INFO', msg); return msg; }
   catch (err) {
     if (/TIME_UP/.test(err.message)) { log_(name, 'INFO', 'Paused before the 6-minute limit; the next run continues. [Gemini: ' + GEMINI_TRACE_.join(', ') + ']'); return; }
+    if (/BAD_REPLY/.test(err.message)) { log_(name, 'WARN', 'Gemini replies were unusable; the next run retries. [Gemini: ' + GEMINI_TRACE_.join(', ') + ']'); return; }
     if (/FREE_LIMIT/.test(err.message)) { log_(name, 'WARN', 'Gemini free daily limit reached; continuing after the reset. [Gemini: ' + GEMINI_TRACE_.join(', ') + ']'); return; }
     log_(name, 'ERROR', err.message + (GEMINI_TRACE_.length ? ' [Gemini: ' + GEMINI_TRACE_.join(', ') + ']' : ''));
     const k = 'ERRMAIL_' + name + '_' + today_(); // at most one alert email per job per day; the morning report lists the rest
