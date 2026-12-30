@@ -470,6 +470,7 @@ function tidyPost_(r, exam) {
   const first = body.match(/^\s*#{1,2}\s+([^\n]*)\n+/); // the page shows the title already: drop a first heading that repeats it
   if (first && sameTitle_(first[1], r.title)) body = body.slice(first[0].length);
   body = body.replace(/(\(\s*(?:i{1,3}|iv|v)\s*\)\s*)?(?:(?:\\_){2,}|_{3,}|\[\s*blank\s*\])/gi, (m, lab) => (lab ? lab.replace(/\s+/g, '').replace(/\)$/, ') ') : '') + '_____');
+  body = body.replace(/_____\s+([,.;:!?])/g, '_____$1');
   body = body.split('\n').map(l => /^\s*(?:[-*+]\s+)?\(?[A-F][).]\s+/.test(l) ? l.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '$1') : l).join('\n');
   body = body.replace(/(^|[\s(])\/(gre|gmat|ielts|toefl|sat|pte)-weekly-challenge#quiz(?=[\s).,;]|$)/gi, (m, pre, ex) => `${pre}[Sunday's ${ex.toUpperCase()} quiz](/${ex.toLowerCase()}-weekly-challenge#quiz)`);
   let title = String(r.title || '').replace(/^\s*(mastering|master|unlocking|unlock|the ultimate guide to)\s+/i, '').replace(/\s*:\s*/, ': ').trim();
