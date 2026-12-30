@@ -1330,3 +1330,9 @@ function testTelegram() {
   Logger.log(out);
   return out;
 }
+
+/** One-off (run by hand): sets the site address used in Telegram/WhatsApp/email links. */
+function useCustomDomain() {
+  props_().setProperty('SITE_URL', 'https://verbalvaultprep.com');
+  log_('setup', 'INFO', 'Site address set to https://verbalvaultprep.com');
+}
