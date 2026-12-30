@@ -20,6 +20,7 @@ const unescape = (s: string) =>
   s
     .replace(/\$\\(?:rightarrow|to)\$/g, "→")
     .replace(/\$\\leftarrow\$/g, "←")
+    .replace(/((?:\\_){2,}|_{2,}|\[\s*blank\s*\])\s+([,.;:!?])/gi, "$1$2")
     .replace(/\$\\times\$/g, "×")
     .replace(/\\([_*#[\]()>`|~-])/g, "$1");
 const stripLinks = (s: string) => s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "$1");
