@@ -208,7 +208,7 @@ export default function HomePage() {
         <section className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-lg font-bold text-slate-900">Who writes this</h2>
           <p className="mt-2 text-slate-600 text-sm leading-relaxed">
-            Written and checked by {SITE.authorName}
+            Run by {SITE.authorName}
             {SITE.authorCredential ? `, ${SITE.authorCredential}` : ""}. Every word passes a dictionary check and an independent answer check before it goes live.
             {SITE.contactEmail && (
               <>

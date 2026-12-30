@@ -28,8 +28,9 @@ export default function AboutPage() {
       <h2>Who runs it</h2>
       {SITE.authorName ? (
         <p>
-          VerbalVaultPrep is run by <strong>{SITE.authorName}</strong>{SITE.authorCredential ? `, ${SITE.authorCredential}` : ""}, from India.
-          The aim is simple: make good exam vocabulary practice free for every student, wherever they are.
+          VerbalVaultPrep was started in 2026 by <strong>{SITE.authorName}</strong>{SITE.authorCredential ? `, ${SITE.authorCredential}` : ""} from
+          India, to make exam vocabulary practice free for every student in India and beyond. The site and its checking process
+          were built so that students preparing for these exams get practice they can trust.
         </p>
       ) : (
         <p>
