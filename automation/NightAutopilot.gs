@@ -198,9 +198,11 @@ function nightlyRank() {
     const n = sh.getLastRow() - 1;
     if (n < 1) return null;
     const unranked = sh.getRange(2, 1, n, 2).getValues().filter(r => String(r[0]).trim() && !r[1]).length;
-    if (!unranked) return null;
-    const res = rankQueue();
-    return typeof res === 'number' ? `Ranked part of the new words; ${res} left for tomorrow.` : res;
+    const out = [];
+    if (unranked) { const res = rankQueue(); out.push(typeof res === 'number' ? `Ranked part of the new words; ${res} left for tomorrow.` : res); }
+    // spare time: rewrite up to two older articles in the plain teacher's style
+    for (let k = 0; k < 2 && timeLeft_() > 2 * CONFIG.SAFE_CALL_MS; k++) { try { if (!polishOnePost_(out)) break; } catch (e) { if (/TIME_UP|FREE_LIMIT/.test(e.message)) break; if (!/BAD_REPLY/.test(e.message)) throw e; } }
+    return out.filter(Boolean).join(' ') || null;
   }, 'doc');
 }
 
@@ -417,6 +419,65 @@ function generateExamPost() {
   });
 }
 
+// ============================== HOW ARTICLES ARE WRITTEN ==============================
+/** The brief every article (new, fixed or polished) is written to. Plain human teaching voice, one strict format for examples. */
+function writingGuide_(exam) {
+  return `HOW TO WRITE (follow all of this):
+VOICE: You are an experienced ${exam} teacher writing a lesson handout for your own students. Warm, direct and specific.
+Talk to the reader as "you". Short paragraphs (2–4 sentences). Mix short and long sentences. Use concrete examples a student has
+actually seen, and say plainly what goes wrong and how to fix it. No hype, no filler, no motivational lines.
+NEVER USE these words or phrases: master, mastering, unlock, delve, navigate, landscape, realm, crucial, essential, vital,
+pivotal, elevate, seamless, robust, leverage, game-changer, journey, embark, tapestry, comprehensive, "in today's",
+"in conclusion", "it is important to note", "whether you're", "this article", "let's dive", furthermore, moreover, additionally.
+Do not open with "For Indian students/test-takers". Do not use exclamation marks. Use at most two dashes (—) in the whole article.
+TITLE: plain and specific, like a teacher's handout, under 60 characters, no colon (e.g. "Signal words that decide GRE Text Completion answers").
+START with a paragraph (no heading first). Use ## for the few main sections, ### for each example.
+EXAMPLES, exactly in this format:
+### Example 1: <a few words>
+<the question; put any passage on lines starting with "> ">
+Write every blank as _____ (five underscores). With two or three blanks write (i) _____ and (ii) _____.
+A) option
+B) option
+C) option
+(each option on its own line, plain words, no links, no bold)
+**Answer:** B
+**Why:** <2–4 sentences: the clue, why it fits, why the best wrong choice fails>
+LINKS: link each lesson word only once, at its first use in normal prose, as [word](/words/slug). Never link inside options or answers.
+END with one short line inviting readers to [Sunday's ${exam} quiz](${CONFIG.CHALLENGE_URL[exam]}).`;
+}
+
+const AI_PHRASE_RE = /\b(master(?:ing|ed)?|unlock(?:ing)?|delve|navigat(?:e|ing)|landscape|realm|crucial|essential|vital|pivotal|elevate|seamless(?:ly)?|robust|leverag(?:e|ing)|game[- ]changer|tapestry|embark|comprehensive|furthermore|moreover|additionally)\b|in today's|in conclusion|it is important to note|whether you're|this article|let's dive/gi;
+/** Phrases that make an article read machine-written. */
+function aiPhrasing_(title, body) {
+  const hits = (String(title) + '\n' + String(body)).match(AI_PHRASE_RE) || [];
+  const dashes = (String(body).match(/—/g) || []).length;
+  const out = hits.map(h => h.toLowerCase());
+  if (dashes > 4) out.push(dashes + ' long dashes');
+  return out;
+}
+
+/** True when two titles share most of their words. */
+function sameTitle_(a, b) {
+  const w = x => String(x || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(t => t.length > 3);
+  const A = w(a), B = w(b);
+  if (!A.length || !B.length) return false;
+  return A.filter(t => B.indexOf(t) >= 0).length / Math.min(A.length, B.length) >= 0.6;
+}
+
+/** Mechanical tidy-up of any article: one blank style, no give-away links in answer options, no repeated title, no exam in the slug. */
+function tidyPost_(r, exam) {
+  let body = String(r.body_md || '').replace(/\r\n/g, '\n');
+  const first = body.match(/^\s*#{1,2}\s+([^\n]*)\n+/); // the page shows the title already: drop a first heading that repeats it
+  if (first && sameTitle_(first[1], r.title)) body = body.slice(first[0].length);
+  body = body.replace(/(\(\s*(?:i{1,3}|iv|v)\s*\)\s*)?(?:(?:\\_){2,}|_{3,}|\[\s*blank\s*\])/gi, (m, lab) => (lab ? lab.replace(/\s+/g, '').replace(/\)$/, ') ') : '') + '_____');
+  body = body.split('\n').map(l => /^\s*(?:[-*+]\s+)?\(?[A-F][).]\s+/.test(l) ? l.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '$1') : l).join('\n');
+  body = body.replace(/(^|[\s(])\/(gre|gmat|ielts|toefl|sat|pte)-weekly-challenge#quiz(?=[\s).,;]|$)/gi, (m, pre, ex) => `${pre}[Sunday's ${ex.toUpperCase()} quiz](/${ex.toLowerCase()}-weekly-challenge#quiz)`);
+  let title = String(r.title || '').replace(/^\s*(mastering|master|unlocking|unlock|the ultimate guide to)\s+/i, '').replace(/\s*:\s*/, ': ').trim();
+  title = title.charAt(0).toUpperCase() + title.slice(1);
+  let slug = slugify_(r.slug || title).replace(new RegExp('^(' + String(exam).toLowerCase() + '-)+'), '');
+  return { title: title, description: r.description || '', slug: slug || slugify_(title), body_md: body };
+}
+
 /** Writes tomorrow's exam post if it doesn't exist yet (1 Gemini call, saved at once). Returns true if it wrote one. */
 function draftTomorrowPost_(msgs) {
   const exam = CONFIG.POST_DAY[dow_(1)];
@@ -427,22 +488,23 @@ function draftTomorrowPost_(msgs) {
   const prior = readRows_(CONFIG.SHEETS.POSTS).filter(p => p.exam === exam).length;
   const topic = POST_TOPICS[exam][prior % POST_TOPICS[exam].length];
   const words = weekWords_(postDate, exam).slice(0, 10);
-  const r = gemini_(`Write a ${exam} vocabulary article for Indian students, about 950–1,150 words, in Markdown.
+  const raw = gemini_(`Write a ${exam} vocabulary lesson for students in India, about 950–1,150 words, in Markdown.
 Topic: "${topic}".
-${words.length ? `Use these words from this week's lessons, each at least once, and link the FIRST mention of each as [word](/words/slug):
+${words.length ? `Use these words from this week's lessons, each at least once:
 ${words.map(w => `${w.word} (/words/${w.slug}) — ${w.definition}`).join('\n')}` : 'Use 6–8 useful exam words naturally (no links).'}
-Structure: an opening paragraph that states the key idea; the explanation; 3 worked examples written in the ${exam}'s own question style,
-each followed by the answer and why; a short "Words to know for ${exam}" section; a 5-minute daily practice routine;
-a final line inviting readers to Sunday's ${exam} quiz at ${CONFIG.CHALLENGE_URL[exam]}.
+Cover: the key idea and why it matters on the ${exam}; how to apply it; 3 worked examples in the ${exam}'s own question style;
+a short list "Words from this lesson" (- **word**: meaning); one small daily practice habit.
 FACTS you may state about the exam (state no other format facts, numbers or dates): ${EXAM_FACTS[exam]}
 Use every word only in its exact dictionary meaning and part of speech. In worked examples, the answer must be one of the options exactly as written.
-Plain, direct English. No hype, no score guarantees. Do not invent statistics.
-Return JSON {"title": "under 65 characters", "description": "under 155 characters", "slug": "url-slug", "body_md": "the article, starting with a ## heading, no H1"}`, 0.6);
+${writingGuide_(exam)}
+Return JSON {"title": "...", "description": "one plain sentence under 155 characters", "slug": "url-slug", "body_md": "the article"}`, 0.7);
+  const r = tidyPost_(raw, exam);
   const body = String(r.body_md || '');
+  const shape = postShapeIssues_(r.title, body, words.map(w => w.slug));
   appendRows_(CONFIG.SHEETS.POSTS, COLS.POSTS, [{
-    post_date: postDate, exam: exam, topic: topic, title: r.title || '', slug: slugify_(r.slug || r.title || topic),
+    post_date: postDate, exam: exam, topic: topic, title: r.title || '', slug: r.slug,
     description: r.description || '', words: words.map(w => w.word).join(', '), body_md: body.slice(0, 45000),
-    status: 'DRAFTED', issues: postShapeIssues_(r.title, body, words.map(w => w.slug)).join(' | '), created_at: new Date(),
+    status: 'DRAFTED', issues: shape.join(' | '), created_at: new Date(),
   }]);
   msgs.push(`${exam} post for ${postDate} drafted — "${r.title}"`);
   return true;
@@ -474,11 +536,86 @@ function reschedulePosts() {
   return plan;
 }
 
+// ============================== POLISHING OLDER ARTICLES ==============================
+/** Run by hand to rewrite older articles now (as many as fit in one run). The 5 PM job also does two a night by itself. */
+function polishOldPosts() {
+  return runJob_('polishOldPosts', () => {
+    const msgs = [];
+    while (timeLeft_() > 2 * CONFIG.SAFE_CALL_MS) { if (!polishOnePost_(msgs)) { msgs.push('No older articles left to rewrite.'); break; } }
+    return msgs.join('; ');
+  });
+}
+
+/** Rewrites one older article in the house style, fact-checks it, and saves it at the same address. Published ones are
+ *  committed to the site; scheduled ones are rewritten in the sheet before they go out. Returns false when none are left. */
+function polishOnePost_(msgs) {
+  const done = JSON.parse(props_().getProperty('POLISHED_POSTS') || '[]');
+  const mark = key => { done.push(key); props_().setProperty('POLISHED_POSTS', JSON.stringify(done.slice(-400))); };
+  const repo = '/repos/' + prop_('GITHUB_REPO'), branch = prop_('GITHUB_BRANCH', false) || 'main';
+  const files = github_('GET', repo + '/contents/' + CONFIG.PATHS.POSTS + '?ref=' + branch)
+    .filter(f => /\.md$/.test(f.name) && done.indexOf(f.name) < 0).sort((a, b) => a.name < b.name ? 1 : -1); // newest first
+  if (files.length) {
+    const f = files[0], m = f.name.match(/^(\d{4}-\d{2}-\d{2})-([a-z]+)-/);
+    const exam = m ? m[2].toUpperCase() : '';
+    if (!EXAM_FACTS[exam]) { mark(f.name); return true; }
+    const meta = github_('GET', repo + '/contents/' + CONFIG.PATHS.POSTS + '/' + f.name + '?ref=' + branch);
+    const text = Utilities.newBlob(Utilities.base64Decode(String(meta.content).replace(/\s/g, ''))).getDataAsString('UTF-8');
+    const fm = text.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+    if (!fm) { mark(f.name); return true; }
+    const field = k => { const x = fm[1].match(new RegExp('^' + k + ':\\s*(.*)$', 'm')); try { return x ? JSON.parse(x[1]) : ''; } catch (e) { return x ? x[1] : ''; } };
+    const res = rewritePost_(exam, field('title'), field('description'), fm[2]);
+    if (!res.ok) { mark(f.name); msgs.push(`kept ${f.name} as it was (${res.why})`); return true; }
+    const front = fm[1].replace(/^title:.*$/m, 'title: ' + JSON.stringify(res.title)).replace(/^description:.*$/m, 'description: ' + JSON.stringify(res.description));
+    commitFiles_([{ path: CONFIG.PATHS.POSTS + '/' + f.name, content: '---\n' + front + '\n---\n\n' + res.body + '\n' }], 'Rewrite article in house style: ' + f.name);
+    mark(f.name);
+    msgs.push(`rewrote "${res.title}"`);
+    return true;
+  }
+  // then the ones already scheduled (written before the new style)
+  const today = today_();
+  const row = readRows_(CONFIG.SHEETS.POSTS).find(p => p.status === 'APPROVED' && fmtDate_(p.post_date) > today && done.indexOf('row:' + fmtDate_(p.post_date) + ':' + p.exam) < 0);
+  if (!row) return false;
+  const key = 'row:' + fmtDate_(row.post_date) + ':' + row.exam;
+  const res = rewritePost_(row.exam, row.title, row.description, row.body_md);
+  if (res.ok) updateRow_(sheet_(CONFIG.SHEETS.POSTS), row._row, COLS.POSTS, { title: res.title, description: res.description, body_md: res.body.slice(0, 45000) });
+  mark(key);
+  msgs.push(res.ok ? `rewrote scheduled ${row.exam} post for ${fmtDate_(row.post_date)}` : `kept scheduled ${row.exam} post as it was (${res.why})`);
+  return true;
+}
+
+/** Gemini rewrite + mechanical tidy + shape check + fact check. The original stays if anything fails. */
+function rewritePost_(exam, title, description, body) {
+  const slugs = []; String(body).replace(/\/words\/([a-z0-9-]+)/g, (x, sl) => { if (slugs.indexOf(sl) < 0) slugs.push(sl); return x; });
+  const raw = gemini_(`Rewrite this ${exam} vocabulary lesson so it reads like a careful teacher wrote it, not a machine.
+Keep the same topic, the same teaching points and the same worked examples with the same correct answers; you may reword
+explanations, cut repetition and fix anything awkward. Keep it 900–1,150 words. Keep a [word](/words/slug) link for each of these
+slugs: ${slugs.join(', ') || '(none)'}.
+FACTS you may state about the exam (state no other format facts, numbers or dates): ${EXAM_FACTS[exam]}
+${writingGuide_(exam)}
+CURRENT TITLE: ${title}
+CURRENT ARTICLE:
+${body}
+Return JSON {"title": "...", "description": "one plain sentence under 155 characters", "body_md": "the rewritten article"}`, 0.6);
+  const r = tidyPost_(raw, exam);
+  const issues = postShapeIssues_(r.title, r.body_md, slugs);
+  if (issues.length) return { ok: false, why: issues.join(', ').slice(0, 160) };
+  const v = gemini_(`You check articles for a test-prep site. FACTS about ${exam}: ${EXAM_FACTS[exam]}
+List real problems only: any claim about the exam's format, timing, scoring or question types that is not supported by FACTS;
+any word used with the wrong meaning; any worked example whose stated answer is wrong or not among its options.
+Article: ${r.body_md}
+Return JSON {"errors": ["short description"]}`, 0);
+  const errs = listOf_(v.errors, true);
+  if (errs.length) return { ok: false, why: 'checker: ' + errs.join('; ').slice(0, 160) };
+  return { ok: true, title: r.title, description: String(r.description || description).slice(0, 160), body: r.body_md };
+}
+
 function postShapeIssues_(title, body, slugs) {
   const issues = [], wc = String(body || '').split(/\s+/).filter(Boolean).length;
   if (wc < 700) issues.push('too short (' + wc + ' words)');
   if (!title) issues.push('no title');
   (slugs || []).forEach(sl => { if (String(body).indexOf('/words/' + sl) < 0) issues.push('missing link to ' + sl); });
+  const ai = aiPhrasing_(title, body);
+  if (ai.length >= 3) issues.push('reads machine-written (' + ai.slice(0, 8).join(', ') + '): rewrite in a plain teacher\'s voice without these words');
   return issues;
 }
 
@@ -515,15 +652,17 @@ Return JSON {"errors": ["short description"]}`, 0);
   const words = String(post.words || '').split(/,\s*/).filter(Boolean);
   let r;
   try { r = gemini_(`You edit articles for a test-prep vocabulary site for Indian students. Fix EVERY problem listed below in this ${post.exam} article.
-Keep the title's topic, the structure, the tone and every existing [word](/words/slug) link. Change only what is needed, but make sure the article is 950–1,150 words.
+Keep the topic and every existing [word](/words/slug) link. Change what is needed, and make sure the article is 950–1,150 words.
 Use every word only in its exact dictionary meaning and part of speech. In worked examples, the answer must be one of the options exactly as written.
 FACTS you may state about the exam (state no other format facts): ${EXAM_FACTS[post.exam]}
+${writingGuide_(post.exam)}
 PROBLEMS:
 ${issues.map(x => '- ' + x.replace(/^reviewer:\s*/, '')).join('\n')}
 ARTICLE (Markdown):
 ${post.body_md}
 Return JSON {"title": "under 65 characters", "description": "under 155 characters", "body_md": "the corrected article, starting with a ## heading"}`, 0.3); }
   catch (err) { if (/TIME_UP|FREE_LIMIT/.test(err.message)) throw err; r = {}; } // unusable fix: falls through to NEEDS_REVIEW below
+  if (r.body_md) { const t = tidyPost_(Object.assign({ slug: post.slug }, r), post.exam); r.body_md = t.body_md; if (r.title) r.title = t.title; }
   const body = String(r.body_md || '');
   if (body.split(/\s+/).length < 300) { // the fix came back broken: keep the original and send it to you
     updateRow_(sh, post._row, COLS.POSTS, { status: 'NEEDS_REVIEW', issues: issues.join(' | ') });
@@ -785,7 +924,7 @@ function postToMarkdown_(p) {
   const site = site_();
   return ['---', 'title: ' + y(p.title), 'slug: ' + y(p.slug), 'exam: ' + y(p.exam), 'date: ' + y(fmtDate_(p.post_date)),
     'description: ' + y(p.description), 'words: ' + JSON.stringify(String(p.words).split(/,\s*/).filter(Boolean)),
-    'quiz: ' + y(CONFIG.CHALLENGE_URL[p.exam]), '---', '', p.body_md, ''].filter(x => x !== null).join('\n');
+    'quiz: ' + y(CONFIG.CHALLENGE_URL[p.exam]), '---', '', tidyPost_(p, p.exam).body_md, ''].filter(x => x !== null).join('\n');
 }
 
 /** Quiz file in the site's QuizData shape (src/lib/content.ts). Two-answer questions use correctIndices. */
