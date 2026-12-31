@@ -15,5 +15,5 @@ antonyms: ["idle","rest","neglect","ignore"]
 memoryTrick: {"mnemonic":"Ex- (out) + sert (to join/put). Putting effort out into the world.","etymology":"From Latin 'exserere' (to thrust out or stretch forth), from 'ex-' + 'serere' (to join)."}
 examNote: "Frequently tested in collocations such as 'exert influence' or 'exert pressure' in academic reading and sentence correction tasks."
 quickCheck: {"prompt":"Cultural institutions can ____ a powerful educational influence on urban youth by offering free workshops.","options":["exert","cede","replenish","overreach"],"answerIndex":0,"explanation":"Exert' collocates naturally with 'influence' and 'pressure'. 'Cede' means to surrender, which makes no sense here."}
-featuredDate: ""
+featuredDate: "2027-01-01"
 ---

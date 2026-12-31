@@ -15,5 +15,5 @@ antonyms: ["deterrent","impediment","suppressant","hindrance"]
 memoryTrick: {"mnemonic":"STIMULus STIMULates action or growth.","etymology":"Latin 'stimulus' meaning 'a goad, spur, or incentive'."}
 examNote: "Appears frequently in GMAT and GRE reading passages dealing with macroeconomics or cognitive science. Be mindful of its irregular plural form, 'stimuli'."
 quickCheck: {"prompt":"Without the fiscal ____ provided by government infrastructure grants, the regional market would have slid into a prolonged recession.","options":["impediment","stimulus","stasis","quandary"],"answerIndex":1,"explanation":"Stimulus' correctly denotes financial energizing. 'Impediment' is the opposite, meaning a barrier."}
-featuredDate: ""
+featuredDate: "2027-01-01"
 ---

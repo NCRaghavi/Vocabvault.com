@@ -15,5 +15,5 @@ antonyms: ["minuteness","littleness"]
 memoryTrick: {"mnemonic":"Think of a music stereo 'volume' knob controlling how large and full the sound feels in a space.","etymology":"Derived from Latin volumen, meaning a roll of written paper or a scroll, from volvere (to roll)."}
 examNote: "Test-prep exams frequently use this word in reading comprehension passages about data analytics or physical sciences, sometimes testing the secondary meaning of book collections."
 quickCheck: {"prompt":"To determine the exact ____ of the irregular solid, the physics student dropped it into a water-filled beaker.","options":["volume","velocity","viscosity","vacuum"],"answerIndex":0,"explanation":"Volume refers to the space occupied by an object. Velocity refers to speed, making volume the correct physical measurement here."}
-featuredDate: ""
+featuredDate: "2027-01-01"
 ---

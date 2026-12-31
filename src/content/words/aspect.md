@@ -15,5 +15,5 @@ antonyms: ["whole","entirety","totality"]
 memoryTrick: {"mnemonic":"A spect (see) - an aspect is what you see when you look at one side of a problem.","etymology":"From Latin aspectus, past participle of aspicere (to look at, behold), from ad- (to) + specere (to look)."}
 examNote: "Standard in reading passages and essay prompts ('Discuss every aspect of...'). Watch out for confusing it with 'expect'."
 quickCheck: {"prompt":"We must analyze every ____ of the proposed policy before making a final decision.","options":["aspect","suspect","prospect","respect"],"answerIndex":0,"explanation":"Aspect' means a part or feature of something. The other words have different roots and meanings."}
-featuredDate: ""
+featuredDate: "2027-01-01"
 ---

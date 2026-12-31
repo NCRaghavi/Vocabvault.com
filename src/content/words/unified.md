@@ -15,5 +15,5 @@ antonyms: ["divided","fragmented","disjointed","separated"]
 memoryTrick: {"mnemonic":"Uni (one) + fied (made). Made into one.","etymology":"From Latin unificus 'making one', from unus 'one' + facere 'make'."}
 examNote: "Frequently appears in passage summaries regarding systems, theories, or political movements. Watch out for the noun form 'unification'."
 quickCheck: {"prompt":"The department stores operated under a ____ management system to reduce administrative costs.","options":["unified","divided","scattered","isolated"],"answerIndex":0,"explanation":"Unified' means brought together into a single system, which logically reduces costs. The other choices imply separation."}
-featuredDate: ""
+featuredDate: "2027-01-01"
 ---
