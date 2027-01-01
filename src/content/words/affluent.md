@@ -15,5 +15,5 @@ antonyms: ["impoverished","destitute","needy","indigent"]
 memoryTrick: {"mnemonic":"Influential people are often affluent (wealthy).","etymology":"From Latin affluentem, present participle of affluere 'to flow to', from ad- 'to' + fluere 'to flow'."}
 examNote: "Standard vocabulary for demographic and socioeconomic discussions in academic tests. Frequently tested as a synonym for 'opulent' or 'prosperous'."
 quickCheck: {"prompt":"Residents of the ____ suburb contributed generously to the city's new arts endowment fund.","options":["affluent","destitute","nomadic","fragile"],"answerIndex":0,"explanation":"Affluent means wealthy, which explains their ability to contribute generously. Destitute means extremely poor."}
-featuredDate: ""
+featuredDate: "2027-01-02"
 ---

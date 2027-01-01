@@ -15,5 +15,5 @@ antonyms: ["suboptimal","worst","poor","unfavorable"]
 memoryTrick: {"mnemonic":"Optimum sounds like option. Choose the best option!","etymology":"Latin, neuter of optimus (best)."}
 examNote: "Watch out for the derived noun form 'optima' and the adjective 'suboptimal' which appears frequently in science passages."
 quickCheck: {"prompt":"To achieve ____ results, the experiment must be conducted in a completely sterile environment.","options":["optimum","minimal","fictional","random"],"answerIndex":0,"explanation":"Optimum' means the best possible conditions for success. Minimal would mean the least, which makes no sense here."}
-featuredDate: ""
+featuredDate: "2027-01-02"
 ---

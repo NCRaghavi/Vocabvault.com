@@ -15,5 +15,5 @@ antonyms: ["imbalance","disequilibrium","instability","turbulence"]
 memoryTrick: {"mnemonic":"Equi (equal) + libra (scales of balance, like the zodiac sign Libra) = equal balance.","etymology":"From Latin 'aequilibrium', from 'aequus' (equal) and 'libra' (weight, balance)."}
 examNote: "Tested heavily in scientific and economic reading comprehension passages. Look out for its use in describing emotional composure as well as physical stability."
 quickCheck: {"prompt":"When supply precisely matches consumer demand at an agreed price, the market is said to have reached a state of ____.","options":["turbulence","equilibrium","disparity","depletion"],"answerIndex":1,"explanation":"Equilibrium' denotes a state of balance between opposing forces like supply and demand. 'Disparity' denotes inequality."}
-featuredDate: ""
+featuredDate: "2027-01-02"
 ---

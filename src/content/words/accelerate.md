@@ -15,5 +15,5 @@ antonyms: ["slow down","decelerate","delay","retard"]
 memoryTrick: {"mnemonic":"Think of a car's accelerator pedal, which makes the vehicle go faster.","etymology":"From Latin acceleratus, past participle of accelerare, from ad- 'to' + celer 'swift'."}
 examNote: "Common in Data Interpretation and Reading passages related to science and economics. A frequent trap is confusing it with 'alleviate' (to relieve)."
 quickCheck: {"prompt":"New digital infrastructure is expected to ____ the adoption of e-governance services across rural districts.","options":["accelerate","exacerbate","terminate","fabricate"],"answerIndex":0,"explanation":"Accelerate means to speed up or cause to happen sooner. Exacerbate means to worsen, making it the wrong fit."}
-featuredDate: ""
+featuredDate: "2027-01-02"
 ---

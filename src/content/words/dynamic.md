@@ -15,5 +15,5 @@ antonyms: ["static","stagnant","inert","quiescent"]
 memoryTrick: {"mnemonic":"Think of 'dynamite' releasing active, forceful energy that changes its surroundings.","etymology":"From Greek 'dunamikós' (powerful), from 'dunamis' (power)."}
 examNote: "Tested often in contrast pairs (e.g., dynamic vs. static) on GRE Text Completion and SAT Reading, especially in scientific passages."
 quickCheck: {"prompt":"Rather than existing as a fixed hierarchy, the company structure is ____, adapting rapidly to market pressures and technological shifts.","options":["static","dynamic","dogmatic","monolithic"],"answerIndex":1,"explanation":"Dynamic' contrasts with 'fixed hierarchy' and matches 'adapting rapidly'. 'Static' is the direct opposite of what is required."}
-featuredDate: ""
+featuredDate: "2027-01-02"
 ---
